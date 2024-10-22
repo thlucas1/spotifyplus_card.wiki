@@ -166,7 +166,7 @@ SpotifyPlus media player entity id that will be used to retrieve data from Spoti
 - required: true
 - default: none
 
-This must be a SpotifyPlus integration media player, as it knows how to communicate with the Spotify Web API (other media players do not).
+This must be a [SpotifyPlus integration](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki) media player, as it knows how to communicate with the Spotify Web API (other media players do not).
 
 The Card Editor Preview area will display a `Start by configuring a media player entity` welcome message until this option is set with a valid value.  No other sections of the card can be configured until this option is set.
 
