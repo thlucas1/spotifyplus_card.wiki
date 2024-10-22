@@ -95,7 +95,12 @@ Use the following index to get to where you want to be.
 Use the standard Home Assistant card picker to add the card to the dashboard.  Click on the "By Card" search option, and narrow the list of cards by typing "Spotify" in the search cards entry field.
 
 The card picker tile will look like this:  
+
 <img src="./images/config/config_cardpicker.png?v01_20241021">
+
+Click on the `Custom: SpotifyPlus Card` entry to add the card to your dashboard, and enter the configuration editor to start configuring the card.  By default, all card sections will be enabled.  
+
+Start by selecting the [Media Player Entity Id](#entity_id-media-player-entity-id) of the SpotifyPlus media player that is configured.  If the media player list is empty, then it denotes there is no SpotifyPlus Media Player(s) configured, OR that none is active / enabled.  Please refer to the [SpotifyPlus integration](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki) wiki for instructions on how to install and configure the SpotifyPlus media player(s).
 
 
 ## General Options
