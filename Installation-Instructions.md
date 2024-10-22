@@ -1,4 +1,4 @@
-The easiest way to install the card is via the Home Assistant Community Store (or HACS for short).  Check out the [HACS Install Documentation](https://hacs.xyz/docs/setup/download/) form more information on how to install HACS in your Home Assistant environment.
+The easiest way to install the card is via the Home Assistant Community Store (or HACS for short).  Check out the [HACS Install Documentation](https://hacs.xyz/docs/use/) page for more information on how to install HACS in your Home Assistant environment.
 
 Don't have HACS, or do not want to use HACS?  No problem!  You can also install the card manually by copying files from the GitHub project.
 
