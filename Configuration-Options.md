@@ -10,80 +10,128 @@ Use the following index to get to where you want to be.
 * [Pick a Card](#card-picker)
 
 * [General Options](#general-options)
-  * [`entity_id`](#entity_id-media-player-entity-id) Media Player Entity Id
-  * [`height`](#height-card-height) Card Height
-  * [`sections`](#sections-card-sections) Card Sections
-  * [`title`](#title-title-text) Title Text
-  * [`width`](#width-card-width) Card Width
+  * [`entity_id`](#entity_id)
+  * [`height`](#height)
+  * [`sections`](#sections)
+  * [`title`](#title)
+  * [`width`](#width)
 
-# TODO - Doc in progress; anything after this point is unreliable.
+* [Player Section Options](#player-section-options)
 
-* [Player Options](#player-section-options)
+  * [Player Section Header Status Options](#player-section-header-status-options)
+    * [`playerHeaderTitle`](#playerheadertitle)
+    * [`playerHeaderArtistTrack`](#playerheaderartisttrack)
+    * [`playerHeaderAlbum`](#playerheaderalbum)
+    * [`playerHeaderNoMediaPlayingText`](#playerheadernomediaplayingtext)
+    * [`playerHeaderBackgroundColor`](#playerheaderbackgroundcolor)
+    * [`playerHeaderHideProgressBar`](#playerheaderhideprogressbar)
+    * [`playerHeaderHide`](#playerheaderhide)
 
-  * [Header Status Area Options](#player-header-status-area-options)
+  * [Player Section Media Control Options](#player-section-media-control-options)
+    * [`playerControlsHideShuffle`](#playercontrolshideshuffle)
+    * [`playerControlsHideTrackPrev`](#playercontrolshidetrackprev)
+    * [`playerControlsHidePlayPause`](#playercontrolshideplaypause)
+    * [`playerControlsHideTrackNext`](#playercontrolshidetracknext)
+    * [`playerControlsHideRepeat`](#playercontrolshiderepeat)
+    * [`playerControlsHide`](#playercontrolshide)
 
-    * [`playerHeaderBackgroundColor`](#playerheaderbackgroundcolor-header-background-color) Header Background Color
-    * [`playerHeaderTitle`](#playerheadertitle-section-title) Section Title
-    * [`playerHeaderArtistTrack`](#playerheaderartisttrack-artist-and-track-info) Artist and Track Info
-    * [`playerHeaderAlbum`](#playerheaderalbum-album-name-info) Album Name Info
-    * [`playerHeaderNoMediaPlayingText`](#playerheadernomediaplayingtext-no-media-info) No Media Info
-    * [`playerHeaderHideProgressBar`](#playerheaderhideprogressbar-hide-progress-bar) Hide Progress Bar
-    * [`playerHeaderHide`](#playerheaderhide-hide-status-area) Hide Status Area
-  
-  * [Media Controls Area Options](#player-header-media-controls-area-options)
+  * [Player Section Volume Control Options](#player-section-volume-control-options)
+    * [`playerControlsBackgroundColor`](#playercontrolsbackgroundcolor)
+    * [`playerVolumeControlsHideMute`](#playervolumecontrolshidemute)
+    * [`playerVolumeControlsHidePower`](#playervolumecontrolshidepower)
+    * [`playerVolumeControlsHideSlider`](#playervolumecontrolshideslider)
 
-    * [`playerControlsBackgroundColor`](#playercontrolsbackgroundcolor-controls-background-color) Controls Background Color
-    * [`playerControlsHidePlayPause`](#playercontrolshideplaypause-hide-play-pause-control) Hide Play Pause Control
-    * [`playerControlsHideRepeat`](#playercontrolshiderepeat-hide-repeat-control) Hide Repeat Control
-    * [`playerControlsHideShuffle`](#playercontrolshideshuffle-hide-shuffle-control) Hide Shuffle Control
-    * [`playerControlsHideTrackNext`](#playercontrolshidetracknext-hide-next-track-control) Hide Next Track Control
-    * [`playerControlsHideTrackPrev`](#playercontrolshidetrackprev-hide-previous-track-control) Hide Previous Track Control
-    * [`playerControlsHide`](#playercontrolshide-hide-media-controls) Hide Media Controls
+* [Devices Section Options](#devices-section-options)
+  * [`deviceBrowserTitle`](#devicebrowsertitle)
+  * [`deviceBrowserSubTitle`](#devicebrowsersubtitle)
+  * [`deviceBrowserItemsPerRow`](#devicebrowseritemsperrow)
+  * [`deviceBrowserItemsHideTitle`](#devicebrowseritemshidetitle)
+  * [`deviceBrowserItemsHideSubTitle`](#devicebrowseritemshidesubtitle)
 
-  * [Volume Controls Area Options](#player-header-volume-controls-area-options)
-
-    * [`playerVolumeControlsHideMute`](#playervolumecontrolshidemute-hide-volume-mute-control) Hide Volume Mute Control
-    * [`playerVolumeControlsHidePower`](#playervolumecontrolshidepower-hide-power-control) Hide Power Control
-    * [`playerVolumeControlsHide`](#playervolumecontrolshide-hide-all-volume-controls) Hide All Volume Controls
-
-* [Sources Section Options](#sources-section-options)
-  * [`sourceBrowserItemsHideTitle`](#sourcebrowseritemshidetitle-browser-hide-titles) Browser Hide Title
-  * [`sourceBrowserItemsPerRow`](#sourcebrowseritemsperrow-browser-items-per-row) Browser Items Per Row
-  * [`sourceBrowserSubTitle`](#sourcebrowsersubtitle-section-sub-title) Section Sub-Title
-  * [`sourceBrowserTitle`](#sourcebrowsertitle-section-title) Section Title
-
-* [Device Preset Section Options](#device-preset-section-options)
-  * [`presetBrowserItemsHideSource`](#presetbrowseritemshidesource-media-browser-hide-source) Media Browser Hide Source
-  * [`presetBrowserItemsHideTitle`](#presetbrowseritemshidetitle-media-browser-hide-titles) Media Browser Hide Title
-  * [`presetBrowserItemsPerRow`](#presetbrowseritemsperrow-media-browser-items-per-row) Media Browser Items Per Row
-  * [`presetBrowserSubTitle`](#presetbrowsersubtitle-section-sub-title) Section Sub-Title
-  * [`presetBrowserTitle`](#presetbrowsertitle-section-title) Section Title
-
-* [User Preset Section Options](#user-preset-section-options)
-  * [`userPresetBrowserItemsHideSource`](#userpresetbrowseritemshidesource-media-browser-hide-source) Media Browser Hide Source
-  * [`userPresetBrowserItemsHideTitle`](#userpresetbrowseritemshidetitle-media-browser-hide-titles) Media Browser Hide Title
-  * [`userPresetBrowserItemsPerRow`](#userpresetbrowseritemsperrow-media-browser-items-per-row) Media Browser Items Per Row
-  * [`userPresetBrowserSubTitle`](#userpresetbrowsersubtitle-section-sub-title) Section Sub-Title
-  * [`userPresetBrowserTitle`](#userpresetbrowsertitle-section-title) Section Title
-  * [`userPresets`](#userpresets-user-preset-content-items) User Preset Content Items
-  * [`userPresetsFile`](#userpresetsfile-user-preset-content-items-file) User Preset Content Items File
+* [UserPreset Section Options](#userpreset-section-options)
+  * [`userPresetBrowserTitle`](#userpresetbrowsertitle)
+  * [`userPresetBrowserSubTitle`](#userpresetbrowsersubtitle)
+  * [`userPresetsFile`](#userpresetsfile)
+  * [`userPresetBrowserItemsPerRow`](#userpresetbrowseritemsperrow)
+  * [`userPresetBrowserItemsHideTitle`](#userpresetbrowseritemshidetitle)
+  * [`userPresetBrowserItemsHideSubTitle`](#userpresetbrowseritemshidesubtitle)
+  * [`userPresets`](#userpresets)
 
 * [Recently Played Section Options](#recently-played-section-options)
-  * [`recentBrowserItemsHideSource`](#recentbrowseritemshidesource-media-browser-hide-source) Media Browser Hide Source
-  * [`recentBrowserItemsHideTitle`](#recentbrowseritemshidetitle-media-browser-hide-titles) Media Browser Hide Title
-  * [`recentBrowserItemsPerRow`](#recentbrowseritemsperrow-media-browser-items-per-row) Media Browser Items Per Row
-  * [`recentBrowserSubTitle`](#recentbrowsersubtitle-section-sub-title) Section Sub-Title
-  * [`recentBrowserTitle`](#recentbrowsertitle-section-title) Section Title
+  * [`recentBrowserTitle`](#recentbrowsertitle)
+  * [`recentBrowserSubTitle`](#recentbrowsersubtitle)
+  * [`recentBrowserItemsPerRow`](#recentbrowseritemsperrow)
+  * [`recentBrowserItemsHideTitle`](#recentbrowseritemshidetitle)
+  * [`recentBrowserItemsHideSubTitle`](#recentbrowseritemshidesubtitle)
 
-* [Pandora Options](#pandora-section-options)
-  * [`pandoraBrowserItemsHideTitle`](#pandorabrowseritemshidetitle-media-browser-hide-titles) Media Browser Hide Title
-  * [`pandoraBrowserItemsPerRow`](#pandorabrowseritemsperrow-media-browser-items-per-row) Media Browser Items Per Row
-  * [`pandoraBrowserSubTitle`](#pandorabrowsersubtitle-section-sub-title) Section Sub-Title
-  * [`pandoraBrowserTitle`](#pandorabrowsertitle-section-title) Section Title
-  * [`pandoraSourceAccount`](#pandorasourceaccount-section-title) Source Account
+* [Playlist Favorites Section Options](#playlist-favorites-section-options)
+  * [`playlistFavBrowserTitle`](#playlistfavbrowsertitle)
+  * [`playlistFavBrowserSubTitle`](#playlistfavbrowsersubtitle)
+  * [`playlistFavBrowserItemsPerRow`](#playlistfavbrowseritemsperrow)
+  * [`playlistFavBrowserItemsHideTitle`](#playlistfavbrowseritemshidetitle)
+  * [`playlistFavBrowserItemsHideSubTitle`](#playlistfavbrowseritemshidesubtitle)
+  * [`playlistFavBrowserItemsSortTitle`](#playlistfavbrowseritemssorttitle)
+
+* [Album Favorites Section Options](#album-favorites-section-options)
+  * [`albumFavBrowserTitle`](#albumfavbrowsertitle)
+  * [`albumFavBrowserSubTitle`](#albumfavbrowsersubtitle)
+  * [`albumFavBrowserItemsPerRow`](#albumfavbrowseritemsperrow)
+  * [`albumFavBrowserItemsHideTitle`](#albumfavbrowseritemshidetitle)
+  * [`albumFavBrowserItemsHideSubTitle`](#albumfavbrowseritemshidesubtitle)
+  * [`albumFavBrowserItemsSortTitle`](#albumfavbrowseritemssorttitle)
+
+* [Artist Favorites Section Options](#artist-favorites-section-options)
+  * [`artistFavBrowserTitle`](#artistfavbrowsertitle)
+  * [`artistFavBrowserSubTitle`](#artistfavbrowsersubtitle)
+  * [`artistFavBrowserItemsPerRow`](#artistfavbrowseritemsperrow)
+  * [`artistFavBrowserItemsHideTitle`](#artistfavbrowseritemshidetitle)
+  * [`artistFavBrowserItemsHideSubTitle`](#artistfavbrowseritemshidesubtitle)
+  * [`artistFavBrowserItemsSortTitle`](#artistfavbrowseritemssorttitle)
+
+* [Track Favorites Section Options](#track-favorites-section-options)
+  * [`trackFavBrowserTitle`](#trackfavbrowsertitle)
+  * [`trackFavBrowserSubTitle`](#trackfavbrowsersubtitle)
+  * [`trackFavBrowserItemsPerRow`](#trackfavbrowseritemsperrow)
+  * [`trackFavBrowserItemsHideTitle`](#trackfavbrowseritemshidetitle)
+  * [`trackFavBrowserItemsHideSubTitle`](#trackfavbrowseritemshidesubtitle)
+  * [`trackFavBrowserItemsSortTitle`](#trackfavbrowseritemssorttitle)
+
+* [Audiobook Favorites Section Options](#audiobook-favorites-section-options)
+  * [`audiobookFavBrowserTitle`](#audiobookfavbrowsertitle)
+  * [`audiobookFavBrowserSubTitle`](#audiobookfavbrowsersubtitle)
+  * [`audiobookFavBrowserItemsPerRow`](#audiobookfavbrowseritemsperrow)
+  * [`audiobookFavBrowserItemsHideTitle`](#audiobookfavbrowseritemshidetitle)
+  * [`audiobookFavBrowserItemsHideSubTitle`](#audiobookfavbrowseritemshidesubtitle)
+  * [`audiobookFavBrowserItemsSortTitle`](#audiobookfavbrowseritemssorttitle)
+
+* [Episode Favorites Section Options](#episode-favorites-section-options)
+  * [`episodeFavBrowserTitle`](#episodefavbrowsertitle)
+  * [`episodeFavBrowserSubTitle`](#episodefavbrowsersubtitle)
+  * [`episodeFavBrowserItemsPerRow`](#episodefavbrowseritemsperrow)
+  * [`episodeFavBrowserItemsHideTitle`](#episodefavbrowseritemshidetitle)
+  * [`episodeFavBrowserItemsHideSubTitle`](#episodefavbrowseritemshidesubtitle)
+  * [`episodeFavBrowserItemsSortTitle`](#episodefavbrowseritemssorttitle)
+
+* [Show Favorites Section Options](#show-favorites-section-options)
+  * [`showFavBrowserTitle`](#showfavbrowsertitle)
+  * [`showFavBrowserSubTitle`](#showfavbrowsersubtitle)
+  * [`showFavBrowserItemsPerRow`](#showfavbrowseritemsperrow)
+  * [`showFavBrowserItemsHideTitle`](#showfavbrowseritemshidetitle)
+  * [`showFavBrowserItemsHideSubTitle`](#showfavbrowseritemshidesubtitle)
+  * [`showFavBrowserItemsSortTitle`](#showfavbrowseritemssorttitle)
+
+* [Search Media Section Options](#search-favorites-section-options)
+  * [`searchMediaBrowserTitle`](#searchmediabrowsertitle)
+  * [`searchMediaBrowserSubTitle`](#searchmediabrowsersubtitle)
+  * [`searchMediaBrowserSearchLimit`](#searchmediabrowsersearchlimit)
+  * [`searchMediaBrowserUseDisplaySettings`](#searchmediabrowserusedisplaysettings)
+  * [`searchMediaBrowserItemsPerRow`](#searchmediabrowseritemsperrow)
+  * [`searchMediaBrowserItemsHideTitle`](#searchmediabrowseritemshidetitle)
+  * [`searchMediaBrowserItemsHideSubTitle`](#searchmediabrowseritemshidesubtitle)
+  * [`searchMediaBrowserItemsSortTitle`](#searchmediabrowseritemssorttitle)
 
 * [Manual Configuration Options](#manual-configuration-options)
-  * [`customImageUrls`](#customimageurls-custom-image-urls) Custom Image URL's
+  * [`customImageUrls`](#customimageurls)
 
 * [Title Formatter Options](#title-formatter-options)
 
@@ -100,7 +148,7 @@ The card picker tile will look like this:
 
 Click on the `Custom: SpotifyPlus Card` entry to add the card to your dashboard, and enter the configuration editor to start configuring the card.  By default, all card sections will be enabled.  
 
-Start by selecting the [Media Player Entity Id](#entity_id-media-player-entity-id) of the SpotifyPlus media player that is configured.  If the media player list is empty, then it denotes there is no SpotifyPlus Media Player(s) configured, OR that none is active / enabled.  Please refer to the [SpotifyPlus integration](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki) wiki for instructions on how to install and configure the SpotifyPlus media player(s).
+Start by selecting the [Media Player Entity Id](#entity_id) of the SpotifyPlus media player that is configured.  If the media player list is empty, then it denotes there is no SpotifyPlus Media Player(s) configured, OR that none is active / enabled.  Please refer to the [SpotifyPlus integration](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki) wiki for instructions on how to install and configure the SpotifyPlus media player(s).
 
 
 ## General Options
@@ -111,7 +159,7 @@ These options control the overall look and feel of the card.
 
 <img src="./images/config/config_editor_general.png?v01_20241021">
 
-### `sections` Card Sections
+### `sections`
 Controls which sections of the card will be visible.  
 
 - type: string array
@@ -159,7 +207,7 @@ sections:
   - player
 ```  
 
-### `entity_id` Media Player Entity Id
+### `entity_id`
 SpotifyPlus media player entity id that will be used to retrieve data from Spotify, as well as control the Spotify Player.
 
 - type: string
@@ -175,7 +223,7 @@ _YAML Example_
 entity: media_player.spotifyplus_myusername
 ```  
 
-### `title` Title Text
+### `title`
 Title that is displayed at the top of the card, above the section area.  
 
 - type: string
@@ -193,7 +241,7 @@ Renders the following:  `SpotifyPlus Card "Your Name"`
 title: SpotifyPlus Card - "{player.sp_user_display_name}"
 ```  
 
-### `width` Card Width
+### `width`
 Width of the card, as expressed in 'rem' units.  
 
 - type: number | string
@@ -214,7 +262,7 @@ Renders the card with a width of 100%.
 width: fill
 ```  
 
-### `height` Card Height
+### `height`
 Height of the card, as expressed in 'rem' units.  
 
 - type: number | string
@@ -238,30 +286,17 @@ height: fill
 
 ## Player Section Options
 
-These options control the look and feel of the Player section of the card.  This section is comprised of 3 control areas: header status, media controls, and volume controls.
+These options control the look and feel of the Player section of the card.  This section is divided into 3 subsections: header status, media controls, and volume controls.
 
-### Player Header Status Area Options
+### Player Section Header Status Options
 
-The following document the options for the Header Status area of the Player section.
+The following document the options for the Header Status area of the Player section.  This area contains the progress bar, the section title text, and 2 lines of sub-title text.  All text fields can be customized using [Title Formatter Options](#title-formatter-options).
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/player_header_options.png?v01_20240919">
+<img src="./images/config/config_editor_player_header.png?v01_20240919">
 
-### `playerHeaderBackgroundColor` Header Background Color
-Color value for the Player header area background gradient, in #HHRRGGBB format.  
-Specify 'transparent' to hide the background area.  
-
-- type: string
-- required: false
-- default: '#000000bb'
-
-_YAML Example_  
-```
-playerHeaderBackgroundColor: transparent
-```  
-
-### `playerHeaderTitle` Section Title
+### `playerHeaderTitle`
 Title displayed in the header area of the Player section form.
 
 - type: string
@@ -279,7 +314,7 @@ Renders the following:  `"Bose-ST10-1" Player`
 playerHeaderTitle: '"{player.name}" Player'
 ```  
 
-### `playerHeaderArtistTrack` Artist and Track Info
+### `playerHeaderArtistTrack`
 Artist and Track info displayed in the header area of the Player section form.
 
 - type: string
@@ -292,12 +327,12 @@ This value supports [Title Formatter Options](#title-formatter-options).
 
 _YAML Example_  
 Display the currently playing artist and media track title.  
-Renders the following:  `Kutless - What Faith Can Do`
+Renders the following:  `Resurrection Band - Lovespeak`
 ```
 playerHeaderArtistTrack: '{player.media_artist} - {player.media_title}'
 ```  
 
-### `playerHeaderAlbum` Album Name Info
+### `playerHeaderAlbum`
 Album info displayed in the header area of the Player section form.
 
 - type: string
@@ -310,12 +345,12 @@ This value supports [Title Formatter Options](#title-formatter-options).
 
 _YAML Example_  
 Display the currently playing media album name.  
-Renders the following:  `It is Well (Expanded Edition)`
+Renders the following:  `Ampendectomy`
 ```
 playerHeaderAlbum: '{player.media_album_name}'
 ```  
 
-### `playerHeaderNoMediaPlayingText` No Media Info
+### `playerHeaderNoMediaPlayingText`
 Text to display in the header area of the Player section form when no media is currently playing.
 
 - type: string
@@ -332,7 +367,20 @@ Display the specified text if no media is currently playing.
 playerHeaderNoMediaPlayingText: 'No Media is Currently Playing'
 ```  
 
-### `playerHeaderHideProgressBar` Hide Progress Bar
+### `playerHeaderBackgroundColor`
+Color value for the Player header area background gradient, in #HHRRGGBB format.  
+Specify 'transparent' to remove the background gradient effect.  
+
+- type: string
+- required: false
+- default: '#000000bb'
+
+_YAML Example_  
+```
+playerHeaderBackgroundColor: transparent
+```  
+
+### `playerHeaderHideProgressBar`
 Hide progress bar in the header area of the Player section form.
 
 - type: boolean
@@ -344,7 +392,7 @@ _YAML Example_
 playerHeaderHideProgressBar: false
 ```  
 
-### `playerHeaderHide` Hide Status Area
+### `playerHeaderHide`
 Hide header area of the Player section form.
 
 - type: boolean
@@ -356,39 +404,16 @@ _YAML Example_
 playerHeaderHide: false
 ```  
 
-### Player Media Controls Area Options
+
+### Player Section Media Control Options
 
 The following document the options for the Media Controls area of the Player section.
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/player_controls_options.png?v01_20240919">
+<img src="./images/config/config_editor_player_controls.png?v01_20240919">
 
-### `playerControlsHidePlayPause` Hide Play Pause Control
-Hide play / pause button in the controls area of the Player section form.
-
-- type: boolean
-- required: false
-- default: false
-
-_YAML Example_  
-```
-playerControlsHidePlayPause: false
-```  
-
-### `playerControlsHideRepeat` Hide Repeat Control
-Hide repeat button in the controls area of the Player section form.
-
-- type: boolean
-- required: false
-- default: false
-
-_YAML Example_  
-```
-playerControlsHideRepeat: false
-```  
-
-### `playerControlsHideShuffle` Hide Shuffle Control
+### `playerControlsHideShuffle`
 Hide shuffle button in the controls area of the Player section form.
 
 - type: boolean
@@ -400,19 +425,7 @@ _YAML Example_
 playerControlsHideShuffle: false
 ```  
 
-### `playerControlsHideTrackNext` Hide Next Track Control
-Hide next track button in the controls area of the Player section form.
-
-- type: boolean
-- required: false
-- default: false
-
-_YAML Example_  
-```
-playerControlsHideTrackNext: false
-```  
-
-### `playerControlsHideTrackPrev` Hide Previous Track Control
+### `playerControlsHideTrackPrev`
 Hide previous track button in the controls area of the Player section form.
 
 - type: boolean
@@ -424,8 +437,56 @@ _YAML Example_
 playerControlsHideTrackPrev: false
 ```  
 
-### `playerControlsHide` Hide Media Controls
-Hide controls area of the Player section form.
+### `playerControlsHidePlayPause`
+Hide play / pause button in the controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerControlsHidePlayPause: false
+```  
+
+### `playerControlsHideTrackNext`
+Hide next track button in the controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerControlsHideTrackNext: false
+```  
+
+### `playerControlsHideRepeat`
+Hide repeat button in the controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerControlsHideRepeat: false
+```  
+
+### `playerControlsHideFavorites`
+Hide favorite actions control button in the controls area
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerControlsHideFavorites: false
+```  
+
+### `playerControlsHide`
+Hide media controls area of the Player section form.  This hides all media controls, as well as the volume slider, mute button, and power button.
 
 - type: boolean
 - required: false
@@ -436,51 +497,15 @@ _YAML Example_
 playerControlsHide: false
 ```  
 
-### Player Header Volume Controls Area Options
+### Player Section Volume Control Options
 
 The following document the options for the Volume Controls area of the Player section.
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/player_volume_options.png?v01_20240919">
+<img src="./images/config/config_editor_player_volume.png?v01_20240919">
 
-### `playerVolumeControlsHideMute` Hide Volume Mute Control
-Hide mute button in the volume controls area of the Player section form.
-
-- type: boolean
-- required: false
-- default: false
-
-_YAML Example_  
-```
-playerVolumeControlsHideMute: false
-```  
-
-### `playerVolumeControlsHidePower` Hide Power Control
-Hide power button in the volume controls area of the Player section form.
-
-- type: boolean
-- required: false
-- default: false
-
-_YAML Example_  
-```
-playerVolumeControlsHidePower: false
-```  
-
-### `playerVolumeControlsHide` Hide All Volume Controls
-Hide volume controls area of the Player section form.
-
-- type: boolean
-- required: false
-- default: false
-
-_YAML Example_  
-```
-playerVolumeControlsHide: false
-```  
-
-### `playerControlsBackgroundColor` Controls Background Color
+### `playerControlsBackgroundColor`
 Color value for the Player controls area background gradient, in #HHRRGGBB format.  
 Specify 'transparent' to hide the background area.  
 
@@ -493,17 +518,105 @@ _YAML Example_
 playerControlsBackgroundColor: transparent
 ```  
 
+### `playerVolumeControlsHideMute`
+Hide mute button in the volume controls area of the Player section form.
 
-## Sources Section Options
+- type: boolean
+- required: false
+- default: false
 
-These options control the look and feel of the Sources section of the card.
+_YAML Example_  
+```
+playerVolumeControlsHideMute: false
+```  
+
+### `playerVolumeControlsHidePower`
+Hide power button in the volume controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerVolumeControlsHidePower: false
+```  
+
+### `playerVolumeControlsHideSlider`
+Hide volume slider control in the volume controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerVolumeControlsHideSlider: false
+```  
+
+
+## Devices Section Options
+
+These options control the look and feel of the Devices section of the card.
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/sources_options.png?v01_20240919">
+<img src="./images/config/config_editor_devices.png?v01_20240919">
 
-### `sourceBrowserItemsHideTitle` Browser Hide Titles
-Hide titles displayed for Sources browser items.
+### `deviceBrowserTitle`
+Title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the number of Spotify Connect Zeroconf devices found.  
+Renders the following:  `Spotify Connect Devices (5 items)`
+```
+deviceBrowserTitle: Spotify Connect Devices ({medialist.itemcount} items)
+```  
+
+### `deviceBrowserSubTitle`
+Sub-title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the sub-title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text.  
+Renders the following:  `click an item to select the device; click-hold for device info`
+```
+deviceBrowserSubTitle: click an item to select the device; click-hold for device info
+```  
+
+### `deviceBrowserItemsPerRow`
+Number of items to display in a single row of the section browser list.
+
+- type: integer
+- required: false
+- default: 4
+- range: 1 - 6
+
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
+
+_YAML Example_  
+```
+deviceBrowserItemsPerRow: 4
+```  
+
+### `deviceBrowserItemsHideTitle`
+Hide title displayed for the section browser list items.
 
 - type: boolean
 - required: false
@@ -513,15 +626,72 @@ If the Title is hidden, then the sub-title is also hidden.
 
 _YAML Example_  
 ```
-sourceBrowserItemsHideTitle: false
+deviceBrowserItemsHideTitle: false
 ```  
 
-### `sourceBrowserItemsPerRow` Browser Items per Row
-Number of items to display in a single row of the Sources browser section form.
+### `deviceBrowserItemsHideSubTitle`
+Hide sub-title displayed for the section browser list items.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+deviceBrowserItemsHideSubTitle: true
+```  
+
+
+## UserPreset Section Options
+
+These options control the look and feel of the UserPreset section of the card.
+
+### How it Looks
+
+<img src="./images/config/config_editor_userpresets.png?v01_20240919">
+
+### `userPresetBrowserTitle`
+Title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the number of userpresets found.  
+Renders the following:  `User Presets for Todd L (26 items)`
+```
+userPresetBrowserTitle: User Presets for {player.sp_user_display_name} ({medialist.itemcount} items)
+```  
+
+### `userPresetBrowserSubTitle`
+Sub-Title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the sub-title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text.  
+Renders the following:  `click an item to select the device; click-hold for device info`
+```
+userPresetBrowserSubTitle: click an item to select the device; click-hold for device info
+```  
+
+### `userPresetBrowserItemsPerRow`
+Number of items to display in a single row of the section browser list.
 
 - type: integer
 - required: false
-- default: 3
+- default: 4
 - range: 1 - 6
 
 Use a value of 1 to display the items as a vertical list.  
@@ -529,155 +699,11 @@ Use a value of more than 1 to display the items in a horizontal list.
 
 _YAML Example_  
 ```
-sourceBrowserItemsPerRow: 3
+userPresetBrowserItemsPerRow: 4
 ```  
 
-### `sourceBrowserSubTitle` Section Sub-Title
-Sub-Title displayed at the top of the Sources browser section form.
-
-- type: string
-- required: false
-- default: none
-
-Omit this parameter to hide the display area.  
-
-This value supports [Title Formatter Options](#title-formatter-options).
-
-_YAML Example_  
-Display the specified text along with the formatted date time of when the Sources list was last updated on the device.  
-Renders the following:  `last updated on 5/10/2024, 10:43:20 AM`
-```
-sourceBrowserSubTitle: last updated on {medialist.lastupdatedon}
-```  
-
-### `sourceBrowserTitle` Section Title
-Title displayed at the top of the Sources browser section form.
-
-- type: string
-- required: false
-- default: none
-
-Omit this parameter to hide the display area.  
-
-This value supports [Title Formatter Options](#title-formatter-options).
-
-_YAML Example_  
-Display the specified text along with the name of the media player.  
-Renders the following:  `"Bose-ST10-1" Sources`
-```
-sourceBrowserTitle: '"{player.name}" Sources'
-```  
-
-
-## Device Preset Section Options
-
-These options control the look and feel of the Device Presets section of the card.
-
-### How it Looks
-
-<img src="images/ConfigurationOptions/preset_options_device.png?v01_20240919">
-
-### `presetBrowserItemsHideSource` Media Browser Hide Source
-Hide source titles displayed for media browser items.
-
-- type: boolean
-- required: false
-- default: false
-
-_YAML Example_  
-```
-presetBrowserItemsHideSource: false
-```  
-
-### `presetBrowserItemsHideTitle` Media Browser Hide Titles
-Hide titles displayed for media browser items.
-
-- type: boolean
-- required: false
-- default: false
-
-If the Title is hidden, then the sub-title is also hidden.
-
-_YAML Example_  
-```
-presetBrowserItemsHideTitle: false
-```  
-
-### `presetBrowserItemsPerRow` Media Browser Items per Row
-Number of items to display in a single row of the media browser section form.
-
-- type: integer
-- required: false
-- default: 3
-- range: 1 - 6
-
-Use a value of 1 to display the items as a vertical list.  
-Use a value of more than 1 to display the items in a horizontal list.
-
-_YAML Example_  
-```
-presetBrowserItemsPerRow: 3
-```  
-
-### `presetBrowserSubTitle` Section Sub-Title
-Sub-Title displayed at the top of the media browser section form.
-
-- type: string
-- required: false
-- default: none
-
-Omit this parameter to hide the display area.  
-
-This value supports [Title Formatter Options](#title-formatter-options).
-
-_YAML Example_  
-Display the specified text along with the formatted date time of when a preset was last set (or cleared) on the device.  
-Renders the following:  `last updated on 5/10/2024, 10:43:20 AM`
-```
-presetBrowserSubTitle: last updated on {player.soundtouchplus_presets_lastupdated}
-```  
-
-### `presetBrowserTitle` Section Title
-Title displayed at the top of the media browser section form.
-
-- type: string
-- required: false
-- default: none
-
-Omit this parameter to hide the display area.  
-
-This value supports [Title Formatter Options](#title-formatter-options).
-
-_YAML Example_  
-Display the specified text along with the name of the media player.  
-Renders the following:  `"Bose-ST10-1" Device Presets`
-```
-presetBrowserTitle: '"{player.name}" Device Presets'
-```  
-
-
-## User Preset Section Options
-
-These options control the look and feel of the User Presets section of the card.
-
-### How it Looks
-
-<img src="images/ConfigurationOptions/preset_options_user.png?v01_20240919">
-
-### `userPresetBrowserItemsHideSource` Media Browser Hide Source
-Hide source titles displayed for media browser items.
-
-- type: boolean
-- required: false
-- default: false
-
-_YAML Example_  
-```
-userPresetBrowserItemsHideSource: false
-```  
-
-### `userPresetBrowserItemsHideTitle` Media Browser Hide Titles
-Hide titles displayed for media browser items.
+### `userPresetBrowserItemsHideTitle`
+Hide title displayed for the section browser list items.
 
 - type: boolean
 - required: false
@@ -690,261 +716,153 @@ _YAML Example_
 userPresetBrowserItemsHideTitle: false
 ```  
 
-### `userPresetBrowserItemsPerRow` Media Browser Items per Row
-Number of items to display in a single row of the media browser section form.
+### `userPresetBrowserItemsHideSubTitle`
+Hide sub-title displayed for the section browser list items.
 
-- type: integer
+- type: boolean
 - required: false
-- default: 3
-- range: 1 - 6
-
-Use a value of 1 to display the items as a vertical list.  
-Use a value of more than 1 to display the items in a horizontal list.
+- default: false
 
 _YAML Example_  
 ```
-userPresetBrowserItemsPerRow: 3
+userPresetBrowserItemsHideSubTitle: true
 ```  
 
-### `userPresetBrowserSubTitle` Section Sub-Title
-Sub-Title displayed at the top of the media browser section form.
+### `userPresetsFile`
+The path to a file stored on the local HA file system that contains UserPresetItem entries that represent the content to play.  The data in this file is stored in JSON file format.  
 
-- type: string
-- required: false
-- default: none
-
-Omit this parameter to hide the display area.  
-
-This value supports [Title Formatter Options](#title-formatter-options).
-
-_YAML Example_  
-Display the specified text along with the formatted date time of when the media list was retrieved from the configuration.  
-Renders the following:  `last updated on 5/10/2024, 10:43:20 AM`
-```
-userPresetBrowserSubTitle: last updated on { medialist.lastupdatedon }
-```  
-
-### `userPresetBrowserTitle` Section Title
-Title displayed at the top of the media browser section form.
-
-- type: string
-- required: false
-- default: none
-
-Omit this parameter to hide the display area.  
-
-This value supports [Title Formatter Options](#title-formatter-options).
-
-_YAML Example_  
-Display the specified text along with the name of the media player.  
-Renders the following:  `"Bose-ST10-1" User Presets`
-```
-userPresetBrowserTitle: '"{player.name}" User Presets'
-```  
-
-### `userPresets` User Preset Content Items
-Media content item entries that represent the content to play.
-
-- type: array of ContentItemParent objects.
-- required: false
-- default: none
-
-Omit this parameter to not define any user presets.
-
-_YAML Example_  
-The following tries to document the various popular sources that are available to play content from.  
-This is by no means a complete list.  
-Substitute your user-specific information in the various items (e.g. "yourSpotifySourceAccount" with your Spotify user-id value, "yourPandoraUserId" with your Pandora user-id value, etc).
-```
-userPresets:
-  - ContentItem:
-      Name: K-Love Radio
-      ContainerArt: 'http://cdn-profiles.tunein.com/s33828/images/logog.png?t=637986894890000000'
-      Location: '/v1/playback/station/s33828'
-      Source: TUNEIN
-      TypeValue: stationurl
-  - ContentItem:
-      Name: Spotify Playlist Daily Mix 1
-      ContainerArt: 'https://dailymix-images.scdn.co/v2/img/ab6761610000e5ebcd3f796bd7ea49ed7615a550/1/en/default'
-      Location: 'spotify:playlist:37i9dQZF1E39vTG3GurFPW'
-      Source: SPOTIFY
-      SourceAccount: yourSpotifySourceAccount
-      TypeValue: uri
-  - ContentItem:
-      Name: Spotify Artist Mercy Me
-      ContainerArt: 'https://i.scdn.co/image/ab67616d0000b27316c019c87a927829804caf0b'
-      Location: 'spotify:artist:6APm8EjxOHSYM5B4i3vT3q'
-      Source: SPOTIFY
-      SourceAccount: yourSpotifySourceAccount
-      TypeValue: uri
-  - ContentItem:
-      Name: Spotify Album Welcome to the New
-      ContainerArt: 'https://i.scdn.co/image/ab67616d0000b27316c019c87a927829804caf0b'
-      Location: 'spotify:album:6vc9OTcyd3hyzabCmsdnwE'
-      Source: SPOTIFY
-      SourceAccount: yourSpotifySourceAccount
-      TypeValue: uri
-  - ContentItem:
-      Name: Track I Still Believe
-      ContainerArt: 'https://i.scdn.co/image/ab67616d0000b27391efaaa4c9b4b311ddc428b0'
-      Location: 'spotify:track:3EtOah8NqZ1FqpQR837v0z'
-      Source: SPOTIFY
-      SourceAccount: yourSpotifySourceAccount
-      TypeValue: uri
-  - ContentItem:
-      Name: Spotify Episode We Can Do Hard Things
-      ContainerArt: 'https://i.scdn.co/image/ab6765630000ba8a31936fcc7887c8a10ba9af9d'
-      Location: 'spotify:episode:3tWDribcG7X5Q6KBx8xupp'
-      Source: SPOTIFY
-      SourceAccount: yourSpotifySourceAccount
-      TypeValue: uri
-  - ContentItem:
-      Name: Spotify Podcast K-Love On The Mic
-      ContainerArt: 'https://i.scdn.co/image/206f1a5d5e27e9516a5c0cdb06ee3ae079a78ac9'
-      Location: 'spotify:show:39EidgdUzHLZ1Wab01NiGk'
-      Source: SPOTIFY
-      SourceAccount: yourSpotifySourceAccount
-      TypeValue: uri
-  - ContentItem:
-      Name: Pandora Zach Williams Radio
-      ContainerArt: 'https://content-images.p-cdn.com/images/68/88/0d/fb/aed34095a11118d2aa7b02a2/_500W_500H.jpg'
-      Location: '126740707481236361'
-      Source: PANDORA
-      SourceAccount: yourPandoraUserId
-  - ContentItem:
-      Name: NAS Album
-      ContainerArt: http://192.168.1.1:10243/WMPNSSv4/2050238549/0_N18xMTRlOGRlOS00MDE5.jpg?albumArt=true
-      Location: '7_11412345'
-      Source: STORED_MUSIC
-      SourceAccount: 'd09708a1-5953-44bc-a413-123456789012/0'
-  - ContentItem:
-      Name: DLNA Album
-      ContainerArt: http://192.168.1.1:8085/v1/albums/983/image?_=1&amp;w=62
-      Location: 'album:983'
-      Source: LOCAL_MUSIC
-      SourceAccount: '3f205110-4a57-4e91-810a-ad949d25abb2'
-      TypeValue: album
-```  
-
-### `userPresetsFile` User Preset Content Items File
-Media content item entries that represent the content to play, stored in a JSON file format.  Use this option if you wish to share your presets among multiple card definitions.
-
-- type: array of ContentItemParent objects in JSON format
+- type: string, relative url
 - required: false
 - default: none
 
 Omit this parameter to not define any user presets in a file.
 
+Use this option if you wish to share your presets among multiple card definitions.
+
+I suggest that you place this file in your HA configration directory (e.g. where configuration.yaml resides) `www` folder (e.g. `/config/www/soundtouchplus/userpresets.json`).  Note that you can create the `www` folder if it does not exist.  Also note that you must use the `/local/` prefix in lieu of the `/config/www/` prefix.  It's weird I know, but it's the way HA looks for things in the local file system under the `www` folder.
+
 _YAML Example_  
-This will look for the file in your HA configration directory (e.g. where configuration.yaml resides) `www` folder: `/config/www/soundtouchplus/userpresets.json`.
+Loads user presets from the `/config/www/soundtouchplus/userpresets.json` location.  Note the prefix use of `/local/` instead of `/config/www/`.
 ```
 userPresetsFile: /local/soundtouchplus/userpresets.json
 ```
 _JSON File Example_  
-The following tries to document the various popular sources that are available to play content from.  
-This is by no means a complete list.  
-Substitute your user-specific information in the various items (e.g. "yourSpotifySourceAccount" with your Spotify user-id value, "yourPandoraUserId" with your Pandora user-id value, etc).
+The following tries to document the various Spotify media types that are available to play content from: playlist, artist, album, track, show (podcast), show episode, audiobook, and audiobook episode (chapter).  
 ```
 [
   {
-    "ContentItem": {
-      "Name": "K-Love Radio",
-      "ContainerArt": "http://cdn-profiles.tunein.com/s33828/images/logog.png?t=637986894890000000",
-      "Location": "/v1/playback/station/s33828",
-      "Source": "TUNEIN",
-      "TypeValue": "stationurl"
-    }
+    "name": "Daily Mix 1 (Playlist)",
+    "subtitle": "Various Artists",
+    "image_url": "https://dailymix-images.scdn.co/v2/img/ab6761610000e5ebcd3f796bd7ea49ed7615a550/1/en/default",
+    "uri": "spotify:playlist:37i9dQZF1E39vTG3GurFPW",
+    "type": "playlist"
   },
   {
-    "ContentItem": {
-      "Name": "Playlist Daily Mix 1",
-      "ContainerArt": "https://dailymix-images.scdn.co/v2/img/ab6761610000e5ebcd3f796bd7ea49ed7615a550/1/en/default",
-      "Location": "spotify:playlist:37i9dQZF1E39vTG3GurFPW",
-      "Source": "SPOTIFY",
-      "SourceAccount": "yourSpotifySourceAccount",
-      "TypeValue": "uri"
-    }
+    "name": "Mercy Me (Artist)",
+    "subtitle": "Artist",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b27316c019c87a927829804caf0b",
+    "uri": "spotify:artist:6APm8EjxOHSYM5B4i3vT3q",
+    "type": "artist"
   },
   {
-    "ContentItem": {
-      "Name": "Artist Mercy Me",
-      "ContainerArt": "https://i.scdn.co/image/ab67616d0000b27316c019c87a927829804caf0b",
-      "Location": "spotify:artist:6APm8EjxOHSYM5B4i3vT3q",
-      "Source": "SPOTIFY",
-      "SourceAccount": "yourSpotifySourceAccount",
-      "TypeValue": "uri"
-    }
+    "name": "Unseen: The Lion and the Lamb (Album)",
+    "subtitle": "Seventh Day Slumber",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b2734bfd0e91bf806bc73d736cfd",
+    "uri": "spotify:album:0LhYYU14RU6IPQ9vVMu3Yk",
+    "type": "album"
   },
   {
-    "ContentItem": {
-      "Name": "Album Welcome to the New",
-      "ContainerArt": "https://i.scdn.co/image/ab67616d0000b27316c019c87a927829804caf0b",
-      "Location": "spotify:album:6vc9OTcyd3hyzabCmsdnwE",
-      "Source": "SPOTIFY",
-      "SourceAccount": "yourSpotifySourceAccount",
-      "TypeValue": "uri"
-    }
+    "name": "I Still Believe (Track)",
+    "subtitle": "Building 429",
+    "image_url": "https://i.scdn.co/image/ab67616d0000b27391efaaa4c9b4b311ddc428b0",
+    "uri": "spotify:track:3EtOah8NqZ1FqpQR837v0z",
+    "type": "track"
   },
   {
-    "ContentItem": {
-      "Name": "Track I Still Believe",
-      "ContainerArt": "https://i.scdn.co/image/ab67616d0000b27391efaaa4c9b4b311ddc428b0",
-      "Location": "spotify:track:3EtOah8NqZ1FqpQR837v0z",
-      "Source": "SPOTIFY",
-      "SourceAccount": "yourSpotifySourceAccount",
-      "TypeValue": "uri"
-    }
+    "name": "The Ramsey Show (Podcast)",
+    "subtitle": "Podcast",
+    "image_url": "https://i.scdn.co/image/ab6765630000ba8a2ace5767b603de7ee32657de",
+    "uri": "spotify:show:5exfRPDNCBHmntEkJrlLmX",
+    "type": "show"
   },
   {
-    "ContentItem": {
-      "Name": "Episode We Can Do Hard Things",
-      "ContainerArt": "https://i.scdn.co/image/ab6765630000ba8a31936fcc7887c8a10ba9af9d",
-      "Location": "spotify:episode:3tWDribcG7X5Q6KBx8xupp",
-      "Source": "SPOTIFY",
-      "SourceAccount": "yourSpotifySourceAccount",
-      "TypeValue": "uri"
-    }
+    "name": "Don't Let Others Try To Define Your Success (Podcast Episode)",
+    "subtitle": "The Ramsey Show",
+    "image_url": "https://i.scdn.co/image/ab6765630000ba8a2ace5767b603de7ee32657de",
+    "uri": "spotify:episode:1sVbvs5emEiMYiNgZKu9UT",
+    "type": "episode"
   },
   {
-    "ContentItem": {
-      "Name": "Podcast K-Love On The Mic",
-      "ContainerArt": "https://i.scdn.co/image/206f1a5d5e27e9516a5c0cdb06ee3ae079a78ac9",
-      "Location": "spotify:show:39EidgdUzHLZ1Wab01NiGk",
-      "Source": "SPOTIFY",
-      "SourceAccount": "yourSpotifySourceAccount",
-      "TypeValue": "uri"
-    }
+    "name": "Elfstones of Shannara (Audiobook)",
+    "subtitle": "Terry Brooks",
+    "image_url": "https://i.scdn.co/image/ab676663000022a8d0264ae7ad91341a2859b281",
+    "uri": "spotify:show:74aydHJKgYz3AIq3jjBSv1",
+    "type": "show"
   },
   {
-    "ContentItem": {
-      "Name": "Zach Williams Radio",
-      "ContainerArt": "https://content-images.p-cdn.com/images/68/88/0d/fb/aed34095a11118d2aa7b02a2/_500W_500H.jpg",
-      "Location": "126740707481236361",
-      "Source": "PANDORA",
-      "SourceAccount": "yourPandoraUserId"
-    }
-  },
-  {
-    "ContentItem": {
-      "Name": "NAS Album",
-      "ContainerArt": "http://192.168.1.1:10243/WMPNSSv4/2050238549/0_N18xMTRlOGRlOS00MDE5.jpg?albumArt=true",
-      "Location": "7_11412345",
-      "Source": "STORED_MUSIC",
-      "SourceAccount": "d09708a1-5953-44bc-a413-123456789012/0"
-    }
-  },
-  {
-    "ContentItem": {
-      "Name": "DLNA Album",
-      "ContainerArt": "http://192.168.1.1:8085/v1/albums/983/image?_=1&amp;w=62",
-      "Location": "album:983",
-      "Source": "LOCAL_MUSIC",
-      "SourceAccount": "3f205110-4a57-4e91-810a-ad949d25abb2",
-      "TypeValue": "album"
-    }
+    "name": "Chapter 2 (Audiobook Episode)",
+    "subtitle": "Elfstones of Shannara",
+    "image_url": "https://i.scdn.co/image/ab676663000022a8d0264ae7ad91341a2859b281",
+    "uri": "spotify:episode:7sVra5uQv7ce9KFXY7lCzJ",
+    "type": "episode"
   }
 ]
 ```
+
+### `userPresets`
+UserPresetItem entries that represent the content to play.
+
+- type: array of IUserPresetItem objects
+- required: false
+- default: none
+
+Omit this parameter to not define any user presets in the card configuration.
+
+_YAML Example_  
+The following tries to document the various Spotify media types that are available to play content from: playlist, artist, album, track, show (podcast), show episode, audiobook, and audiobook episode (chapter).  
+```
+userPresets:
+  - name: "Daily Mix 1 (Playlist)"
+    subtitle: "Various Artists"
+    image_url: "https://dailymix-images.scdn.co/v2/img/ab6761610000e5ebcd3f796bd7ea49ed7615a550/1/en/default"
+    uri: "spotify:playlist:37i9dQZF1E39vTG3GurFPW"
+    type: "playlist"
+  - name: "Mercy Me (Artist)"
+    subtitle: "Artist"
+    image_url: "https://i.scdn.co/image/ab67616d0000b27316c019c87a927829804caf0b"
+    uri: "spotify:artist:6APm8EjxOHSYM5B4i3vT3q"
+    type: "artist"
+  - name: "Unseen: The Lion and the Lamb (Album)"
+    subtitle: "Seventh Day Slumber"
+    image_url: "https://i.scdn.co/image/ab67616d0000b2734bfd0e91bf806bc73d736cfd"
+    uri: "spotify:album:0LhYYU14RU6IPQ9vVMu3Yk"
+    type: "album"
+  - name: "I Still Believe (Track)"
+    subtitle: "Building 429"
+    image_url: "https://i.scdn.co/image/ab67616d0000b27391efaaa4c9b4b311ddc428b0"
+    uri: "spotify:track:3EtOah8NqZ1FqpQR837v0z"
+    type: "track"
+  - name: "The Ramsey Show (Podcast)"
+    subtitle: "Podcast"
+    image_url: "https://i.scdn.co/image/ab6765630000ba8a2ace5767b603de7ee32657de"
+    uri: "spotify:show:5exfRPDNCBHmntEkJrlLmX"
+    type: "show"
+  - name: "Don't Let Others Try To Define Your Success (Podcast Episode)"
+    subtitle: "The Ramsey Show"
+    image_url: "https://i.scdn.co/image/ab6765630000ba8a2ace5767b603de7ee32657de"
+    uri: "spotify:episode:1sVbvs5emEiMYiNgZKu9UT"
+    type: "episode"
+  - name: "Elfstones of Shannara (Audiobook)"
+    subtitle: "Terry Brooks"
+    image_url: "https://i.scdn.co/image/ab676663000022a8d0264ae7ad91341a2859b281"
+    uri: "spotify:show:74aydHJKgYz3AIq3jjBSv1"
+    type: "show"
+  - name: "Chapter 2 (Audiobook Episode)"
+    subtitle: "Elfstones of Shannara"
+    image_url: "https://i.scdn.co/image/ab676663000022a8d0264ae7ad91341a2859b281"
+    uri: "spotify:episode:7sVra5uQv7ce9KFXY7lCzJ"
+    type: "episode"
+```  
 
 
 ## Recently Played Section Options
@@ -953,22 +871,62 @@ These options control the look and feel of the Recently Played section of the ca
 
 ### How it Looks
 
-<img src="images/ConfigurationOptions/recently_played_options.png?v01_20240919">
+<img src="./images/config/config_editor_recents.png?v01_20240919">
 
-### `recentBrowserItemsHideSource` Media Browser Hide Source
-Hide source titles displayed for Recently Played media browser items.
+### `recentBrowserTitle`
+Title displayed at the top of the section.
 
-- type: boolean
+- type: string
 - required: false
-- default: false
+- default: none
+
+Omit this parameter to hide the title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the number of media list items found.  
+Renders the following:  `Recently Played by Todd L (25 items)`
+```
+recentBrowserTitle: Recently Played by {player.sp_user_display_name} ({medialist.itemcount} items)
+```  
+
+### `recentBrowserSubTitle`
+Sub-title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the sub-title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text.  
+Renders the following:  `click a tile item to play the content; click-hold for actions`
+```
+recentBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `recentBrowserItemsPerRow`
+Number of items to display in a single row of the section browser media list.
+
+- type: integer
+- required: false
+- default: 4
+- range: 1 - 6
+
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
 
 _YAML Example_  
 ```
-recentBrowserItemsHideSource: false
+recentBrowserItemsPerRow: 4
 ```  
 
-### `recentBrowserItemsHideTitle` Media Browser Hide Titles
-Hide titles displayed for Recently Played media browser items.
+### `recentBrowserItemsHideTitle`
+Hide title displayed for the section browser media list items.
 
 - type: boolean
 - required: false
@@ -981,12 +939,69 @@ _YAML Example_
 recentBrowserItemsHideTitle: false
 ```  
 
-### `recentBrowserItemsPerRow` Media Browser Items per Row
-Number of items to display in a single row of the Recently Played media browser section form.
+### `recentBrowserItemsHideSubTitle`
+Hide sub-title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+recentBrowserItemsHideSubTitle: true
+```  
+
+
+## Playlist Favorites Section Options
+
+These options control the look and feel of the Playlist Favorites section of the card.
+
+### How it Looks
+
+<img src="./images/config/config_editor_playlists.png?v01_20240919">
+
+### `playlistFavBrowserTitle`
+Title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the number of media list items found.  
+Renders the following:  `Playlist Favorites for Todd L (35 items)`
+```
+playlistFavBrowserTitle: Playlist Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+```  
+
+### `playlistFavBrowserSubTitle`
+Sub-title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the sub-title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text.  
+Renders the following:  `click a tile item to play the content; click-hold for actions`
+```
+playlistFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `playlistFavBrowserItemsPerRow`
+Number of items to display in a single row of the section browser media list.
 
 - type: integer
 - required: false
-- default: 3
+- default: 4
 - range: 1 - 6
 
 Use a value of 1 to display the items as a vertical list.  
@@ -994,56 +1009,11 @@ Use a value of more than 1 to display the items in a horizontal list.
 
 _YAML Example_  
 ```
-recentBrowserItemsPerRow: 3
+playlistFavBrowserItemsPerRow: 4
 ```  
 
-### `recentBrowserSubTitle` Section Sub-Title
-Sub-Title displayed at the top of the Recently Played media browser section form.
-
-- type: string
-- required: false
-- default: none
-
-Omit this parameter to hide the display area.  
-
-This value supports [Title Formatter Options](#title-formatter-options).
-
-_YAML Example_  
-Display the specified text along with the formatted date time of when the recently played media list was last updated on the device.  
-Renders the following:  `last updated on 5/10/2024, 10:43:20 AM`
-```
-recentBrowserSubTitle: last updated on {player.soundtouchplus_recents_lastupdated}
-```  
-
-### `recentBrowserTitle` Section Title
-Title displayed at the top of the Recently Played media browser section form.
-
-- type: string
-- required: false
-- default: none
-
-Omit this parameter to hide the display area.  
-
-This value supports [Title Formatter Options](#title-formatter-options).
-
-_YAML Example_  
-Display the specified text along with the name of the media player.  
-Renders the following:  `"Bose-ST10-1" Recently Played`
-```
-recentBrowserTitle: '"{player.name}" Recently Played'
-```  
-
-
-## Pandora Section Options
-
-These options control the look and feel of the Pandora section of the card.
-
-### How it Looks
-
-<img src="images/ConfigurationOptions/pandora_options.png?v01_20240919">
-
-### `pandoraBrowserItemsHideTitle` Media Browser Hide Titles
-Hide titles displayed for Pandora media browser items.
+### `playlistFavBrowserItemsHideTitle`
+Hide title displayed for the section browser media list items.
 
 - type: boolean
 - required: false
@@ -1053,15 +1023,84 @@ If the Title is hidden, then the sub-title is also hidden.
 
 _YAML Example_  
 ```
-pandoraBrowserItemsHideTitle: false
+playlistFavBrowserItemsHideTitle: false
 ```  
 
-### `pandoraBrowserItemsPerRow` Media Browser Items per Row
-Number of items to display in a single row of the Pandora media browser section form.
+### `playlistFavBrowserItemsHideSubTitle`
+Hide sub-title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playlistFavBrowserItemsHideSubTitle: true
+```  
+
+### `playlistFavBrowserItemsSortTitle`
+True to sort displayed media browser item titles by name; otherwise, False to display them in the order returned from the Spotify Web API. 
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playlistFavBrowserItemsSortTitle: true
+```  
+
+
+## Album Favorites Section Options
+
+These options control the look and feel of the Album Favorites section of the card.
+
+### How it Looks
+
+<img src="./images/config/config_editor_albums.png?v01_20240919">
+
+### `albumFavBrowserTitle`
+Title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the number of media list items found.  
+Renders the following:  `Album Favorites for Todd L (35 items)`
+```
+albumFavBrowserTitle: Album Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+```  
+
+### `albumFavBrowserSubTitle`
+Sub-title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the sub-title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text.  
+Renders the following:  `click a tile item to play the content; click-hold for actions`
+```
+albumFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `albumFavBrowserItemsPerRow`
+Number of items to display in a single row of the section browser media list.
 
 - type: integer
 - required: false
-- default: 3
+- default: 4
 - range: 1 - 6
 
 Use a value of 1 to display the items as a vertical list.  
@@ -1069,96 +1108,704 @@ Use a value of more than 1 to display the items in a horizontal list.
 
 _YAML Example_  
 ```
-pandoraBrowserItemsPerRow: 9
+albumFavBrowserItemsPerRow: 4
 ```  
 
-### `pandoraBrowserSubTitle` Section Sub-Title
-Sub-Title displayed at the top of the Pandora media browser section form.
+### `albumFavBrowserItemsHideTitle`
+Hide title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+If the Title is hidden, then the sub-title is also hidden.
+
+_YAML Example_  
+```
+albumFavBrowserItemsHideTitle: false
+```  
+
+### `albumFavBrowserItemsHideSubTitle`
+Hide sub-title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+albumFavBrowserItemsHideSubTitle: true
+```  
+
+### `albumFavBrowserItemsSortTitle`
+True to sort displayed media browser item titles by name; otherwise, False to display them in the order returned from the Spotify Web API. 
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+albumFavBrowserItemsSortTitle: true
+```  
+
+
+## Artist Favorites Section Options
+
+These options control the look and feel of the Artist Favorites section of the card.
+
+### How it Looks
+
+<img src="./images/config/config_editor_artists.png?v01_20240919">
+
+### `artistFavBrowserTitle`
+Title displayed at the top of the section.
 
 - type: string
 - required: false
 - default: none
 
-Omit this parameter to hide the display area.  
+Omit this parameter to hide the title display area.  
 
 This value supports [Title Formatter Options](#title-formatter-options).
 
 _YAML Example_  
-Display the specified text along with the formatted date time of when the media list was last refreshed.  
-Renders the following:  `refreshed on 5/10/2024, 10:43:20 AM`
+Display the specified text along with the number of media list items found.  
+Renders the following:  `Artist Favorites for Todd L (35 items)`
 ```
-pandoraBrowserSubTitle: refreshed on {medialist.lastupdatedon}
+artistFavBrowserTitle: Artist Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
 ```  
 
-### `pandoraBrowserTitle` Section Title
-Title displayed at the top of the Pandora media browser section form.
+### `artistFavBrowserSubTitle`
+Sub-title displayed at the top of the section.
 
 - type: string
 - required: false
 - default: none
 
-Omit this parameter to hide the display area.  
+Omit this parameter to hide the sub-title display area.  
 
 This value supports [Title Formatter Options](#title-formatter-options).
 
 _YAML Example_  
-Display the specified text along with the name of the media player.  
-Renders the following:  `"Bose-ST10-1" Pandora`
+Display the specified text.  
+Renders the following:  `click a tile item to play the content; click-hold for actions`
 ```
-pandoraBrowserTitle: '"{player.name}" Pandora'
+artistFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
 ```  
 
-### `pandoraSourceAccount` Source Account
-Source account (e.g. Pandora username) used to connect to the Pandora music service.  
+### `artistFavBrowserItemsPerRow`
+Number of items to display in a single row of the section browser media list.
 
-- type: string
-- required: true
-- default: none
+- type: integer
+- required: false
+- default: 4
+- range: 1 - 6
 
-This account MUST be defined in the SoundTouch device source list.
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
 
 _YAML Example_  
 ```
-pandoraSourceAccount: 'JohnSmith@yahoo.com'
+artistFavBrowserItemsPerRow: 4
 ```  
 
+### `artistFavBrowserItemsHideTitle`
+Hide title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+If the Title is hidden, then the sub-title is also hidden.
+
+_YAML Example_  
+```
+artistFavBrowserItemsHideTitle: false
+```  
+
+### `artistFavBrowserItemsHideSubTitle`
+Hide sub-title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+artistFavBrowserItemsHideSubTitle: true
+```  
+
+### `artistFavBrowserItemsSortTitle`
+True to sort displayed media browser item titles by name; otherwise, False to display them in the order returned from the Spotify Web API. 
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+artistFavBrowserItemsSortTitle: true
+```  
+
+
+## Track Favorites Section Options
+
+These options control the look and feel of the Track Favorites section of the card.
+
+### How it Looks
+
+<img src="./images/config/config_editor_tracks.png?v01_20240919">
+
+### `trackFavBrowserTitle`
+Title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the number of media list items found.  
+Renders the following:  `Track Favorites for Todd L (35 items)`
+```
+trackFavBrowserTitle: Track Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+```  
+
+### `trackFavBrowserSubTitle`
+Sub-title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the sub-title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text.  
+Renders the following:  `click a tile item to play the content; click-hold for actions`
+```
+trackFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `trackFavBrowserItemsPerRow`
+Number of items to display in a single row of the section browser media list.
+
+- type: integer
+- required: false
+- default: 4
+- range: 1 - 6
+
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
+
+_YAML Example_  
+```
+trackFavBrowserItemsPerRow: 4
+```  
+
+### `trackFavBrowserItemsHideTitle`
+Hide title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+If the Title is hidden, then the sub-title is also hidden.
+
+_YAML Example_  
+```
+trackFavBrowserItemsHideTitle: false
+```  
+
+### `trackFavBrowserItemsHideSubTitle`
+Hide sub-title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+trackFavBrowserItemsHideSubTitle: true
+```  
+
+### `trackFavBrowserItemsSortTitle`
+True to sort displayed media browser item titles by name; otherwise, False to display them in the order returned from the Spotify Web API. 
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+trackFavBrowserItemsSortTitle: true
+```  
+
+
+## Audiobook Favorites Section Options
+
+These options control the look and feel of the Audiobook Favorites section of the card.
+
+### How it Looks
+
+<img src="./images/config/config_editor_audiobooks.png?v01_20240919">
+
+### `audiobookFavBrowserTitle`
+Title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the number of media list items found.  
+Renders the following:  `Audiobook Favorites for Todd L (35 items)`
+```
+audiobookFavBrowserTitle: Audiobook Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+```  
+
+### `audiobookFavBrowserSubTitle`
+Sub-title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the sub-title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text.  
+Renders the following:  `click a tile item to play the content; click-hold for actions`
+```
+audiobookFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `audiobookFavBrowserItemsPerRow`
+Number of items to display in a single row of the section browser media list.
+
+- type: integer
+- required: false
+- default: 4
+- range: 1 - 6
+
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
+
+_YAML Example_  
+```
+audiobookFavBrowserItemsPerRow: 4
+```  
+
+### `audiobookFavBrowserItemsHideTitle`
+Hide title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+If the Title is hidden, then the sub-title is also hidden.
+
+_YAML Example_  
+```
+audiobookFavBrowserItemsHideTitle: false
+```  
+
+### `audiobookFavBrowserItemsHideSubTitle`
+Hide sub-title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+audiobookFavBrowserItemsHideSubTitle: true
+```  
+
+### `audiobookFavBrowserItemsSortTitle`
+True to sort displayed media browser item titles by name; otherwise, False to display them in the order returned from the Spotify Web API. 
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+audiobookFavBrowserItemsSortTitle: true
+```  
+
+
+## Episode Favorites Section Options
+
+These options control the look and feel of the Episode Favorites section of the card.
+
+### How it Looks
+
+<img src="./images/config/config_editor_episodes.png?v01_20240919">
+
+### `episodeFavBrowserTitle`
+Title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the number of media list items found.  
+Renders the following:  `Episode Favorites for Todd L (35 items)`
+```
+episodeFavBrowserTitle: Episode Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+```  
+
+### `episodeFavBrowserSubTitle`
+Sub-title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the sub-title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text.  
+Renders the following:  `click a tile item to play the content; click-hold for actions`
+```
+episodeFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `episodeFavBrowserItemsPerRow`
+Number of items to display in a single row of the section browser media list.
+
+- type: integer
+- required: false
+- default: 4
+- range: 1 - 6
+
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
+
+_YAML Example_  
+```
+episodeFavBrowserItemsPerRow: 4
+```  
+
+### `episodeFavBrowserItemsHideTitle`
+Hide title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+If the Title is hidden, then the sub-title is also hidden.
+
+_YAML Example_  
+```
+episodeFavBrowserItemsHideTitle: false
+```  
+
+### `episodeFavBrowserItemsHideSubTitle`
+Hide sub-title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+episodeFavBrowserItemsHideSubTitle: true
+```  
+
+### `episodeFavBrowserItemsSortTitle`
+True to sort displayed media browser item titles by name; otherwise, False to display them in the order returned from the Spotify Web API. 
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+episodeFavBrowserItemsSortTitle: true
+```  
+
+
+## Show Favorites Section Options
+
+These options control the look and feel of the Show Favorites section of the card.
+
+### How it Looks
+
+<img src="./images/config/config_editor_shows.png?v01_20240919">
+
+### `showFavBrowserTitle`
+Title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the number of media list items found.  
+Renders the following:  `Show Favorites for Todd L (35 items)`
+```
+showFavBrowserTitle: Show Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+```  
+
+### `showFavBrowserSubTitle`
+Sub-title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the sub-title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text.  
+Renders the following:  `click a tile item to play the content; click-hold for actions`
+```
+showFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `showFavBrowserItemsPerRow`
+Number of items to display in a single row of the section browser media list.
+
+- type: integer
+- required: false
+- default: 4
+- range: 1 - 6
+
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
+
+_YAML Example_  
+```
+showFavBrowserItemsPerRow: 4
+```  
+
+### `showFavBrowserItemsHideTitle`
+Hide title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+If the Title is hidden, then the sub-title is also hidden.
+
+_YAML Example_  
+```
+showFavBrowserItemsHideTitle: false
+```  
+
+### `showFavBrowserItemsHideSubTitle`
+Hide sub-title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+showFavBrowserItemsHideSubTitle: true
+```  
+
+### `showFavBrowserItemsSortTitle`
+True to sort displayed media browser item titles by name; otherwise, False to display them in the order returned from the Spotify Web API. 
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+showFavBrowserItemsSortTitle: true
+```  
+
+
+## Search Media Section Options
+
+These options control the look and feel of the Search Favorites section of the card.
+
+### How it Looks
+
+<img src="./images/config/config_editor_searchs.png?v01_20240919">
+
+### `searchMediaBrowserTitle`
+Title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text along with the number of media list items found.  
+Renders the following:  `Search Favorites for Todd L (35 items)`
+```
+searchMediaBrowserTitle: Search Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+```  
+
+### `searchMediaBrowserSubTitle`
+Sub-title displayed at the top of the section.
+
+- type: string
+- required: false
+- default: none
+
+Omit this parameter to hide the sub-title display area.  
+
+This value supports [Title Formatter Options](#title-formatter-options).
+
+_YAML Example_  
+Display the specified text.  
+Renders the following:  `click a tile item to play the content; click-hold for actions`
+```
+searchMediaBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `searchMediaBrowserSearchLimit`
+Maximum number of items to be returned by the search via the Search media browser section form.
+
+- type: integer
+- required: false
+- default: 50
+- range: 1 - 1000
+
+Note that Spotify Web API automatically limits you to 1,000 max entries per type that can
+be returned with a search.
+
+_YAML Example_  
+```
+searchMediaBrowserSearchLimit: 150
+```  
+
+### `searchMediaBrowserUseDisplaySettings`
+Use search display settings when displaying results.  
+If true, the search type values will be used for the ItemsPerRow, HideTitle, and HideSubTitle values.  
+If false, the media type values will be used for the ItemsPerRow, HideTitle, and HideSubTitle values.  
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+searchMediaBrowserUseDisplaySettings: false
+```  
+
+### `searchMediaBrowserItemsPerRow`
+Number of items to display in a single row of the section browser media list.
+
+- type: integer
+- required: false
+- default: 4
+- range: 1 - 6
+
+Use a value of 1 to display the items as a vertical list.  
+Use a value of more than 1 to display the items in a horizontal list.
+
+_YAML Example_  
+```
+searchMediaBrowserItemsPerRow: 4
+```  
+
+### `searchMediaBrowserItemsHideTitle`
+Hide title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+If the Title is hidden, then the sub-title is also hidden.
+
+_YAML Example_  
+```
+searchMediaBrowserItemsHideTitle: false
+```  
+
+### `searchMediaBrowserItemsHideSubTitle`
+Hide sub-title displayed for the section browser media list items.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+searchMediaBrowserItemsHideSubTitle: true
+```  
+
+### `searchMediaBrowserItemsSortTitle`
+True to sort displayed media browser item titles by name; otherwise, False to display them in the order returned from the Spotify Web API. 
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+searchMediaBrowserItemsSortTitle: true
+```  
 
 ## Manual Configuration Options
 
 These options are configured manually by clicking on the `Show Code Editor` button on the card editor form.
 
-### `customImageUrls` Custom Image URL's
+### `customImageUrls`
 Provides custom images to display for media items based upon a matching title name.   
 
-Also provides custom images for media items that have no covert art image url, as well as empty preset slots.
+Also provides custom images for media items that have no image url.
 
 - type: array[title: imageurl]
 - required: false
 - default: none
 
 The value array is comprised of `title:value` sub-items:
-- `title` is the track title to match on, or one of the special titles values (see below).  Any special characters in the title are removed before comparison.  For example, if the track title is `LiGhT rAiLs *ੈ✩‧₊˚` you would specify `LiGhT rAiLs` for the title value.  
+- `title` is the media title to match on, or one of the special titles values (see below).  Any special characters in the title are removed before comparison.  For example, if the media title is `LiGhT rAiLs *ੈ✩‧₊˚` you would specify `LiGhT rAiLs` for the title value.  
 
-- `imageurl` is the url path to the cover art image.  This can reside in the `config\www\` folder, can be a Home Assistant Brands icon, or a direct url to an image hosted on the web.  For images found in the `config\www\`, just use a prefix of `/local/...` (see example below).
+- `imageurl` is the url path to the cover art image.  This can reside in the `config\www\` folder, can be a Home Assistant Brands icon, or a direct url to an image hosted on the web.  For images found in the `/config/www/...`, just use a prefix of `/local/...` (see example below).
 
 The following special titles are available, and apply to various [section content](Card-Features#section-content):
-- `default` - media browser image to display when no image is present.
-- `empty preset` - media browser image to display for empty presets in the Preset section.
+- `default` - media browser image to display when no image could be resolved.
 - `playerBackground` - background image to display for the Player section when the player is powered on.  This will override the entity_picture attribute of the media player.
 - `playerOffBackground` - background image to display for the Player section when the player is powered off.  
 
 _YAML Example_  
-Provide custom images for the following track titles:
+Provide custom images for the following media titles:
+- "default" - image in the Home Assistant config www folder location (e.g. `/config/www/images/soundtouchplus_card_customimages/default.png`)
 - "My Private Playlist" - image in the Home Assistant config www folder location (e.g. `/config/www/images/soundtouchplus_card_customimages/my_private_playlist.png`).
 - "Daily Mix 1" - uses Home Assistant Brands repository image for SpotifyPlus (e.g. Spotify logo).
 - "Daily Mix 2" - uses an external CDN url to the image (e.g. `https://i.scdn.co/image/ab67616d0000b2734bfd0e91bf806bc73d736cfd`).
-- "default" - image in the Home Assistant config www folder location (e.g. `/config/www/images/soundtouchplus_card_customimages/default.png`)
-- "empty preset" - image in the Home Assistant config www folder location (e.g. `/config/www/images/soundtouchplus_card_customimages/empty_preset.png`)
 
 ```
 customImageUrls:
   default: /local/images/soundtouchplus_card_customimages/default.png
-  empty preset: /local/images/soundtouchplus_card_customimages/empty_preset.png
   My Private Playlist: /local/images/soundtouchplus_card_customimages/logo_spotify.png
   Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
   Daily Mix 2: https://brands.home-assistant.io/spotifyplus/icon.png
@@ -1169,21 +1816,36 @@ customImageUrls:
 
 The following keywords can be specified in various title fields, and are replaced with equivalent values from various sources.
 
-- `{player.name}` media player name (e.g. "LivingRoom Soundbar").
-- `{player.friendly_name}` media player friendly name (e.g. "LivingRoom Soundbar").
-- `{player.media_album_name}` currently playing media content album name (e.g. "It Is Well").
-- `{player.media_artist}` currently playing media content artist (e.g. "Kutless").
-- `{player.media_title}` currently playing media content title (e.g. "What Faith Can Do").
-- `{player.media_track}` currently playing media content track, varies by music service (e.g. "01", "What Faith Can Do", etc).
-- `{player.source}` media player current source name (e.g. "Spotify (youraccount)").
-- `{player.source_noaccount}` media player current source name (e.g. "Spotify").
-- `{player.soundtouchplus_presets_lastupdated}` Date and Time the preset list was last refreshed from the device.
-- `{player.soundtouchplus_recents_lastupdated}` Date and Time the recents list was last refreshed from the device.
-- `{player.soundtouchplus_recents_cache_lastupdated}` Date and Time the recents list cache was last refreshed from the local file system.
-- `{player.state}` media player current state (e.g. "playing", "off", etc).
-- `{config.pandorasourceaccount}` - Pandora source account named defined in the configuration.
-- `{medialist.lastupdatedon}` Date and Time the media list was last refreshed from the device; only used for services that don't have a media player `lastupdatedon` attribute.
-- `{medialist.itemcount}` Number of items in the media list.
+- Keywords related to playing media:
+  - `{player.name}` media player name (e.g. "LivingRoom Soundbar").
+  - `{player.friendly_name}` media player friendly name (e.g. "LivingRoom Soundbar").
+  - `{player.media_album_name}` currently playing media content album name (e.g. "It Is Well").
+  - `{player.media_artist}` currently playing media content artist (e.g. "Kutless").
+  - `{player.media_title}` currently playing media content title (e.g. "What Faith Can Do").
+  - `{player.media_track}` currently playing media content track (e.g. "What Faith Can Do").
+  - `{player.state}` media player current state (e.g. "playing", "off", etc).
+  - `{player.sp_context_uri}` Spotify uri for the currently playing context (e.g. "spotify:album:5ovMagVMhha9qq0OYDzXFm").  
+  - `{player.sp_playlist_name}` playlist name being played, if the current context is a playlist (e.g. "Daily Mix 1").
+  - `{player.sp_playlist_name_title}` playlist name being played along with a "Playlist: " prefix, if the current context is a playlist (e.g. "Playlist: Daily Mix 1").
+  - `{player.sp_playlist_uri}` playlist uri being played, if the current context is a playlist (e.g. "spotify:playlist:37i9dQZF1EYkqdzj48dyYq").
+
+- Keywords related to active device:
+  - `{player.source}` media player source name (e.g. "LivingRoom Soundbar").  This is also the Spotify Connect RemoteName of the selected source device.
+  - `{player.source_noaccount}` same as `{player.source}` value.
+  - `{player.sp_device_id}` Spotify device identifier that is currently active (e.g. "5d4931f9d0684b625d702eaa24137b2c1d99539c").
+  - `{player.sp_device_name}` Spotify device name that is currently active (e.g. "Bose-ST10-2").
+
+- Keywords related to active Spotify user account:
+  - `{player.sp_user_country}` country code for the active Spotify user account (e.g. "US").
+  - `{player.sp_user_display_name}` display name for the active Spotify user account (e.g. "Todd L").
+  - `{player.sp_user_email}` email address for the active Spotify user account (e.g. "youremail@gmail.com").
+  - `{player.sp_user_id}` user-id for the active Spotify user account (e.g. "31l77fh76whjfr7987fhebpfhqke").
+  - `{player.sp_user_product}` product code for the active Spotify user account (e.g. "premium").
+  - `{player.sp_user_uri}` uri for the active Spotify user account (e.g. "spotify:user:31l77fh76whjfr7987fhebpfhqke").
+
+- Keywords related to media list results:
+  - `{medialist.lastupdatedon}` Date and Time the media list was last refreshed.
+  - `{medialist.itemcount}` Number of items in the media list.
 
 For date field replacements, the JavaScript `toLocaleString()` method is used to return the formatted date using the current locale.
 
@@ -1201,19 +1863,11 @@ This section tries to document common problems that you might encounter while co
 
 Use the following index to get to where you want to be:
 * [Error - Entity id not configured](#error---entity-id-not-configured)
-* [Error - Pandora user account not configured](#error---pandora-user-account-not-configured)
 
 
 ### Error - Entity id not configured
 The `SoundTouchPlus media player entity id not configured` message appears when the entity id value has not been set to a valid SoundTouchPlus integration media player entity id value.  
 
-To fix, select a value from the [Media Player Entity Id](#entity_id-media-player-entity-id) selection box, or supply a valid `entity_id` option keyword.
+To fix, select a value from the [Media Player Entity Id](#entity_id) selection box, or supply a valid `entity_id` option keyword.
 
 <img src="images/ConfigurationOptions/error_entityid_not_configured.png?v01_20240919">
-
-### Error - Pandora user account not configured
-The `Pandora user account not configured` message appears in the Pandora section's media list when a valid Pandora user account value has not been set.  If entered manually, the user account value must match what is configured on the SoundTouch device.
-
-To fix, select a value from the [Pandora Source Account](#pandorasourceaccount-source-account) selection box, or supply a valid `pandoraSourceAccount` option keyword.
-
-<img src="images/ConfigurationOptions/error_pandora_user_not_configured.png?v01_20240919">
