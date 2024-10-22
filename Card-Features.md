@@ -1,5 +1,7 @@
 Features and functionality index.
 
+# This document is a Work In Progress for BETA test
+
 * [Card Layout](#card-layout)
 * [Section Content](#section-content)
   * [Player](#player-section)
@@ -33,7 +35,7 @@ The footer will not be shown if only one section is selected.
 
 ## Section Content
 
-Sections are enabled / disabled via [Card Configuration](./Configuration-Options#sections-card-sections).  
+Sections are enabled / disabled via the [Card Configuration `sections`](./Configuration-Options#sections) setting.  
 
 Multiple sections can be enabled in the card, but only one section is displayed at a time in the content area.  A section is selected for display by clicking on its icon located in the footer area.  In most cases, the section content is refreshed when you switch to the section.
 
