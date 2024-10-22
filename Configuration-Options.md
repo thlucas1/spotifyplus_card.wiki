@@ -16,7 +16,7 @@ Use the following index to get to where you want to be.
   * [`title`](#title-title-text) Title Text
   * [`width`](#width-card-width) Card Width
 
-# TODO LEFT OFF HERE - Anything after this is WIP!
+# TODO - Doc in progress; anything after this point is unreliable.
 
 * [Player Options](#player-section-options)
 
