@@ -95,7 +95,7 @@ Use the following index to get to where you want to be.
 Use the standard Home Assistant card picker to add the card to the dashboard.  Click on the "By Card" search option, and narrow the list of cards by typing "Spotify" in the search cards entry field.
 
 The card picker tile will look like this:
-<img src="images/config/config_cardpicker.png?v01_20241021">
+<img src="./images/config/config_cardpicker.png?v01_20241021">
 
 
 ## General Options
@@ -104,7 +104,7 @@ These options control the overall look and feel of the card.
 
 ### How it Looks
 
-<img src="images/config/config_editor_general.png?v01_20241021">
+<img src="./images/config/config_editor_general.png?v01_20241021">
 
 ### `sections` Card Sections
 Controls which sections of the card will be visible.  
