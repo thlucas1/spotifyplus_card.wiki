@@ -1778,16 +1778,21 @@ searchMediaBrowserItemsSortTitle: true
 These options are configured manually by clicking on the `Show Code Editor` button on the card editor form.
 
 ### `customImageUrls`
-Provides custom images to display for media items based upon a matching title name.   
-
-Also provides custom images for media items that have no image url.
+Collection of custom imageUrl's that can be displayed in various media browser displays.  This allows the user to override the image that is supplied by the media player service, as well as provide imageUrl's for items that do not contain an image. 
 
 - type: array[title: imageurl]
 - required: false
 - default: none
 
+Some things to keep in mind when adding entries:
+- imageUrl titles are CaSe-SeNsItIvE.
+- imageUrl titles can contain special characters, but they are removed under the covers for the comparison process.
+- you can use "local" references for the imageUrl; any spaces in the filename are replaced with "%20".
+- you can use home assistant brands for the imageUrl; "logo.png" reference is replaced with "icon.png".
+- the "default" imageUrl title is used to supply an imageUrl for items that do not have an image.
+
 The value array is comprised of `title:value` sub-items:
-- `title` is the media title to match on, or one of the special titles values (see below).  Any special characters in the title are removed before comparison.  For example, if the media title is `LiGhT rAiLs *ੈ✩‧₊˚` you would specify `LiGhT rAiLs` for the title value.  
+- `title` is the media title to match on, or one of the special title values (see below).  Any special characters in the title are removed before comparison.  For example, if the media title is `LiGhT rAiLs *ੈ✩‧₊˚` you would specify `LiGhT rAiLs` for the title value.  
 
 - `imageurl` is the url path to the cover art image.  This can reside in the `config\www\` folder, can be a Home Assistant Brands icon, or a direct url to an image hosted on the web.  For images found in the `/config/www/...`, just use a prefix of `/local/...` (see example below).
 
