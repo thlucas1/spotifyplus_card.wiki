@@ -1798,15 +1798,15 @@ The following special titles are available, and apply to various [section conten
 
 _YAML Example_  
 Provide custom images for the following media titles:
-- "default" - image in the Home Assistant config www folder location (e.g. `/config/www/images/soundtouchplus_card_customimages/default.png`)
-- "My Private Playlist" - image in the Home Assistant config www folder location (e.g. `/config/www/images/soundtouchplus_card_customimages/my_private_playlist.png`).
+- "default" - image in the Home Assistant config www folder location (e.g. `/config/www/images/spotifyplus_card_customimages/default.png`)
+- "My Private Playlist" - image in the Home Assistant config www folder location (e.g. `/config/www/images/spotifyplus_card_customimages/my_private_playlist.png`).
 - "Daily Mix 1" - uses Home Assistant Brands repository image for SpotifyPlus (e.g. Spotify logo).
 - "Daily Mix 2" - uses an external CDN url to the image (e.g. `https://i.scdn.co/image/ab67616d0000b2734bfd0e91bf806bc73d736cfd`).
 
 ```
 customImageUrls:
-  default: /local/images/soundtouchplus_card_customimages/default.png
-  My Private Playlist: /local/images/soundtouchplus_card_customimages/logo_spotify.png
+  default: /local/images/spotifyplus_card_customimages/default.png
+  My Private Playlist: /local/images/spotifyplus_card_customimages/logo_spotify.png
   Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
   Daily Mix 2: https://brands.home-assistant.io/spotifyplus/icon.png
 ```  

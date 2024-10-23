@@ -12,7 +12,7 @@ Both installation types are covered below.
 
 - On your Home Assistant sidebar menu, go to HACS > Frontend
 - Click on the 3-dot overflow menu in the upper right, and select `custom repositories` item.
-- Copy / paste `https://github.com/thlucas1/spotifyplus_card` in the Repository textbox and select `Lovelace` for the category entry.
+- Copy / paste `https://github.com/thlucas1/spotifyplus_card` in the Repository textbox and select `Dashboard` for the category entry.
 - Click on `Add` to add the custom repository.
 - You can then click on the `SpotifyPlus Card` repository entry (you may need to filter your list first to find the new entry).
 - Click on `download` to start the download. It will install the card to your `/config/www/community/spotifyplus_card` directory.
