@@ -135,6 +135,8 @@ Use the following index to get to where you want to be.
 
 * [Title Formatter Options](#title-formatter-options)
 
+* [Debug Support](#debug-support)
+
 * [Troubleshooting](#troubleshooting)
 
 
@@ -1860,6 +1862,31 @@ Renders the following:  `last updated on 5/10/2024, 10:43:20 AM`
 ```
 recentBrowserSubTitle: last updated on {player.soundtouchplus_recents_lastupdated}
 ```  
+
+
+## Debug Support
+Use the following instructions to enable / disable debugging support.  If you are having problems with the card, the developers may ask you to enable debugging and capture the output.  
+
+All debug messages are written to the browser console.
+
+### Enable Debugging - Chrome
+Use the following instructions to turn on debugging support for the card.
+
+- Open the developer tools; press F12 or right-click on the page and select "Inspect".
+- Open the console tab; in the developer tools, navigate to the "Console" tab.
+- Ensure the `Verbose` option in `All Levels` settings is checked.
+- Set the DEBUG environment variable: In the console, type the following command and press ENTER:  
+  `localStorage.setItem('debug', 'spotifyplus-card:*');`
+- Refresh the page to see the debug messages appear in the console.
+
+### Disable Debugging - Chrome
+Use the following instructions to turn off debugging support for the card.
+
+- Open the developer tools; press F12 or right-click on the page and select "Inspect".
+- Open the console tab; in the developer tools, navigate to the "Console" tab.
+- Reset the DEBUG environment variable; in the console, type the following command and press ENTER:  
+  `localStorage.setItem('debug', '');`
+- Refresh the page to ensure no debug messages are logged.
 
 
 ## Troubleshooting
