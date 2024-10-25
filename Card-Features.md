@@ -49,7 +49,7 @@ A single section can be enabled in the card, which will only show content for th
 
 ### Player Section
 
-This section will display information about the media content that is currently playing, as well as the ability to control playback and 
+This section will display information about the media content that is currently playing, as well as the ability to control playback, adjust volume / mute, add / remove favorites, and more.
 
 #### How It Looks (Masonry Format)
 <img src="./images/ui/masonry/player_track.png?v01_20241024">   
