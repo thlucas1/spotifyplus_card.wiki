@@ -49,6 +49,7 @@ A single section can be enabled in the card, which will only show content for th
   * [Artist Favorites](#artist-favorites-section)
   * [Playlist Favorites](#playlist-favorites-section)
   * [Recently Played](#recently-played-section)
+  * [Track Favorites](#track-favorites-section)
   * [User Presets](#user-presets-section)
 
 
@@ -317,7 +318,7 @@ The results are displayed in a media list that supports both icon and list forma
 <img src="images/ui/masonry/artist_favorites.png?v01_20241024">   
 
 #### How It Works
-The SpotifyPlus integration [`get_artists_followed`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-artists-followed) service is called to retrieve the list of Spotify Artist followed.
+The SpotifyPlus integration [`get_artists_followed`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-artists-followed) service is called to retrieve the list of Spotify Artists followed.
 
 Results are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
 
@@ -338,3 +339,48 @@ Information details displayed include the following:
 - `Genres` - various genres this artist is known for.
 
 A list of albums offered by the Artist is also displayed.  Album information includes the album number, title, release date, and the type of release (album, compilation, solo, etc).  You can click an item's play icon to start playing the associated content.
+
+
+## Track Favorites Section
+
+This section will display a list of Spotify Track Favorites.  
+
+Use the [Track Favorites Card Configuration Editor](./Configuration-Options#track-favorites-section-options) to change the look and feel of the section.
+
+The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
+
+#### How It Looks (Masonry Format)
+<img src="images/ui/masonry/track_favorites.png?v01_20241024">   
+
+#### How It Works
+The SpotifyPlus integration [`get_track_favorites`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-track-favorites) service is called to retrieve the list of Spotify Track favorites.
+
+Results are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
+
+You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
+
+#### Actions / Information Details - Track Favorites (Masonry Format)
+<img src="images/ui/masonry/track_favorites_actions.png?v01_20241024">   
+
+Note - a solid heart following an item indicates the item is currently a Spotify favorite; an outlined heart indicates the item is currently NOT a Spotify favorite.
+
+Track Actions available:
+- click icon that preceeds Track name to view Spotify details web-page.
+- click heart icon following Track name to add / remove Spotify Track Favorite.
+
+Album Actions available:
+- click icon that preceeds Album name to view Spotify details web-page.
+- click heart icon following Album name to add / remove Spotify Album Favorite.
+
+Artist Actions available:
+- click icon that preceeds Artist name to view Spotify details web-page.
+- click heart icon following Artist name to add / remove Spotify Artist Favorite.
+
+Information details displayed include the following:
+
+- `Track #` - number of the track as listed on the album.
+- `Duration` - track length.
+- `Released` - date the album was first released.
+- `Disc #` - disc number (usually 1 unless the album consists of more than one disc).
+- `Explicit` - whether or not the track has explicit lyrics.
+- `Links` - external links.
