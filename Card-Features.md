@@ -16,7 +16,7 @@ Card layout is comprised of header, content, and footer areas.
 
 This area is used to display a title that represents the card as a whole (e.g. "SpotifyPlus Card UI").  When displayed in the player section, the background color is a gradient that will match the cover art displayed; otherwise, it's just the card background color.
 
-The header will not be shown if the [title option](./Configuration-Options.md/#title) is empty or not configured.
+The header will not be shown if the [title option](./Configuration-Options/#title) is empty or not configured.
 
 #### How It Looks
 <img src="./images/ui/card_header.png?v01_20241024">   
@@ -94,7 +94,7 @@ For audiobook chapters, you can add / remove audiobook favorite, and add / remov
 
 This section will display a list of Spotify Connect Zeroconf Devices that have been discovered on the local network.
 
-The list of result supports both icon and list formats, based on [configuration settings](./Configuration-Options.md#devices-section-options).  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options.md#customimageurls) based on the item title, so that you can manually override the image that is displayed for a device if you like.
+The list of result supports both icon and list formats, based on [configuration settings](./Configuration-Options#devices-section-options).  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a device if you like.
 
 #### How It Looks (Masonry Format)
 <img src="./images/ui/masonry/devices.png?v01_20241024">   
