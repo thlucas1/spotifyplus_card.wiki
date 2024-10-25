@@ -46,6 +46,7 @@ A single section can be enabled in the card, which will only show content for th
   * [Player](#player-section)  
   * [Devices](#devices-section)
   * [Album Favorites](#album-favorites-section)
+  * [Artist Favorites](#artist-favorites-section)
   * [Playlist Favorites](#playlist-favorites-section)
   * [Recently Played](#recently-played-section)
   * [User Presets](#user-presets-section)
@@ -260,7 +261,7 @@ Information details displayed include the following:
 
 The Playlist description is displayed below the details.
 
-A list of tracks contained in the Playlist is also displayed.  Track information includes the track number, title, artist, album, and duration.  You can click a track play icon to start playing the associated track.
+A list of tracks contained in the Playlist is also displayed.  Track information includes the track number, title, artist, album, and duration.  You can click an item play icon to start playing the associated content.
 
 
 ## Album Favorites Section
@@ -301,4 +302,39 @@ Information details displayed include the following:
 - `Label` - record label that released the album.
 - `Copyright` - copyright information.
 
-A list of tracks contained in the Album is also displayed.  Track information includes the track number, title, artist, and duration.  You can click a track play icon to start playing the associated track.
+A list of tracks contained in the Album is also displayed.  Track information includes the track number, title, artist, and duration.  You can click an item play icon to start playing the associated content.
+
+
+## Artist Favorites Section
+
+This section will display a list of Spotify Artist Favorites.  
+
+Use the [Artist Favorites Card Configuration Editor](./Configuration-Options#artist-favorites-section-options) to change the look and feel of the section.
+
+The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
+
+#### How It Looks (Masonry Format)
+<img src="images/ui/masonry/artist_favorites.png?v01_20241024">   
+
+#### How It Works
+The SpotifyPlus integration [`get_artists_followed`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-artists-followed) service is called to retrieve the list of Spotify Artist followed.
+
+Results are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
+
+You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
+
+#### Actions / Information Details - Artist Favorites (Masonry Format)
+<img src="images/ui/masonry/artist_favorites_actions.png?v01_20241024">   
+
+Note - a solid heart following an item indicates the item is currently a Spotify favorite; an outlined heart indicates the item is currently NOT a Spotify favorite.
+
+Artist Actions available:
+- click icon that preceeds Artist name to view Spotify details web-page.
+- click heart icon following Artist name to add / remove Spotify Artist Favorite.
+
+Information details displayed include the following:
+
+- `# Followers` - total number of artist followers.
+- `Genres` - various genres this artist is known for.
+
+A list of albums offered by the Artist is also displayed.  Album information includes the album number, title, release date, and the type of release (album, compilation, solo, etc).  You can click an item play icon to start playing the associated content.
