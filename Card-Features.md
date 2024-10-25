@@ -35,7 +35,7 @@ The footer will not be shown if only one section is selected.  When displayed in
 
 ## Section Content
 
-Sections are enabled / disabled via the [Card Configuration `sections`](./Configuration-Options#sections) setting.  
+Sections are enabled / disabled via [Card Configuration](./Configuration-Options#sections) settings.  
 
 Multiple sections can be enabled in the card, but only one section is displayed at a time in the content area.  A section is selected for display by clicking on its icon located in the footer area.  In most cases, the section content is not refreshed automatically when you switch to the section; use the section refresh button to refresh the content.
 
