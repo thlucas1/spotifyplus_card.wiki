@@ -93,7 +93,7 @@ For audiobook chapters, you can add / remove audiobook favorite, and add / remov
 
 This section will display a list of Spotify Connect Zeroconf Devices that have been discovered on the local network.
 
-The list of result supports both icon and list formats, based on [configuration settings](./Configuration-Options#devices-section-options).  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a device if you like.
+The results are displayed in a media list that supports both icon and list formats based on [configuration settings](./Configuration-Options#devices-section-options).  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a device if you like.
 
 #### How It Looks (Masonry Format)
 <img src="images/ui/masonry/devices.png?v01_20241024">   
