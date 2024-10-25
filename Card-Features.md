@@ -45,6 +45,7 @@ A single section can be enabled in the card, which will only show content for th
 
   * [Player](#player-section)  
   * [Devices](#devices-section)
+  * [UserPresets](#user-presets-section)
 
 
 ### Player Section
