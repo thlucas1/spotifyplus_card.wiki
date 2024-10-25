@@ -115,24 +115,24 @@ There are currently no actions available for this section.
 
 Information details displayed include the following:
 
-- Device Name - Spotify Connect device name value (e.g. "Bose-ST10-1").
-- Brand Name - brand name of the hardware device (e.g. "Bose").
-- Model Name - model name of the hardware device (e.g. "Soundtouch").
-- Product ID - an integer enumerating the product for this partner (e.g. 70001).
-- Device ID - Unique device ID used for ZeroConf logins (e.g. "30fbc80e35598f3c242f2120413c943dfd9715fe").
-- Device Name - Zeroconf discovery device name (e.g. "Bose-ST10-1").
-- Device Type - Type of the device (e.g. "SPEAKER").
-- IP DNS Alias - Server name at which the host can be reached (e.g. "Bose-SM2-341513fbeeae.local.").
-- IP Address - IP address at which the host can be reached (e.g. "192.168.1.81").
-- Zeroconf IP Port - Port number for the Spotify Connect Zeroconf service on the host (e.g. 8200).
-- Zeroconf CPath - Spotify Connect Zeroconf CPath property value (e.g. "/zc").
-- Is Dynamic Device - True if the device is a dynamic device; otherwise, False.  
+- `Device Name` - Spotify Connect device name value (e.g. "Bose-ST10-1").
+- `Brand Name` - brand name of the hardware device (e.g. "Bose").
+- `Model Name` - model name of the hardware device (e.g. "Soundtouch").
+- `Product ID` - an integer enumerating the product for this partner (e.g. 70001).
+- `Device ID` - Unique device ID used for ZeroConf logins (e.g. "30fbc80e35598f3c242f2120413c943dfd9715fe").
+- `Device Name` - Zeroconf discovery device name (e.g. "Bose-ST10-1").
+- `Device Type` - Type of the device (e.g. "SPEAKER").
+- `IP DNS Alias` - Server name at which the host can be reached (e.g. "Bose-SM2-341513fbeeae.local.").
+- `IP Address` - IP address at which the host can be reached (e.g. "192.168.1.81").
+- `Zeroconf IP Port` - Port number for the Spotify Connect Zeroconf service on the host (e.g. 8200).
+- `Zeroconf CPath` - Spotify Connect Zeroconf CPath property value (e.g. "/zc").
+- `Is Dynamic Device` - True if the device is a dynamic device; otherwise, False.  
     Dynamic devices are Spotify Connect devices that are not found in Zeroconf discovery process, but still exist in the player device list.  These are usually Spotify Connect web or mobile players with temporary device id's.
-- Auth Token Type - Authorization Token type provided by the client (e.g. "accesstoken")
-- Cliend ID - Client id of the application (e.g. "79ebcb219e8e4e123456789000123456").
-- Library Version - Client library version that processed the Zeroconf action (e.g. "3.88.29-gc4d4bb01").
-- Group Status - SpZeroConfVars group_status field returned by SpZeroConfGetVars (e.g. "NONE").
-- Voice Support - Indicates if the device supports voice commands (e.g. "YES").
+- `Auth Token Type` - Authorization Token type provided by the client (e.g. "accesstoken")
+- `Cliend ID` - Client id of the application (e.g. "79ebcb219e8e4e123456789000123456").
+- `Library Version` - Client library version that processed the Zeroconf action (e.g. "3.88.29-gc4d4bb01").
+- `Group Status` - SpZeroConfVars group_status field returned by SpZeroConfGetVars (e.g. "NONE").
+- `Voice Support` - Indicates if the device supports voice commands (e.g. "YES").
 
 
 ### User Presets Section
@@ -162,8 +162,8 @@ There are currently no actions available for this section.
 
 Information details displayed include the following:
 
-- Name - Friendly name to display that represents the media item.
-- Sub-Title - Friendly subtitle to display that represents the media item.
-- Type - Item type (e.g. "playlist", "album", "artist", etc).
-- URI - Spotify URI value that uniquely identifies the item (e.g. spotify:album:xxxxxx, etc)
-- Origin - Origin location of the content item (e.g. `config`, `<JSON file path>`).
+- `Name` - Friendly name to display that represents the media item.
+- `Sub-Title` - Friendly subtitle to display that represents the media item.
+- `Type` - Item type (e.g. "playlist", "album", "artist", etc).
+- `URI` - Spotify URI value that uniquely identifies the item (e.g. spotify:album:xxxxxx, etc)
+- `Origin` - Origin location of the content item (e.g. `config`, `<JSON file path>`).
