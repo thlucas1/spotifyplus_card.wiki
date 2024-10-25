@@ -19,7 +19,7 @@ This area is used to display a title that represents the card as a whole (e.g. "
 The header will not be shown if the [title option](./Configuration-Options/#title) is empty or not configured.
 
 #### How It Looks
-<img src="./images/ui/card_header.png?v01_20241024">   
+<img src="images/ui/card_header.png?v01_20241024">   
 
 ### Content Area
 
@@ -31,8 +31,7 @@ This area is used to display section selection icons if multiple sections of the
 The footer will not be shown if only one section is selected.  When displayed in the player section, the background color is a gradient that will match the cover art displayed; otherwise, it's just the card background color.
 
 #### How It Looks
-<img src="./images/ui/card_footer.png?v01_20241024">   
-
+<img src="images/ui/card_footer.png?v01_20241024">   
 
 ## Section Content
 
@@ -54,7 +53,7 @@ This section will display information about the media content that is currently 
 [Configuration options](./Configuration-Options/#player-section-options) can be changed to hide / display individual controls, as well as set title and sub-title text with nowPlaying information.
 
 #### How It Looks (Masonry Format)
-<img src="./images/ui/masonry/player_track.png?v01_20241024">   
+<img src="images/ui/masonry/player_track.png?v01_20241024">   
 
 #### How It Works
 The following controls are available for controlling playback: play / pause, next track, previous track, shuffle, repeat, and actions / information details.  Seek is also available via the progress bar.  The player controls area can be completely hidden, or hide / show individual control buttons as desired.
@@ -68,14 +67,14 @@ You can also control the background opacity of the header status area and the co
 The actions / information details control will display details about the playing track, audiobook chapter, or podcast show episode.  It will also allow you to add / remove favorites based on the playing media context.
 
 #### Actions / Information Details - Track (Masonry Format)  
-<img src="./images/ui/masonry/player_track_actions.png?v01_20241024">   
+<img src="images/ui/masonry/player_track_actions.png?v01_20241024">   
 
 Track information details displayed include the track name, the album name, the artist name, track #, it's duration, when the track was released, etc.  Note that only the first artist name is listed, in the event the track has multiple artists defined.
 
 You can also add / remove track favorite, add / remove album favorite, and add / remove artist favorite.  You can also click the icon image preceding the track / album / artist name, which will open up a web-browser tab to the Spotify content page.
 
 #### Actions / Information Details - Podcast Episode (Masonry Format)
-<img src="./images/ui/masonry/player_show_actions.png?v01_20241024">   
+<img src="images/ui/masonry/player_show_actions.png?v01_20241024">   
 
 Podcast episode details displayed include the podcast episode name, podcast show name, episode release date, duration, etc.  
 
@@ -83,7 +82,7 @@ For podcast episodes, you can add / remove podcast episode favorite, and add / r
 
 
 #### Actions / Information Details - Audiobook Chapter (Masonry Format)
-<img src="./images/ui/masonry/player_audiobook_actions.png?v01_20241024">   
+<img src="images/ui/masonry/player_audiobook_actions.png?v01_20241024">   
 
 Audiobook chapter details displayed include the audiobook chapter name, audiobook name, chapter release date, duration, authors, the publisher, narrators, etc.  
 
@@ -97,7 +96,7 @@ This section will display a list of Spotify Connect Zeroconf Devices that have b
 The list of result supports both icon and list formats, based on [configuration settings](./Configuration-Options#devices-section-options).  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a device if you like.
 
 #### How It Looks (Masonry Format)
-<img src="./images/ui/masonry/devices.png?v01_20241024">   
+<img src="images/ui/masonry/devices.png?v01_20241024">   
 
 #### How It Works
 The SpotifyPlus integration [`get_spotify_connect_devices`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-spotify-connect-devices) service is called to retrieve the list of available Spotify Connect Zeroconf devices found on the local network.  It gathers detailed information about each device, including Zeroconf details (IP Address, port, cpath, etc) and device details (manufacturer, model, firmware version, etc.)
@@ -107,7 +106,7 @@ Devices are presented to the user in a media browser list format.  You can filte
 You can transfer playback to a device by clicking a device tile image.  Detailed device information and associated actions can be displayed by click-holding the device tile image; click the back button to return to the device list. 
 
 #### Actions / Information Details - Device (Masonry Format)
-<img src="./images/ui/masonry/devices_actions.png?v01_20241024">   
+<img src="images/ui/masonry/devices_actions.png?v01_20241024">   
 
 Device details displayed include the following:
 - Device Name - Spotify Connect device name value (e.g. "Bose-ST10-1").

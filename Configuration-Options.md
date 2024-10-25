@@ -146,7 +146,7 @@ Use the standard Home Assistant card picker to add the card to the dashboard.  C
 
 The card picker tile will look like this:  
 
-<img src="./images/config/cardpicker.png?v01_20241021">
+<img src="images/config/cardpicker.png?v01_20241021">
 
 Click on the `Custom: SpotifyPlus Card` entry to add the card to your dashboard, and enter the configuration editor to start configuring the card.  By default, all card sections will be enabled.  
 
@@ -159,7 +159,7 @@ These options control the overall look and feel of the card.
 
 ### How it Looks
 
-<img src="./images/config/editor_general.png?v01_20241021">
+<img src="images/config/editor_general.png?v01_20241021">
 
 ### `sections`
 Controls which sections of the card will be visible.  
@@ -296,7 +296,7 @@ The following document the options for the Header Status area of the Player sect
 
 ### How it Looks
 
-<img src="./images/config/editor_player_header.png?v01_20241024">
+<img src="images/config/editor_player_header.png?v01_20241024">
 
 ### `playerHeaderTitle`
 Title displayed in the header area of the Player section form.
@@ -413,7 +413,7 @@ The following document the options for the Media Controls area of the Player sec
 
 ### How it Looks
 
-<img src="./images/config/editor_player_controls.png?v01_20241024">
+<img src="images/config/editor_player_controls.png?v01_20241024">
 
 ### `playerControlsHideShuffle`
 Hide shuffle button in the controls area of the Player section form.
@@ -505,7 +505,7 @@ The following document the options for the Volume Controls area of the Player se
 
 ### How it Looks
 
-<img src="./images/config/editor_player_volume.png?v01_20241024">
+<img src="images/config/editor_player_volume.png?v01_20241024">
 
 ### `playerControlsBackgroundColor`
 Color value for the Player controls area background gradient, in #HHRRGGBB format.  
@@ -563,7 +563,7 @@ These options control the look and feel of the Devices section of the card.
 
 ### How it Looks
 
-<img src="./images/config/editor_devices.png?v01_20241024">
+<img src="images/config/editor_devices.png?v01_20241024">
 
 ### `deviceBrowserTitle`
 Title displayed at the top of the section.
@@ -650,7 +650,7 @@ These options control the look and feel of the UserPreset section of the card.
 
 ### How it Looks
 
-<img src="./images/config/editor_userpresets.png?v01_20241024">
+<img src="images/config/editor_userpresets.png?v01_20241024">
 
 ### `userPresetBrowserTitle`
 Title displayed at the top of the section.
@@ -873,7 +873,7 @@ These options control the look and feel of the Recently Played section of the ca
 
 ### How it Looks
 
-<img src="./images/config/editor_recents.png?v01_20241024">
+<img src="images/config/editor_recents.png?v01_20241024">
 
 ### `recentBrowserTitle`
 Title displayed at the top of the section.
@@ -960,7 +960,7 @@ These options control the look and feel of the Playlist Favorites section of the
 
 ### How it Looks
 
-<img src="./images/config/editor_playlists.png?v01_20241024">
+<img src="images/config/editor_playlists.png?v01_20241024">
 
 ### `playlistFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1059,7 +1059,7 @@ These options control the look and feel of the Album Favorites section of the ca
 
 ### How it Looks
 
-<img src="./images/config/editor_albums.png?v01_20241024">
+<img src="images/config/editor_albums.png?v01_20241024">
 
 ### `albumFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1158,7 +1158,7 @@ These options control the look and feel of the Artist Favorites section of the c
 
 ### How it Looks
 
-<img src="./images/config/editor_artists.png?v01_20241024">
+<img src="images/config/editor_artists.png?v01_20241024">
 
 ### `artistFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1257,7 +1257,7 @@ These options control the look and feel of the Track Favorites section of the ca
 
 ### How it Looks
 
-<img src="./images/config/editor_tracks.png?v01_20241024">
+<img src="images/config/editor_tracks.png?v01_20241024">
 
 ### `trackFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1356,7 +1356,7 @@ These options control the look and feel of the Audiobook Favorites section of th
 
 ### How it Looks
 
-<img src="./images/config/editor_audiobooks.png?v01_20241024">
+<img src="images/config/editor_audiobooks.png?v01_20241024">
 
 ### `audiobookFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1455,7 +1455,7 @@ These options control the look and feel of the Episode Favorites section of the 
 
 ### How it Looks
 
-<img src="./images/config/editor_episodes.png?v01_20241024">
+<img src="images/config/editor_episodes.png?v01_20241024">
 
 ### `episodeFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1554,7 +1554,7 @@ These options control the look and feel of the Show Favorites section of the car
 
 ### How it Looks
 
-<img src="./images/config/editor_shows.png?v01_20241024">
+<img src="images/config/editor_shows.png?v01_20241024">
 
 ### `showFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1653,7 +1653,7 @@ These options control the look and feel of the Search Favorites section of the c
 
 ### How it Looks
 
-<img src="./images/config/editor_search.png?v01_20241024">
+<img src="images/config/editor_search.png?v01_20241024">
 
 ### `searchMediaBrowserTitle`
 Title displayed at the top of the section.
