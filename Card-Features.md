@@ -16,7 +16,7 @@ Card layout is comprised of header, content, and footer areas.
 
 This area is used to display a title that represents the card as a whole (e.g. "SpotifyPlus Card UI").  When displayed in the player section, the background color is a gradient that will match the cover art displayed; otherwise, it's just the card background color.
 
-The header will not be shown if the [title option](./Configuration-Options/#title) is empty or not configured.
+The header will not be shown if the [title option](./Configuration-Options#title) is empty or not configured.
 
 #### How It Looks
 <img src="images/ui/card_header.png?v01_20241024">   
@@ -50,7 +50,7 @@ A single section can be enabled in the card, which will only show content for th
 
 This section will display information about the media content that is currently playing, as well as the ability to control playback, adjust volume / mute, add / remove favorites, and more.
 
-[Configuration options](./Configuration-Options/#player-section-options) can be changed to hide / display individual controls, as well as set title and sub-title text with nowPlaying information.
+[Configuration options](./Configuration-Options#player-section-options) can be changed to hide / display individual controls, as well as set title and sub-title text with nowPlaying information.
 
 #### How It Looks (Masonry Format)
 <img src="images/ui/masonry/player_track.png?v01_20241024">   
