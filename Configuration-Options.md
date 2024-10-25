@@ -295,8 +295,7 @@ These options control the look and feel of the Player section of the card.  This
 The following document the options for the Header Status area of the Player section.  This area contains the progress bar, the section title text, and 2 lines of sub-title text.  All text fields can be customized using [Title Formatter Options](#title-formatter-options).
 
 ### How it Looks
-![image](./images/config/editor_player_header.png?v01_20241024) 
-
+![image](/images/config/editor_player_header.png?v01_20241025) 
 
 ### `playerHeaderTitle`
 Title displayed in the header area of the Player section form.
