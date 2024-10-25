@@ -51,7 +51,7 @@ A single section can be enabled in the card, which will only show content for th
   * [Playlist Favorites](#playlist-favorites-section)
   * [Recently Played](#recently-played-section)
   * [Show Favorites](#show-favorites-section)
-  * [Show Episode Favorites](#episode-favorites-section)
+  * [Show Episode Favorites](#show-episode-favorites-section)
   * [Track Favorites](#track-favorites-section)
   * [User Presets](#user-presets-section)
 
