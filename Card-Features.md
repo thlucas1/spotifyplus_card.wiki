@@ -206,7 +206,6 @@ Album Actions available:
 
 Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
-- Add to Spotify Artist Favorites: click heart icon following Artist name.
 - click heart icon following Artist name to add / remove Spotify Artist Favorite.
 
 Information details displayed include the following:
