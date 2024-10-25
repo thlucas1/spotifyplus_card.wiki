@@ -4,8 +4,6 @@ Card features and functionality index.
 
 * [Card Layout](#card-layout)  
 * [Section Content](#section-content)  
-  * [Player](#player-section)  
-  * [Devices](#devices-section)
 
 
 ## Card Layout
@@ -44,6 +42,9 @@ A single section can be enabled in the card, which will only show content for th
  By default, all sections of the card are enabled.
 
  The following are detailed explanations of the individual sections.
+
+  * [Player](#player-section)  
+  * [Devices](#devices-section)
 
 
 ### Player Section
@@ -93,7 +94,9 @@ For audiobook chapters, you can add / remove audiobook favorite, and add / remov
 
 This section will display a list of Spotify Connect Zeroconf Devices that have been discovered on the local network.
 
-The results are displayed in a media list that supports both icon and list formats based on [configuration settings](./Configuration-Options#devices-section-options).  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a device if you like.
+Use the [Devices Card Configuration Editor](/Configuration-Options#devices-section-options) to change the look and feel of the section.
+
+The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Looks (Masonry Format)
 <img src="images/ui/masonry/devices.png?v01_20241024">   
@@ -101,14 +104,17 @@ The results are displayed in a media list that supports both icon and list forma
 #### How It Works
 The SpotifyPlus integration [`get_spotify_connect_devices`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-spotify-connect-devices) service is called to retrieve the list of available Spotify Connect Zeroconf devices found on the local network.  It gathers detailed information about each device, including Zeroconf details (IP Address, port, cpath, etc) and device details (manufacturer, model, firmware version, etc).
 
-Devices are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
+Results are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
 
-You can transfer playback to a device by clicking a device tile image.  Detailed device information and associated actions can be displayed by click-holding the device tile image; click the back button to return to the device list. 
+You can transfer playback to a device by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list. 
 
 #### Actions / Information Details - Device (Masonry Format)
 <img src="images/ui/masonry/devices_actions.png?v01_20241024">   
 
-Device details displayed include the following:
+There are currently no actions available for this section.
+
+Information details displayed include the following:
+
 - Device Name - Spotify Connect device name value (e.g. "Bose-ST10-1").
 - Brand Name - brand name of the hardware device (e.g. "Bose").
 - Model Name - model name of the hardware device (e.g. "Soundtouch").
@@ -127,3 +133,37 @@ Device details displayed include the following:
 - Library Version - Client library version that processed the Zeroconf action (e.g. "3.88.29-gc4d4bb01").
 - Group Status - SpZeroConfVars group_status field returned by SpZeroConfGetVars (e.g. "NONE").
 - Voice Support - Indicates if the device supports voice commands (e.g. "YES").
+
+
+### User Presets Section
+
+This section will display a list of user-defined presets.  Note that these presets are not part of your Spotify profile, but are part of the SpotifyPlus Card configuration.  They allow you to define frequently used link to Spotify content for quick and easy access.
+
+Use the [User Presets Card Configuration Editor](/Configuration-Options#userpreset-section-options) to change the look and feel of the section.
+
+These presets can be defined directly in the card configuration, or defined in a JSON-formatted file that can be shared among cards.
+
+The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
+
+#### How It Looks (Masonry Format)
+<img src="images/ui/masonry/userpresets.png?v01_20241024">   
+
+#### How It Works
+The SpotifyPlus Card retrieves the list of presets from the card configuration, as well as from the specified JSON-formatted file.
+
+Results are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
+
+You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
+
+#### Actions / Information Details - Device (Masonry Format)
+<img src="images/ui/masonry/userpresets_actions.png?v01_20241024">   
+
+There are currently no actions available for this section.
+
+Information details displayed include the following:
+
+- Name - Friendly name to display that represents the media item.
+- Sub-Title - Friendly subtitle to display that represents the media item.
+- Type - Item type (e.g. "playlist", "album", "artist", etc).
+- URI - Spotify URI value that uniquely identifies the item (e.g. spotify:album:xxxxxx, etc)
+- Origin - Origin location of the content item (e.g. `config`, `<JSON file path>`).
