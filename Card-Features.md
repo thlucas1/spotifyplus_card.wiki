@@ -66,6 +66,23 @@ This section will display information about the media content that is currently 
 #### How It Looks (Masonry Format)
 <img src="images/ui/masonry/player_track.png?v01_20241024">   
 
+The Player section is divided into 4 separate parts:  
+
+  - A header area, used to display nowPlaying media information.  
+    <img src="images/ui/player_header.png?v01_20241024">   
+
+  - A body area, used to display action / information details.  
+
+    <img src="images/ui/player_body.png?v01_20241024">   
+
+  - A media controls area, used to display transport control buttons.  
+
+    <img src="images/ui/player_controls.png?v01_20241024">   
+
+  - A volume controls area, used to display volume and power control buttons.  
+
+    <img src="images/ui/player_volume.png?v01_20241024">   
+
 #### How It Works
 The following controls are available for controlling playback: play / pause, next track, previous track, shuffle, repeat, and actions / information details.  Seek is also available via the progress bar.  The player controls area can be completely hidden, or individual control buttons can be shown / hidden as desired.
 
