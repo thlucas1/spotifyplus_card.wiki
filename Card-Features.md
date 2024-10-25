@@ -6,32 +6,32 @@ Card features and functionality index.
 * [Section Content](#section-content)  
 
 
-## Card Layout
+### Card Layout
 
 Card layout is comprised of header, content, and footer areas.  
 
-### Header Area
+#### Header Area
 
 This area is used to display a title that represents the card as a whole (e.g. "SpotifyPlus Card UI").  When displayed in the player section, the background color is a gradient that will match the cover art displayed; otherwise, it's just the card background color.
 
 The header will not be shown if the [title option](./Configuration-Options#title) is empty or not configured.
 
-#### How It Looks
+##### How It Looks
 <img src="images/ui/card_header.png?v01_20241024">   
 
-### Content Area
+#### Content Area
 
 This area is used to display selected section content.  Please refer to the [Section Content](#section-content) topic below for more details about the different sections.
 
-### Footer Area
+#### Footer Area
 
 This area is used to display section selection icons if multiple sections of the card are enabled.  
 The footer will not be shown if only one section is selected.  When displayed in the player section, the background color is a gradient that will match the cover art displayed; otherwise, it's just the card background color.
 
-#### How It Looks
+##### How It Looks
 <img src="images/ui/card_footer.png?v01_20241024">   
 
-## Section Content
+### Section Content
 
 Sections are enabled / disabled via [Card Configuration](./Configuration-Options#sections) settings.  
 
@@ -50,7 +50,7 @@ A single section can be enabled in the card, which will only show content for th
   * [User Presets](#user-presets-section)
 
 
-### Player Section
+## Player Section
 
 This section will display information about the media content that is currently playing, as well as the ability to control playback, adjust volume, mute, add / remove favorites, and more.
 
@@ -93,7 +93,7 @@ Audiobook chapter details displayed include the audiobook chapter name, audioboo
 For audiobook chapters, you can add / remove audiobook favorite, and add / remove audiobook chapter favorite.  You can also click the icon image preceding the audiobook chapter / audiobook name, which will open up a web-browser tab to the Spotify content page.
 
 
-### Devices Section
+## Devices Section
 
 This section will display a list of Spotify Connect Zeroconf Devices that have been discovered on the local network.
 
@@ -138,7 +138,7 @@ Information details displayed include the following:
 - `Voice Support` - Indicates if the device supports voice commands (e.g. "YES").
 
 
-### Recently Played Section
+## Recently Played Section
 
 This section will display a list of Spotify recently played track content.  
 
@@ -185,7 +185,7 @@ Information details displayed include the following:
 - `Links` - external links.
 
 
-### User Presets Section
+## User Presets Section
 
 This section will display a list of user-defined presets.  Note that these presets are not part of your Spotify profile, but are part of the SpotifyPlus Card configuration.  They allow you to define frequently used link to Spotify content for quick and easy access.
 
@@ -219,7 +219,7 @@ Information details displayed include the following:
 - `Origin` - Origin location of the content item (e.g. `config`, `<JSON file path>`).
 
 
-### Playlist Favorites Section
+## Playlist Favorites Section
 
 This section will display a list of Spotify Playlist Favorites.  
 
