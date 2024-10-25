@@ -48,7 +48,7 @@ A single section can be enabled in the card, which will only show content for th
 
 ### Player Section
 
-This section will display information about the media content that is currently playing, as well as the ability to control playback, adjust volume / mute, add / remove favorites, and more.
+This section will display information about the media content that is currently playing, as well as the ability to control playback, adjust volume, mute, add / remove favorites, and more.
 
 [Configuration options](./Configuration-Options#player-section-options) can be changed to hide / display individual controls, as well as set title and sub-title text with nowPlaying information.
 
@@ -56,9 +56,9 @@ This section will display information about the media content that is currently 
 <img src="images/ui/masonry/player_track.png?v01_20241024">   
 
 #### How It Works
-The following controls are available for controlling playback: play / pause, next track, previous track, shuffle, repeat, and actions / information details.  Seek is also available via the progress bar.  The player controls area can be completely hidden, or hide / show individual control buttons as desired.
+The following controls are available for controlling playback: play / pause, next track, previous track, shuffle, repeat, and actions / information details.  Seek is also available via the progress bar.  The player controls area can be completely hidden, or individual control buttons can be shown / hidden as desired.
 
-The following volume related controls are available: mute, and a slider control to adjust volume to any amount between 0 - 100 percent.  The volume controls area can be completely hidden, or hide / show individual volume control buttons as desired.
+The following volume related controls are available: mute, and a slider control to adjust volume to any amount between 0 - 100 percent.  The volume controls area can be completely hidden, or individual control buttons can be shown / hidden as desired.
 
 A power on / off button is also available to turn the media player on / off as desired.  When power off is selected, the underlying Spotify Player is placed in a paused state.
 
