@@ -99,7 +99,7 @@ The results are displayed in a media list that supports both icon and list forma
 <img src="images/ui/masonry/devices.png?v01_20241024">   
 
 #### How It Works
-The SpotifyPlus integration [`get_spotify_connect_devices`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-spotify-connect-devices) service is called to retrieve the list of available Spotify Connect Zeroconf devices found on the local network.  It gathers detailed information about each device, including Zeroconf details (IP Address, port, cpath, etc) and device details (manufacturer, model, firmware version, etc.)
+The SpotifyPlus integration [`get_spotify_connect_devices`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-spotify-connect-devices) service is called to retrieve the list of available Spotify Connect Zeroconf devices found on the local network.  It gathers detailed information about each device, including Zeroconf details (IP Address, port, cpath, etc) and device details (manufacturer, model, firmware version, etc).
 
 Devices are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
 
