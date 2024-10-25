@@ -45,6 +45,7 @@ A single section can be enabled in the card, which will only show content for th
 
   * [Player](#player-section)  
   * [Devices](#devices-section)
+  * [Playlist Favorites](#playlist-favorites-section)
   * [Recently Played](#recently-played-section)
   * [User Presets](#user-presets-section)
 
@@ -137,40 +138,6 @@ Information details displayed include the following:
 - `Voice Support` - Indicates if the device supports voice commands (e.g. "YES").
 
 
-### User Presets Section
-
-This section will display a list of user-defined presets.  Note that these presets are not part of your Spotify profile, but are part of the SpotifyPlus Card configuration.  They allow you to define frequently used link to Spotify content for quick and easy access.
-
-Use the [User Presets Card Configuration Editor](./Configuration-Options#userpreset-section-options) to change the look and feel of the section.
-
-These presets can be defined directly in the card configuration, or defined in a JSON-formatted file that can be shared among cards.
-
-The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
-
-#### How It Looks (Masonry Format)
-<img src="images/ui/masonry/userpresets.png?v01_20241024">   
-
-#### How It Works
-The SpotifyPlus Card retrieves the list of presets from the card configuration, as well as from the specified JSON-formatted file.
-
-Results are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
-
-You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
-
-#### Actions / Information Details - User Preset (Masonry Format)
-<img src="images/ui/masonry/userpresets_actions.png?v01_20241024">   
-
-There are currently no actions available for this section.
-
-Information details displayed include the following:
-
-- `Name` - Friendly name to display that represents the media item.
-- `Sub-Title` - Friendly subtitle to display that represents the media item.
-- `Type` - Item type (e.g. "playlist", "album", "artist", etc).
-- `URI` - Spotify URI value that uniquely identifies the item (e.g. spotify:album:xxxxxx, etc)
-- `Origin` - Origin location of the content item (e.g. `config`, `<JSON file path>`).
-
-
 ### Recently Played Section
 
 This section will display a list of Spotify recently played track content.  
@@ -216,3 +183,80 @@ Information details displayed include the following:
 - `Disc #` - disc number (usually 1 unless the album consists of more than one disc).
 - `Explicit` - whether or not the track has explicit lyrics.
 - `Links` - external links.
+
+
+### User Presets Section
+
+This section will display a list of user-defined presets.  Note that these presets are not part of your Spotify profile, but are part of the SpotifyPlus Card configuration.  They allow you to define frequently used link to Spotify content for quick and easy access.
+
+Use the [User Presets Card Configuration Editor](./Configuration-Options#userpreset-section-options) to change the look and feel of the section.
+
+These presets can be defined directly in the card configuration, or defined in a JSON-formatted file that can be shared among cards.
+
+The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
+
+#### How It Looks (Masonry Format)
+<img src="images/ui/masonry/userpresets.png?v01_20241024">   
+
+#### How It Works
+The SpotifyPlus Card retrieves the list of presets from the card configuration, as well as from the specified JSON-formatted file.
+
+Results are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
+
+You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
+
+#### Actions / Information Details - User Preset (Masonry Format)
+<img src="images/ui/masonry/userpresets_actions.png?v01_20241024">   
+
+There are currently no actions available for this section.
+
+Information details displayed include the following:
+
+- `Name` - Friendly name to display that represents the media item.
+- `Sub-Title` - Friendly subtitle to display that represents the media item.
+- `Type` - Item type (e.g. "playlist", "album", "artist", etc).
+- `URI` - Spotify URI value that uniquely identifies the item (e.g. spotify:album:xxxxxx, etc)
+- `Origin` - Origin location of the content item (e.g. `config`, `<JSON file path>`).
+
+
+### Playlist Favorites Section
+
+This section will display a list of Spotify Playlist Favorites.  
+
+Note that Spotify does not return playlists, audiobook, or podcast episodes in this list (tracks only).  Spotify currently limits the maximum number of items returned to 50.
+
+Use the [Playlist Favorites Card Configuration Editor](./Configuration-Options#playlist-favorites-section-options) to change the look and feel of the section.
+
+The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
+
+#### How It Looks (Masonry Format)
+<img src="images/ui/masonry/playlist_favorites.png?v01_20241024">   
+
+#### How It Works
+The SpotifyPlus integration [`get_playlist_favorites`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-playlist-favorites) service is called to retrieve the list of Spotify playlist favorites.
+
+Results are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
+
+You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
+
+#### Actions / Information Details - Playlist Favorites (Masonry Format)
+<img src="images/ui/masonry/playlist_favorites_actions.png?v01_20241024">   
+
+Note - a solid heart following an item indicates the item is currently a Spotify favorite; an outlined heart indicates the item is currently NOT a Spotify favorite.
+
+Playlist Actions available:
+- click icon that preceeds Playlist name to view Spotify details web-page.
+- click heart icon following Playlist name to add / remove Spotify Playlist Favorite.
+
+Information details displayed include the following:
+
+- `# Tracks` - number of tracks in the list.
+- `Collaborative?` - true if the owner allows other users to modify the playlist; otherwise, false.
+- `# Followers` - total number of followers.
+- `Public?` - playlist's public/private status - true if public; otherwise, False
+- `Snapshot ID` - version identifier for the current playlist; can be supplied in other requests to target a specific playlist version.
+- `Owned By` - user who owns the playlist; click to view Spotify user details web-page.
+
+The playlist description is displayed below the details.
+
+A list of tracks contained in the playlist is also displayed.  Track information includes the track number, title, artist, album, and duration.  You can click a track play icon to start playing the associated track.
