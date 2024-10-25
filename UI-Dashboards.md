@@ -8,10 +8,15 @@ The following dashboards are useful to me in my environment, so I thought I woul
 ## Masonry Dashboard Configuration
 This example will configure the card to be used on a masonry dashboard.  This is the configuration I used when putting together the card documentation.
 
-### How it Looks
-<img src="images/ui/masonry/player_track.png?v01_20241024">   
+Don't care how it looks?  Jump to the [YAML definition](#masonry-dashboard-configuration-yaml).
 
-### Lovelace UI Card Definition
+### How it Looks
+<img src="images/ui/masonry/player_track.png?v01_20241024" style="width:400px; height:400px;">   
+<img src="images/ui/masonry/player_audiobook.png?v01_20241024" style="width:400px; height:400px;">   
+<img src="images/ui/masonry/player_show.png?v01_20241024" style="width:400px; height:400px;">   
+<img src="images/ui/masonry/album_favorites.png?v01_20241024" style="width:400px; height:400px;">   
+
+### Masonry Dashboard Configuration YAML
 Add the following YAML to a masonry dashboard of your choice.
 
 TODO - make the following changes to the yaml:
@@ -118,10 +123,13 @@ userPresets:
 ## Panel Dashboard Configuration
 This example will configure the card to be used on a panel dashboard.  It will utilize 100% of the space on the dashboard. 
 
-### How it Looks
-<img src="images/ui/masonry/player_track.png?v01_20241024">   
+Don't care how it looks?  Jump to the [YAML definition](#panel-dashboard-configuration-yaml).
 
-### Lovelace UI Card Definition
+### How it Looks
+<img src="images/ui/panel/player_track.png?v01_20241024"  style="width:450px; height:300px;">   
+<img src="images/ui/panel/player_show.png?v01_20241024"  style="width:450px; height:300px;">   
+
+### Panel Dashboard Configuration YAML
 Add the following YAML to a masonry dashboard of your choice.
 
 TODO - make the following changes to the yaml:
