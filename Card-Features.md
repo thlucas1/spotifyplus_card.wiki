@@ -94,7 +94,7 @@ For audiobook chapters, you can add / remove audiobook favorite, and add / remov
 
 This section will display a list of Spotify Connect Zeroconf Devices that have been discovered on the local network.
 
-Use the [Devices Card Configuration Editor](/Configuration-Options#devices-section-options) to change the look and feel of the section.
+Use the [Devices Card Configuration Editor](./Configuration-Options#devices-section-options) to change the look and feel of the section.
 
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
@@ -139,7 +139,7 @@ Information details displayed include the following:
 
 This section will display a list of user-defined presets.  Note that these presets are not part of your Spotify profile, but are part of the SpotifyPlus Card configuration.  They allow you to define frequently used link to Spotify content for quick and easy access.
 
-Use the [User Presets Card Configuration Editor](/Configuration-Options#userpreset-section-options) to change the look and feel of the section.
+Use the [User Presets Card Configuration Editor](./Configuration-Options#userpreset-section-options) to change the look and feel of the section.
 
 These presets can be defined directly in the card configuration, or defined in a JSON-formatted file that can be shared among cards.
 
