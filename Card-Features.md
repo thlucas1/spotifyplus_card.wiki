@@ -43,13 +43,14 @@ A single section can be enabled in the card, which will only show content for th
 
  The following are detailed explanations of the individual sections.
 
-  * [Player](#player-section)  
-  * [Devices](#devices-section)
   * [Album Favorites](#album-favorites-section)
   * [Artist Favorites](#artist-favorites-section)
   * [Audiobook Favorites](#audiobook-favorites-section)
+  * [Devices](#devices-section)
+  * [Player](#player-section)  
   * [Playlist Favorites](#playlist-favorites-section)
   * [Recently Played](#recently-played-section)
+  * [Search Spotify Media](#search-spotify-media-section)
   * [Show Favorites](#show-favorites-section)
   * [Show Episode Favorites](#show-episode-favorites-section)
   * [Track Favorites](#track-favorites-section)
@@ -508,3 +509,31 @@ Information details displayed include the following:
 The Episode description is displayed below the details.
 
 
+## Search Spotify Media Section
+
+This section will search Spotify catalog information about the selected type that match a keyword string.  The search type can be any of the following: Albums, Artists, Audiobooks, Episodes, Playlists, Shows, or Tracks.
+
+Use the [Search Card Configuration Editor](./Configuration-Options#search-media-section-options) to change the look and feel of the section.
+
+The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
+
+#### How It Looks (Masonry Format)
+This example shows the Playlist search results; other search types are similar.  
+<img src="images/ui/masonry/search_playlists.png?v01_20241024">   
+
+#### How It Works
+The following SpotifyPlus integration services are called to search Spotify for content:
+- [`search_albums`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#search-albums)
+- [`search_artists`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#search-artists)
+- [`search_audiobooks`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#search-audiobooks)
+- [`search_episodes`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#search-episodes)
+- [`search_playlists`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#search-playlists)
+- [`search_shows`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#search-shows)
+- [`search_tracks`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#search-tracks)
+
+Results are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
+
+You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
+
+#### Actions / Information Details - Playlist Favorites (Masonry Format)
+Actions and information details are the same as displayed by the individual sections.  Please refer to the individual [Section Content](#section-content) types for their respective actions / information details.
