@@ -1,5 +1,13 @@
 The following dashboards are useful to me in my environment, so I thought I would post them here in case anyone else finds them useful.
 
+<style>
+.smallimg {
+  img {
+    max-width: 25%;
+  }
+}  
+</style>
+
 # Index
 * [Masonry Dashboard Configuration](#masonry-dashboard-configuration)
 * [Panel Dashboard Configuration](#panel-dashboard-configuration)
@@ -11,10 +19,12 @@ This example will configure the card to be used on a masonry dashboard.  This is
 Don't care how it looks?  Jump to the [YAML definition](#masonry-dashboard-configuration-yaml).
 
 ### How it Looks
-<img src="images/ui/masonry/player_track.png?v01_20241024" style="width:400px; height:400px;">   
-<img src="images/ui/masonry/player_audiobook.png?v01_20241024" style="width:400px; height:400px;">   
-<img src="images/ui/masonry/player_show.png?v01_20241024" style="width:400px; height:400px;">   
-<img src="images/ui/masonry/album_favorites.png?v01_20241024" style="width:400px; height:400px;">   
+<div class="smallimg">
+  <img src="images/ui/masonry/player_track.png?v01_20241024">   
+  <img src="images/ui/masonry/player_audiobook.png?v01_20241024">   
+  <img src="images/ui/masonry/player_show.png?v01_20241024">   
+  <img src="images/ui/masonry/album_favorites.png?v01_20241024">   
+</div>
 
 ### Masonry Dashboard Configuration YAML
 Add the following YAML to a masonry dashboard of your choice.
@@ -126,8 +136,10 @@ This example will configure the card to be used on a panel dashboard.  It will u
 Don't care how it looks?  Jump to the [YAML definition](#panel-dashboard-configuration-yaml).
 
 ### How it Looks
-<img src="images/ui/panel/player_track.png?v01_20241024" style="width:400px; height:200px;">   
-<img src="images/ui/panel/player_show.png?v01_20241024" style="width:400px; height:200px;">   
+<div class="smallimg">
+  <img src="images/ui/panel/player_track.png?v01_20241024">   
+  <img src="images/ui/panel/player_show.png?v01_20241024">   
+</div>
 
 ### Panel Dashboard Configuration YAML
 Add the following YAML to a masonry dashboard of your choice.
