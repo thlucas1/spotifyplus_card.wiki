@@ -51,7 +51,7 @@ A single section can be enabled in the card, which will only show content for th
 
 This section will display information about the media content that is currently playing, as well as the ability to control playback, adjust volume / mute, add / remove favorites, and more.
 
-[Configuration options](./Configuration-Options.md/#player-section-options) can be changed to hide / display individual controls, as well as set title and sub-title text with nowPlaying information.
+[Configuration options](./Configuration-Options/#player-section-options) can be changed to hide / display individual controls, as well as set title and sub-title text with nowPlaying information.
 
 #### How It Looks (Masonry Format)
 <img src="./images/ui/masonry/player_track.png?v01_20241024">   
