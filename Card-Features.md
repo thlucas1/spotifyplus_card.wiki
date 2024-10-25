@@ -261,7 +261,7 @@ Information details displayed include the following:
 
 The Playlist description is displayed below the details.
 
-A list of tracks contained in the Playlist is also displayed.  Track information includes the track number, title, artist, album, and duration.  You can click an item play icon to start playing the associated content.
+A list of tracks contained in the Playlist is also displayed.  Track information includes the track number, title, artist, album, and duration.  You can click an item's play icon to start playing the associated content.
 
 
 ## Album Favorites Section
@@ -302,7 +302,7 @@ Information details displayed include the following:
 - `Label` - record label that released the album.
 - `Copyright` - copyright information.
 
-A list of tracks contained in the Album is also displayed.  Track information includes the track number, title, artist, and duration.  You can click an item play icon to start playing the associated content.
+A list of tracks contained in the Album is also displayed.  Track information includes the track number, title, artist, and duration.  You can click an item's play icon to start playing the associated content.
 
 
 ## Artist Favorites Section
@@ -337,4 +337,4 @@ Information details displayed include the following:
 - `# Followers` - total number of artist followers.
 - `Genres` - various genres this artist is known for.
 
-A list of albums offered by the Artist is also displayed.  Album information includes the album number, title, release date, and the type of release (album, compilation, solo, etc).  You can click an item play icon to start playing the associated content.
+A list of albums offered by the Artist is also displayed.  Album information includes the album number, title, release date, and the type of release (album, compilation, solo, etc).  You can click an item's play icon to start playing the associated content.
