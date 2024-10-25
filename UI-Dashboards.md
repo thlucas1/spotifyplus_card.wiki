@@ -126,8 +126,8 @@ This example will configure the card to be used on a panel dashboard.  It will u
 Don't care how it looks?  Jump to the [YAML definition](#panel-dashboard-configuration-yaml).
 
 ### How it Looks
-<img src="images/ui/panel/player_track.png?v01_20241024"  style="width:450px; height:300px;">   
-<img src="images/ui/panel/player_show.png?v01_20241024"  style="width:450px; height:300px;">   
+<img src="images/ui/panel/player_track.png?v01_20241024" style="width:400px; height:200px;">   
+<img src="images/ui/panel/player_show.png?v01_20241024" style="width:400px; height:200px;">   
 
 ### Panel Dashboard Configuration YAML
 Add the following YAML to a masonry dashboard of your choice.
