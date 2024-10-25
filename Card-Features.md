@@ -45,6 +45,7 @@ A single section can be enabled in the card, which will only show content for th
 
   * [Player](#player-section)  
   * [Devices](#devices-section)
+  * [Album Favorites](#album-favorites-section)
   * [Playlist Favorites](#playlist-favorites-section)
   * [Recently Played](#recently-played-section)
   * [User Presets](#user-presets-section)
@@ -233,7 +234,7 @@ The results are displayed in a media list that supports both icon and list forma
 <img src="images/ui/masonry/playlist_favorites.png?v01_20241024">   
 
 #### How It Works
-The SpotifyPlus integration [`get_playlist_favorites`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-playlist-favorites) service is called to retrieve the list of Spotify playlist favorites.
+The SpotifyPlus integration [`get_playlist_favorites`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-playlist-favorites) service is called to retrieve the list of Spotify Playlist favorites.
 
 Results are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
 
@@ -257,6 +258,47 @@ Information details displayed include the following:
 - `Snapshot ID` - version identifier for the current playlist; can be supplied in other requests to target a specific playlist version.
 - `Owned By` - user who owns the playlist; click to view Spotify user details web-page.
 
-The playlist description is displayed below the details.
+The Playlist description is displayed below the details.
 
-A list of tracks contained in the playlist is also displayed.  Track information includes the track number, title, artist, album, and duration.  You can click a track play icon to start playing the associated track.
+A list of tracks contained in the Playlist is also displayed.  Track information includes the track number, title, artist, album, and duration.  You can click a track play icon to start playing the associated track.
+
+
+## Album Favorites Section
+
+This section will display a list of Spotify Album Favorites.  
+
+Use the [Album Favorites Card Configuration Editor](./Configuration-Options#album-favorites-section-options) to change the look and feel of the section.
+
+The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
+
+#### How It Looks (Masonry Format)
+<img src="images/ui/masonry/album_favorites.png?v01_20241024">   
+
+#### How It Works
+The SpotifyPlus integration [`get_album_favorites`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-album-favorites) service is called to retrieve the list of Spotify Album favorites.
+
+Results are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
+
+You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
+
+#### Actions / Information Details - Album Favorites (Masonry Format)
+<img src="images/ui/masonry/album_favorites_actions.png?v01_20241024">   
+
+Note - a solid heart following an item indicates the item is currently a Spotify favorite; an outlined heart indicates the item is currently NOT a Spotify favorite.
+
+Album Actions available:
+- click icon that preceeds Album name to view Spotify details web-page.
+- click heart icon following Album name to add / remove Spotify Album Favorite.
+
+Artist Actions available:
+- click icon that preceeds Artist name to view Spotify details web-page.
+- click heart icon following Artist name to add / remove Spotify Artist Favorite.
+
+Information details displayed include the following:
+
+- `Released` - date the album was released.
+- `# Tracks` - total number of tracks on the album.
+- `Label` - record label that released the album.
+- `Copyright` - copyright information.
+
+A list of tracks contained in the Album is also displayed.  Track information includes the track number, title, artist, and duration.  You can click a track play icon to start playing the associated track.
