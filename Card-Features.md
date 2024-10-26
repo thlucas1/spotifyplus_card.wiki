@@ -116,6 +116,15 @@ Audiobook chapter details displayed include the audiobook chapter name, audioboo
 
 For audiobook chapters, you can add / remove audiobook favorite, and add / remove audiobook chapter favorite.  You can also click the icon image preceding the audiobook chapter / audiobook name, which will open up a web-browser tab to the Spotify content page.
 
+#### Player Section Custom Images (Masonry Format)
+Custom images can be specified for the player background image when the player is in various states.  Please refer to the [`customImageUrls`](./Configuration-Options#customimageurls) configuration options for more details.
+
+- [`customImageUrls - playerBackground`](./Configuration-Options#customimageurls---playerbackground) configuration option specifies the Player section background image to use when the player is powered on.  This will override the entity_picture attribute of the media player; the background image will remain constant, and will not change as track / episodes change.
+  <img src="images/ui/masonry/player_customimages_background_static.png?v01_20241024">   
+
+- [`customImageUrls - playerOffBackground`](./Configuration-Options#customimageurls---playeroffbackground) configuration option specifies the Player section background image to use when the player is powered off.  
+  <img src="images/ui/masonry/player_customimages_state_off.png?v01_20241024">   
+
 
 ## Devices Section
 

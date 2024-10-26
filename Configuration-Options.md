@@ -132,6 +132,9 @@ Use the following index to get to where you want to be.
 
 * [Manual Configuration Options](#manual-configuration-options)
   * [`customImageUrls`](#customimageurls)
+    * [`default`](#customimageurls---default)
+    * [`playerBackground`](#customimageurls---playerbackground)
+    * [`playerOffBackground`](#customimageurls---playeroffbackground)
 
 * [Title Formatter Options](#title-formatter-options)
 
@@ -1791,31 +1794,60 @@ Some things to keep in mind when adding entries:
 - you can use "local" references for the imageUrl; any spaces in the filename are replaced with "%20".
 - you can use home assistant brands for the imageUrl; "logo.png" reference is replaced with "icon.png".
 - the "default" imageUrl title is used to supply an imageUrl for items that do not have an image.
+- I would suggest creating a special directory under the HA configuration directory `www` folder for these custom images - e.g. `<configuration directory/www/images/spotifyplus_card_customimages`.  The images in this location can then be easily referenced using the `/local/images/spotifyplus_card_customimages/filename.jpg` syntax in the configuration editor.
 
 The value array is comprised of `title:value` sub-items:
 - `title` is the media title to match on, or one of the special title values (see below).  Any special characters in the title are removed before comparison.  For example, if the media title is `LiGhT rAiLs *ੈ✩‧₊˚` you would specify `LiGhT rAiLs` for the title value.  
 
 - `imageurl` is the url path to the cover art image.  This can reside in the `config\www\` folder, can be a Home Assistant Brands icon, or a direct url to an image hosted on the web.  For images found in the `/config/www/...`, just use a prefix of `/local/...` (see example below).
 
-The following special titles are available, and apply to various [section content](Card-Features#section-content):
-- `default` - media browser image to display when no image could be resolved.
-- `playerBackground` - background image to display for the Player section when the player is powered on.  This will override the entity_picture attribute of the media player.
-- `playerOffBackground` - background image to display for the Player section when the player is powered off.  
-
 _YAML Example_  
 Provide custom images for the following media titles:
-- "default" - image in the Home Assistant config www folder location (e.g. `/config/www/images/spotifyplus_card_customimages/default.png`)
 - "My Private Playlist" - image in the Home Assistant config www folder location (e.g. `/config/www/images/spotifyplus_card_customimages/my_private_playlist.png`).
 - "Daily Mix 1" - uses Home Assistant Brands repository image for SpotifyPlus (e.g. Spotify logo).
 - "Daily Mix 2" - uses an external CDN url to the image (e.g. `https://i.scdn.co/image/ab67616d0000b2734bfd0e91bf806bc73d736cfd`).
 
 ```
 customImageUrls:
-  default: /local/images/spotifyplus_card_customimages/default.png
   My Private Playlist: /local/images/spotifyplus_card_customimages/logo_spotify.png
   Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
   Daily Mix 2: https://brands.home-assistant.io/spotifyplus/icon.png
 ```  
+
+The following special `customImageUrls` titles are also available:
+
+- #### `customImageUrls - default`
+  Specifies the media browser image to display when no image could be resolved.  This will apply to all sections, including the Player background image if one could not be resolved.
+
+  _YAML Example_  
+  ```
+  customImageUrls:
+    default: /local/images/spotifyplus_card_customimages/default.png
+  ```  
+  _How it Looks_  
+  <img src="images/ui/masonry/medialist_image_default.png?v01_20241025">   
+
+- #### `customImageUrls - playerBackground`
+  Specifies the Player section background image to use when the player is powered on.  This will override the entity_picture attribute of the media player; the background image will remain constant, and will not change as track / episodes change.
+
+  _YAML Example_  
+  ```
+  customImageUrls:
+    playerBackground: /local/images/spotifyplus_card_customimages/playerBackground.jpg
+  ```  
+  _How it Looks_  
+  <img src="images/ui/masonry/player_customimages_background_static.png?v01_20241024">   
+
+- #### `customImageUrls - playerOffBackground`
+  Specifies the Player section background image to use when the player is powered off.
+
+  _YAML Example_  
+  ```
+  customImageUrls:
+    playerOffBackground: /local/images/spotifyplus_card_customimages/playerBackground.jpg
+  ```  
+  _How it Looks_  
+  <img src="images/ui/masonry/player_customimages_state_off.png?v01_20241024">   
 
 
 ## Title Formatter Options

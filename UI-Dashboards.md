@@ -134,13 +134,17 @@ __Player Section - Track content__
 <img src="images/ui/panel/player_track.png?v01_20241024">   
 __Player Section - Podcast Show content__  
 <img src="images/ui/panel/player_show.png?v01_20241024">   
-__Player Section - Album Favorites__  
+__Album Favorites Section__  
 <img src="images/ui/panel/album_favorites.png?v01_20241024">   
-__Player Section - Album Favorites Actions__  
+__Album Favorites Section - Actions__  
 <img src="images/ui/panel/album_favorites_actions.png?v01_20241024">   
+__Search Media Section - Albums__  
+<img src="images/ui/panel/search_albums.png?v01_20241024">   
+__Search Media Section - Album Actions__  
+<img src="images/ui/panel/search_albums_actions.png?v01_20241024">   
 
 ### Panel Dashboard Configuration YAML
-Add the following YAML to a masonry dashboard of your choice.
+Add the following YAML to a panel dashboard of your choice.
 
 TODO - make the following changes to the yaml:
 - change `media_player.YOUR_SPOTIFYPLUS_PLAYER_ENTITY_ID` to your SpotifyPlus player entity_id (e.g. `media_player.spotifyplus_username`)
