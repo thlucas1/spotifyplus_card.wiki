@@ -1817,7 +1817,7 @@ customImageUrls:
 The following special `customImageUrls` titles are also available:
 
 - #### `customImageUrls - default`
-  Specifies the media browser image to display when no image could be resolved.  This will apply to all sections, including the Player background image if one could not be resolved.
+  Specifies the media browser image to display when no image could be resolved.  This will apply to all sections, including the Player background image if one could not be resolved.  If a default custom image url is not specified, then a blank image is rendered.
 
   _YAML Example_  
   ```
