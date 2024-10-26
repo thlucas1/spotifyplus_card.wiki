@@ -21,12 +21,10 @@ __Player Section - Album Favorites__
 <img src="images/ui/masonry/album_favorites.png?v01_20241024">   
 
 ### Masonry Dashboard Configuration YAML
-Add the following YAML to a masonry dashboard of your choice.
-
-TODO - make the following changes to the yaml:
+Add the following YAML to a masonry dashboard of your choice.  Make the following changes to the yaml:
 - change `media_player.YOUR_SPOTIFYPLUS_PLAYER_ENTITY_ID` to your SpotifyPlus player entity_id (e.g. `media_player.spotifyplus_username`)
 
-TODO - create a `userpresets.json` in the `<configuration folder>/www/spotifyplus/` folder.  This will contain user-defined presets.  Please refer to the [User Presets File](/Configuration-Options#userpresetsfile) topic _JSON File Example_ for the JSON file content.
+- create a `userpresets.json` in the `<configuration folder>/www/spotifyplus/` folder.  This will contain user-defined presets.  Please refer to the [User Presets File](/Configuration-Options#userpresetsfile) topic _JSON File Example_ for the JSON file content.
 
 ```
 type: custom:spotifyplus-card
@@ -144,12 +142,10 @@ __Search Media Section - Album Actions__
 <img src="images/ui/panel/search_albums_actions.png?v01_20241024">   
 
 ### Panel Dashboard Configuration YAML
-Add the following YAML to a panel dashboard of your choice.
+Add the following YAML to a panel dashboard of your choice.  Make the following changes to the yaml:
+- change `media_player.YOUR_SPOTIFYPLUS_PLAYER_ENTITY_ID` to your SpotifyPlus player entity_id (e.g. `media_player.spotifyplus_username`)  
 
-TODO - make the following changes to the yaml:
-- change `media_player.YOUR_SPOTIFYPLUS_PLAYER_ENTITY_ID` to your SpotifyPlus player entity_id (e.g. `media_player.spotifyplus_username`)
-
-TODO - create a `userpresets.json` in the `<configuration folder>/www/spotifyplus/` folder.  This will contain user-defined presets.  Please refer to the [User Presets File](/Configuration-Options#userpresetsfile) topic _JSON File Example_ for the JSON file content.
+- create a `userpresets.json` in the `<configuration folder>/www/spotifyplus/` folder.  This will contain user-defined presets.  Please refer to the [User Presets File](/Configuration-Options#userpresetsfile) topic _JSON File Example_ for the JSON file content.
 
 ```
 type: custom:spotifyplus-card

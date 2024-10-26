@@ -1,9 +1,19 @@
 Card features and functionality index.
 
-# This document is a Work In Progress for BETA test
-
 * [Card Layout](#card-layout)  
 * [Section Content](#section-content)  
+  * [Album Favorites](#album-favorites-section)
+  * [Artist Favorites](#artist-favorites-section)
+  * [Audiobook Favorites](#audiobook-favorites-section)
+  * [Devices](#devices-section)
+  * [Player](#player-section)  
+  * [Playlist Favorites](#playlist-favorites-section)
+  * [Recently Played](#recently-played-section)
+  * [Search Spotify Media](#search-spotify-media-section)
+  * [Show Favorites](#show-favorites-section)
+  * [Show Episode Favorites](#show-episode-favorites-section)
+  * [Track Favorites](#track-favorites-section)
+  * [User Presets](#user-presets-section)
 
 
 ### Card Layout

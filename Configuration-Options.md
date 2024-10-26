@@ -1924,13 +1924,5 @@ Use the following instructions to turn off debugging support for the card.
 
 This section tries to document common problems that you might encounter while configuring the card.
 
-Use the following index to get to where you want to be:
-* [Error - Entity id not configured](#error---entity-id-not-configured)
-
-
-### Error - Entity id not configured
-The `SoundTouchPlus media player entity id not configured` message appears when the entity id value has not been set to a valid SoundTouchPlus integration media player entity id value.  
-
-To fix, select a value from the [Media Player Entity Id](#entity_id) selection box, or supply a valid `entity_id` option keyword.
-
-<img src="images/ConfigurationOptions/error_entityid_not_configured.png?v01_20241024">
+Use the following index to get to where you want to be:  
+- _reserved for future use._  
