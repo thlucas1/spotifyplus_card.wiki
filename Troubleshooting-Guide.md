@@ -25,4 +25,4 @@ Unfortunately, this is out of my control as the HA developers just decided to ma
 __How do I fix it?__  
 - Upgrade to the latest HA 2024.10 (or greater) release.
 - Ensure SpotifyPlus v1.0.6 or greater is installed.
-- Be sure to do a "forced refresh" of the page, to ensure any cached pages are not displayed.
+- In your browser, be sure to do a "forced refresh" of the page to ensure any cached pages are not displayed.
