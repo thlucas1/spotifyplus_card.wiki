@@ -140,8 +140,6 @@ Use the following index to get to where you want to be.
 
 * [Debug Support](#debug-support)
 
-* [Troubleshooting](#troubleshooting)
-
 
 ## Card Picker
 
@@ -1918,30 +1916,3 @@ Use the following instructions to turn off debugging support for the card.
 - Reset the DEBUG environment variable; in the console, type the following command and press ENTER:  
   `localStorage.setItem('debug', '');`
 - Refresh the page to ensure no debug messages are logged.
-
-
-## Troubleshooting
-
-This section tries to document common issue that you might encounter while configuring or using the card.
-
-Use the following index to get to where you want to be:  
-- [Search Media Type Icons Weird, No Search Text Field](#issue---search-media-type-icons-weird-no-search-text-field)
-
-The following are documented issues.
-
-### Issue - Search Media Type Icons Weird, No Search Text Field
-
-On the Search Media section form, the search type icons are displayed weirdly and there is no search criteria text entry field.
-
-_How it Looks_  
-<img src="images/issues/issue_search_media_icons_ha2024_09_release.png?v01_20241024">   
-
-_Why is it like this?_  
-The card search functionality uses the HA `<ha-md-button-menu>` control to display the search type dropdown list.  For the HA 2024.10.0 release, this control was renamed from `<ha-button-menu-new>` (HA 2024.09.x and prior) to `<ha-md-button-menu>` (HA 2024.10 and forward).
-
-If you are running the HA 2024.09.x or lower, the search media section will render incorrectly since the `<ha-md-button-menu>` control element does not exist.  Refer to [PR #22016](https://github.com/home-assistant/frontend/commit/d2194d55f9f6de15cdede6ebee95e2a959fe57fc) for more details of the change.
-
-Unfortunately, this is out of my control as the HA developers just decided to make the change.  I have to make changes to the card to accomodate the changes made by HA developers.
-
-_How do I fix it?_  
-Upgrade to the latest HA 2024.10 (or greater) release.
