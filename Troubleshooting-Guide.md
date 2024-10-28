@@ -23,4 +23,6 @@ If you are running the HA 2024.09.x release (or lower), the search media section
 Unfortunately, this is out of my control as the HA developers just decided to make the change with the 2024.10.0 release.  I have to make changes to the card to accomodate the changes made by HA developers.
 
 __How do I fix it?__  
-Upgrade to the latest HA 2024.10 (or greater) release.
+- Upgrade to the latest HA 2024.10 (or greater) release.
+- Ensure SpotifyPlus v1.0.6 or greater is installed.
+- Be sure to do a "forced refresh" of the page, to ensure any cached pages are not displayed.
