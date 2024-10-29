@@ -120,7 +120,7 @@ Use the following index to get to where you want to be.
   * [`showFavBrowserItemsHideSubTitle`](#showfavbrowseritemshidesubtitle)
   * [`showFavBrowserItemsSortTitle`](#showfavbrowseritemssorttitle)
 
-* [Search Media Section Options](#search-favorites-section-options)
+* [Search Media Section Options](#search-media-section-options)
   * [`searchMediaBrowserTitle`](#searchmediabrowsertitle)
   * [`searchMediaBrowserSubTitle`](#searchmediabrowsersubtitle)
   * [`searchMediaBrowserSearchLimit`](#searchmediabrowsersearchlimit)
@@ -163,7 +163,7 @@ These options control the overall look and feel of the card.
 <img src="images/config/editor_general.png?v01_20241021">
 
 ### `sections`
-Controls which sections of the card will be visible.  
+Controls which sections of the card will be visible.  Values are case-sensitive.
 
 - type: string array
 - required: false
@@ -1689,6 +1689,37 @@ Display the specified text.
 Renders the following:  `click a tile item to play the content; click-hold for actions`
 ```
 searchMediaBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `searchMediaBrowserSearchTypes`
+Search media types to enable; unchecked items will not be shown in the "Search for ..." dropdown list.  Values are case-sensitive.
+
+- type: string array
+- required: false
+- default: `[]`  (all sections enabled)
+
+The following values are allowed:
+- `Albums` Album searching enabled.
+- `Artists` Artist searching enabled.
+- `AudioBooks` AudioBook searching enabled.
+- `Episodes` Episode searching enabled.
+- `Playlists` Playlist searching enabled.
+- `Shows` Show searching enabled.
+- `Tracks` Track searching enabled.
+
+All types are enabled if no item values are checkedd.
+
+_YAML Example - All Search Types_  
+This will enable all search types.
+```
+searchMediaBrowserSearchTypes:
+  - Albums
+  - Artists
+  - AudioBooks
+  - Episodes
+  - Playlists
+  - Shows
+  - Tracks
 ```  
 
 ### `searchMediaBrowserSearchLimit`
