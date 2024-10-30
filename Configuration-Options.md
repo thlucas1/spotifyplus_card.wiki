@@ -415,7 +415,7 @@ The following document the options for the Media Controls area of the Player sec
 
 ### How it Looks
 
-<img src="images/config/editor_player_controls.png?v01_20241024">
+<img src="images/config/editor_player_controls.png?v01_20241030">
 
 ### `playerControlsHideShuffle`
 Hide shuffle button in the controls area of the Player section form.

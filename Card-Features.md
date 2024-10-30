@@ -126,6 +126,16 @@ Audiobook chapter details displayed include the audiobook chapter name, audioboo
 
 For audiobook chapters, you can add / remove audiobook favorite, and add / remove audiobook chapter favorite.  You can also click the icon image preceding the audiobook chapter / audiobook name, which will open up a web-browser tab to the Spotify content page.
 
+#### Player Queue Information - Tracks (Masonry Format)
+<img src="images/ui/masonry/player_queue_info_tracks.png?v01_20241030">   
+
+Queue information details include the queue position, title, and artist name.  You can also click the icon image preceding the title, which will play the selected item.  __Note that this will reset the queue to just the selected item!__
+
+#### Player Queue Information - Podcasts (Masonry Format)
+<img src="images/ui/masonry/player_queue_info_podcasts.png?v01_20241030">   
+
+Queue information details include the queue position, title, and show name.  You can also click the icon image preceding the title, which will play the selected item.  __Note that this will reset the queue to just the selected item!__
+
 #### Player Section Custom Images (Masonry Format)
 Custom images can be specified for the player background image when the player is in various states.  Please refer to the [`customImageUrls`](./Configuration-Options#customimageurls) configuration options for more details.
 
