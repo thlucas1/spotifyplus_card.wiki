@@ -28,11 +28,13 @@ Use the following index to get to where you want to be.
     * [`playerHeaderHide`](#playerheaderhide)
 
   * [Player Section Media Control Options](#player-section-media-control-options)
+    * [`playerControlsHideFavorites`](#playercontrolshidefavorites)
     * [`playerControlsHideShuffle`](#playercontrolshideshuffle)
     * [`playerControlsHideTrackPrev`](#playercontrolshidetrackprev)
     * [`playerControlsHidePlayPause`](#playercontrolshideplaypause)
     * [`playerControlsHideTrackNext`](#playercontrolshidetracknext)
     * [`playerControlsHideRepeat`](#playercontrolshiderepeat)
+    * [`playerControlsHidePlayQueue`](#playercontrolshideplayqueue)
     * [`playerControlsHide`](#playercontrolshide)
 
   * [Player Section Volume Control Options](#player-section-volume-control-options)
@@ -476,7 +478,7 @@ playerControlsHideRepeat: false
 ```  
 
 ### `playerControlsHideFavorites`
-Hide favorite actions control button in the controls area
+Hide favorite actions control button in the controls area.
 
 - type: boolean
 - required: false
@@ -485,6 +487,18 @@ Hide favorite actions control button in the controls area
 _YAML Example_  
 ```
 playerControlsHideFavorites: false
+```  
+
+### `playerControlsHidePlayQueue`
+Hide play queue control button in the controls area.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerControlsHidePlayQueue: false
 ```  
 
 ### `playerControlsHide`
@@ -1892,9 +1906,10 @@ The following keywords can be specified in various title fields, and are replace
   - `{player.media_track}` currently playing media content track (e.g. "What Faith Can Do").
   - `{player.state}` media player current state (e.g. "playing", "off", etc).
   - `{player.sp_context_uri}` Spotify uri for the currently playing context (e.g. "spotify:album:5ovMagVMhha9qq0OYDzXFm").  
-  - `{player.sp_playlist_name}` playlist name being played, if the current context is a playlist (e.g. "Daily Mix 1").
-  - `{player.sp_playlist_name_title}` playlist name being played along with a "Playlist: " prefix, if the current context is a playlist (e.g. "Playlist: Daily Mix 1").
-  - `{player.sp_playlist_uri}` playlist uri being played, if the current context is a playlist (e.g. "spotify:playlist:37i9dQZF1EYkqdzj48dyYq").
+  - `{player.sp_playlist_name}` Playlist name being played, if the current context is a playlist (e.g. "Daily Mix 1").
+  - `{player.sp_playlist_name_title}` Playlist name being played along with a "Playlist: " prefix, if the current context is a playlist (e.g. "Playlist: Daily Mix 1").
+  - `{player.sp_playlist_uri}` Playlist uri being played, if the current context is a playlist (e.g. "spotify:playlist:37i9dQZF1EYkqdzj48dyYq").
+  - `{player.sp_item_type}`  Denotes the type of item being played: `track`, `podcast`, or `audiobook`.
 
 - Keywords related to active device:
   - `{player.source}` media player source name (e.g. "LivingRoom Soundbar").  This is also the Spotify Connect RemoteName of the selected source device.
@@ -1903,12 +1918,12 @@ The following keywords can be specified in various title fields, and are replace
   - `{player.sp_device_name}` Spotify device name that is currently active (e.g. "Bose-ST10-2").
 
 - Keywords related to active Spotify user account:
-  - `{player.sp_user_country}` country code for the active Spotify user account (e.g. "US").
-  - `{player.sp_user_display_name}` display name for the active Spotify user account (e.g. "Todd L").
-  - `{player.sp_user_email}` email address for the active Spotify user account (e.g. "youremail@gmail.com").
-  - `{player.sp_user_id}` user-id for the active Spotify user account (e.g. "31l77fh76whjfr7987fhebpfhqke").
-  - `{player.sp_user_product}` product code for the active Spotify user account (e.g. "premium").
-  - `{player.sp_user_uri}` uri for the active Spotify user account (e.g. "spotify:user:31l77fh76whjfr7987fhebpfhqke").
+  - `{player.sp_user_country}` Country code for the active Spotify user account (e.g. "US").
+  - `{player.sp_user_display_name}` Display name for the active Spotify user account (e.g. "Todd L").
+  - `{player.sp_user_email}` Email address for the active Spotify user account (e.g. "youremail@gmail.com").
+  - `{player.sp_user_id}` User-id for the active Spotify user account (e.g. "31l77fh76whjfr7987fhebpfhqke").
+  - `{player.sp_user_product}` Product code for the active Spotify user account (e.g. "premium").
+  - `{player.sp_user_uri}` Uri for the active Spotify user account (e.g. "spotify:user:31l77fh76whjfr7987fhebpfhqke").
 
 - Keywords related to media list results:
   - `{medialist.lastupdatedon}` Date and Time the media list was last refreshed.
