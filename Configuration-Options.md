@@ -13,6 +13,7 @@ Use the following index to get to where you want to be.
   * [`entity_id`](#entity_id)
   * [`height`](#height)
   * [`sections`](#sections)
+  * [`footerIconSize`](#footericonsize)
   * [`title`](#title)
   * [`width`](#width)
 
@@ -28,6 +29,7 @@ Use the following index to get to where you want to be.
     * [`playerHeaderHide`](#playerheaderhide)
 
   * [Player Section Media Control Options](#player-section-media-control-options)
+    * [`playerControlsIconSize`](#playercontrolsiconsize)
     * [`playerControlsHideFavorites`](#playercontrolshidefavorites)
     * [`playerControlsHideShuffle`](#playercontrolshideshuffle)
     * [`playerControlsHideTrackPrev`](#playercontrolshidetrackprev)
@@ -246,6 +248,18 @@ Renders the following:  `SpotifyPlus Card "Your Name"`
 title: SpotifyPlus Card - "{player.sp_user_display_name}"
 ```  
 
+### `footerIconSize`
+Size of the icons in the Footer area.
+
+- type: string
+- required: false
+- default: '1.75rem'
+
+_YAML Example_  
+```
+footerIconSize: '3.0rem'
+```  
+
 ### `width`
 Width of the card, as expressed in 'rem' units.  
 
@@ -416,6 +430,18 @@ The following document the options for the Media Controls area of the Player sec
 ### How it Looks
 
 <img src="images/config/editor_player_controls.png?v01_20241030">
+
+### `playerControlsIconSize`
+Size of the icons in the Player controls area.  This also includes the volume mute and power on / off icons.
+
+- type: string
+- required: false
+- default: '1.75rem'
+
+_YAML Example_  
+```
+playerControlsIconSize: '3.0rem'
+```  
 
 ### `playerControlsHideShuffle`
 Hide shuffle button in the controls area of the Player section form.
