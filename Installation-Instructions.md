@@ -1,3 +1,11 @@
+## Requirements
+The following requirements must be met prior to installing the SpotifyPlus Card.
+
+* A Spotify Premium account is required.
+* [SpotifyPlus integration >= v1.0.64](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki) must be installed an configured.
+* Home Assistant 2024.10+ release. 
+
+## How To Install
 The easiest way to install the card is via the Home Assistant Community Store (or HACS for short).  Check out the [HACS Install Documentation](https://hacs.xyz/docs/use/) page for more information on how to install HACS in your Home Assistant environment.
 
 Don't have HACS, or do not want to use HACS?  No problem!  You can also install the card manually by copying files from the GitHub project.
