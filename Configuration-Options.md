@@ -60,7 +60,7 @@ Use the following index to get to where you want to be.
   * [`userPresetBrowserItemsHideTitle`](#userpresetbrowseritemshidetitle)
   * [`userPresetBrowserItemsHideSubTitle`](#userpresetbrowseritemshidesubtitle)
   * [`userPresets`](#userpresets)
-  * [`userPresets` Track Recommendations](#userpresets-track-recommendations)
+  * [`userPresets` (Track Recommendations)](#userpresets-track-recommendations)
 
 * [Recently Played Section Options](#recently-played-section-options)
   * [`recentBrowserTitle`](#recentbrowsertitle)
