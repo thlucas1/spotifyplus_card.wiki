@@ -930,7 +930,7 @@ The following sub-parameters are allowed for the `recommendations` parameter:
   Note: only required if seedArtists and seedGenres are not set.  
   Example: `0c6xIDDpzE81m2q797ordA`  
 
-* `min_acousticness` | `min_acousticness` | `min_acousticness` (number)  
+* `min_acousticness` | `max_acousticness` | `target_acousticness` (number)  
   Restrict results to only those tracks whose acousticness level is greater than | less than | equal to the specified value.  
   Range: `0` - `1`
 
