@@ -906,6 +906,121 @@ userPresets:
     type: "episode"
 ```  
 
+#### `userPresets` Track Recommendations
+To invoke the track recommendations functionality for a preset, the `type` parameter must be set to `recommendations` with sub-parameters defined that contain the criteria to search for.
+
+The following sub-parameters are allowed for the `recommendations` parameter:
+
+* `seed_artists` (string)  
+  A comma separated list of Spotify IDs for seed artists.   
+  Up to 5 seed values may be provided in any combination of seedArtists, seedTracks and seedGenres.  
+  Note: only required if seedGenres and seedTracks are not set.  
+  Example: `4NHQUGzhtTLFvgF5SZesLK`
+
+* `seed_genres` (string)  
+  A comma separated list of any genres in the set of available genre seeds.  
+  Up to 5 seed values may be provided in any combination of seedArtists, seedTracks and seedGenres.  
+  Note: only required if seedArtists and seedTracks are not set.  
+  Example: `classical,country`
+
+* `seed_tracks` (string)  
+  A comma separated list of Spotify IDs for a seed track.  
+  Up to 5 seed values may be provided in any combination of seedArtists, seedTracks and seedGenres.  
+  Note: only required if seedArtists and seedGenres are not set.  
+  Example: `0c6xIDDpzE81m2q797ordA`  
+
+* `min_acousticness` | `min_acousticness` | `min_acousticness` (number)  
+  Restrict results to only those tracks whose acousticness level is greater than | less than | equal to the specified value.  
+  Range: `0` - `1`
+
+* `min_danceability` | `max_danceability` | `target_danceability` (number)  
+  Restrict results to only those tracks whose danceability level is greater than | less than | equal to the specified value.  
+  Range: `0` - `1` 
+
+* `min_duration_ms` | `max_duration_ms` | `target_duration_ms` (number)  
+  Restrict results to only those tracks whose duration is greater than | less than | equal to the specified value in milliseconds.  
+
+* `min_energy` | `max_energy` | `target_energy` (number)  
+  Restrict results to only those tracks whose energy level is greater than | less than | equal to the specified value.  
+  Range: `0` - `1`  
+
+* `min_instrumentalness` | `max_instrumentalness` | `target_instrumentalness` (number)  
+  Restrict results to only those tracks whose instrumentalness level is greater than | less than | equal to the specified value.  
+  Range: `0` - `1`  
+
+* `min_key` | `max_key` | `target_key` (number)  
+  Restrict results to only those tracks whose key level is greater than | less than | equal to the specified value.  
+  Range: `0` - `11`  
+
+* `min_liveness` | `max_liveness` | `target_liveness` (number)  
+  Restrict results to only those tracks whose liveness level is greater than | less than | equal to the specified value.  
+  Range: `0` - `1`  
+
+* `min_loudness` | `max_loudness` | `target_loudness` (number)  
+  Restrict results to only those tracks whose loudness level is greater than | less than | equal to the specified value.  
+
+* `min_mode` | `max_mode` | `target_mode` (number)  
+  Restrict results to only those tracks whose mode level is greater than | less than | equal to the specified value.  
+  Range: `0` - `1`  
+
+* `min_popularity` | `max_popularity` | `target_popularity` (number)  
+  Restrict results to only those tracks whose popularity level is greater than | less than | equal to the specified value.  
+  Range: `0` - `100`  
+
+* `min_speechiness` | `max_speechiness` | `target_speechiness` (number)  
+  Restrict results to only those tracks whose speechiness level is greater than | less than | equal to the specified value.  
+  Range: `0` - `1`  
+
+* `min_tempo` | `max_tempo` | `target_tempo` (number)  
+  Restrict results to only those tracks with a tempo greater than | less than | equal to the specified number of beats per minute.  
+
+* `min_time_signature` | `max_time_signature` | `target_time_signature` (number)  
+  Restrict results to only those tracks whose time signature is greater than | less than | equal to the specified value.  
+  Maximum value: 11
+
+* `min_valence` | `max_valence` | `target_valence` (number)  
+  Restrict results to only those tracks whose valence level is greater than | less than | equal to the specified value.  
+  Range: `0` - `1`  
+
+_YAML Example_  
+The following tries to document some examples of user presets that utilize the track recommendations functionality.  
+```
+userPresets:
+
+  - name: I Wanna Rock!
+    subtitle: Rocking Recommendations
+    type: recommendations
+    recommendations:
+      seed_genres: rock,hard-rock,rock-n-roll
+      min_loudness: -9.201
+      min_time_signature: 4
+      min_energy: 0.975
+
+  - name: I Wanna Wind Down
+    subtitle: Piano
+    type: recommendations
+    recommendations:
+      seed_artists: 3jdODvx7rIdq0UGU7BOVR3
+      seed_genres: piano
+      min_energy: 0.175
+
+  - name: I Wanna Wind Down
+    subtitle: Acoustic Guitar
+    type: recommendations
+    recommendations:
+      seed_artists: 3jdODvx7rIdq0UGU7BOVR3
+      seed_genres: guitar
+      max_acousticness: 0.15
+      max_energy: 0.175
+
+  - name: I Wanna Wind Down
+    subtitle: Country Acoustic
+    type: recommendations
+    recommendations:
+      seed_genres: country
+      max_speechiness: 0.225
+      max_energy: 0.325
+```
 
 ## Recently Played Section Options
 

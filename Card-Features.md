@@ -239,7 +239,9 @@ Information details displayed include the following:
 
 ## User Presets Section
 
-This section will display a list of user-defined presets.  Note that these presets are not part of your Spotify profile, but are part of the SpotifyPlus Card configuration.  They allow you to define frequently used link to Spotify content for quick and easy access.
+This section will display a list of user-defined presets.  Note that these presets are not part of your Spotify profile, but are part of the SpotifyPlus Card configuration.  They allow you to define frequently used links to Spotify content for quick and easy access.
+
+User-defined presets also support the playing of dynamic content based upon Spotify recommendations for various criteria that is defined in the preset.  Simply put, you define the parameters of what you want to play and Spotify searches its media catalog for tracks that match.  The matching tracks are then added to a play queue and played in random order.  The matching tracks will change over time, as Spotify adds new content to its media catalog.
 
 Use the [User Presets Card Configuration Editor](./Configuration-Options#userpreset-section-options) to change the look and feel of the section.
 
@@ -251,11 +253,17 @@ The results are displayed in a media list that supports both icon and list forma
 <img src="images/ui/masonry/userpresets.png?v01_20241024">   
 
 #### How It Works
-The SpotifyPlus Card retrieves the list of presets from the card configuration, as well as from the specified JSON-formatted file.
+The SpotifyPlus Card retrieves the [list of presets](./Configuration-Options#userpresets) from the card configuration, as well as from the specified JSON-formatted file.
 
 Results are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
 
 You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
+
+For track recommendation type definitions, the dynamic track list is built when the user clicks on the tile image to select the preset.  The user-defined criteria is fed to the [Spotify Web API Get Recommendations](https://developer.spotify.com/documentation/web-api/reference/get-recommendations) endpoint, and a list of matching track recommendations are returned (50 max).  A dynamic play queue is then built with the returned tracks, which is then subsequently played.
+
+Please refer to the [Spotify Web API Get Recommendations](https://developer.spotify.com/documentation/web-api/reference/get-recommendations) endpoint documentation for more information about the various parameters that are supported, as well as a real-time testing utility (enter your parameters and hit the `Try It` button).  You will also want to check out the [Spotify Web API Get Audio Features](https://developer.spotify.com/documentation/web-api/reference/get-audio-features) real-time testing utility to retrieve the various audio properties assigned to a track.  You can then use these values in your user-preset definitions to retrieve tracks that are similar.
+
+Check out the [userPresets Track Recommendation](./Configuration-Options#userpresets-track-recommendations) page for examples.
 
 #### Actions / Information Details - User Preset (Masonry Format)
 <img src="images/ui/masonry/userpresets_actions.png?v01_20241024">   
@@ -266,7 +274,7 @@ Information details displayed include the following:
 
 - `Name` - Friendly name to display that represents the media item.
 - `Sub-Title` - Friendly subtitle to display that represents the media item.
-- `Type` - Item type (e.g. "playlist", "album", "artist", etc).
+- `Type` - Item type (e.g. "playlist", "album", "artist", "recommendations", etc).
 - `URI` - Spotify URI value that uniquely identifies the item (e.g. spotify:album:xxxxxx, etc)
 - `Origin` - Origin location of the content item (e.g. `config`, `<JSON file path>`).
 
