@@ -990,6 +990,7 @@ userPresets:
 
   - name: I Wanna Rock!
     subtitle: Rocking Recommendations
+    image_url: https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg
     type: recommendations
     recommendations:
       seed_genres: rock,hard-rock,rock-n-roll
@@ -999,6 +1000,7 @@ userPresets:
 
   - name: I Wanna Wind Down
     subtitle: Piano
+    image_url: https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg
     type: recommendations
     recommendations:
       seed_artists: 3jdODvx7rIdq0UGU7BOVR3
@@ -1007,6 +1009,7 @@ userPresets:
 
   - name: I Wanna Wind Down
     subtitle: Acoustic Guitar
+    image_url: https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg
     type: recommendations
     recommendations:
       seed_artists: 3jdODvx7rIdq0UGU7BOVR3
@@ -1016,6 +1019,7 @@ userPresets:
 
   - name: I Wanna Wind Down
     subtitle: Country Acoustic
+    image_url: https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg
     type: recommendations
     recommendations:
       seed_genres: country
