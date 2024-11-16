@@ -111,6 +111,8 @@ Track information details displayed include the track name, the album name, the 
 
 You can also add / remove track favorite, add / remove album favorite, and add / remove artist favorite.  You can also click the icon image preceding the track / album / artist name, which will open up a web-browser tab to the Spotify content page.
 
+Click any of the actions icons (3 dots) to display more action items for the Track, Album, and Artist.
+
 #### Actions / Information Details - Podcast Episode (Masonry Format)
 <img src="images/ui/masonry/player_show_actions.png?v01_20241116">   
 
@@ -118,6 +120,7 @@ Podcast episode details displayed include the podcast episode name, podcast show
 
 For podcast episodes, you can add / remove podcast episode favorite, and add / remove podcast show favorite.  You can also click the icon image preceding the podcast episode / podcast show name, which will open up a web-browser tab to the Spotify content page.
 
+Click any of the actions icons (3 dots) to display more action items for the Podcast Show and Episode.
 
 #### Actions / Information Details - Audiobook Chapter (Masonry Format)
 <img src="images/ui/masonry/player_audiobook_actions.png?v01_20241116">   
@@ -125,6 +128,8 @@ For podcast episodes, you can add / remove podcast episode favorite, and add / r
 Audiobook chapter details displayed include the audiobook chapter name, audiobook name, chapter release date, duration, authors, the publisher, narrators, etc.  
 
 For audiobook chapters, you can add / remove audiobook favorite, and add / remove audiobook chapter favorite.  You can also click the icon image preceding the audiobook chapter / audiobook name, which will open up a web-browser tab to the Spotify content page.
+
+Click any of the actions icons (3 dots) to display more action items for the Audiobook and Chapter.
 
 #### Player Queue Information - Tracks (Masonry Format)
 <img src="images/ui/masonry/player_queue_info_tracks.png?v01_20241030">   
@@ -218,14 +223,36 @@ Note - a solid heart following an item indicates the item is currently a Spotify
 Track Actions available:
 - click icon that preceeds Track name to view Spotify details web-page.
 - click heart icon following Track name to add / remove Spotify Track Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Search Playlists for Track
+  - Search for Track Radio
+  - Add Track to Play Queue
+  - Copy Track URI to Clipboard
+  - Copy Track Preset Info to Clipboard
 
 Album Actions available:
 - click icon that preceeds Album name to view Spotify details web-page.
 - click heart icon following Album name to add / remove Spotify Album Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Search for Album Radio
+  - Copy Album URI to Clipboard
+  - Copy Album Preset Info to Clipboard
 
 Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
 - click heart icon following Artist name to add / remove Spotify Artist Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Search Playlists for Artist
+  - Search Tracks for Artist
+  - Search for Artist Radio
+  - Show Artist Top Tracks
+  - Show Artist Albums
+  - Show Artist Albums Compilations
+  - Show Artist Albums Singles
+  - Show Artist Albums AppearsOn
+  - Show Artist Related Artists
+  - Copy Artist URI to Clipboard
+  - Copy Artist Preset Info to Clipboard
 
 Information details displayed include the following:
 
@@ -307,6 +334,8 @@ Note - a solid heart following an item indicates the item is currently a Spotify
 Playlist Actions available:
 - click icon that preceeds Playlist name to view Spotify details web-page.
 - click heart icon following Playlist name to add / remove Spotify Playlist Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Copy Playlist URI to Clipboard
 
 Information details displayed include the following:
 
@@ -348,10 +377,26 @@ Note - a solid heart following an item indicates the item is currently a Spotify
 Album Actions available:
 - click icon that preceeds Album name to view Spotify details web-page.
 - click heart icon following Album name to add / remove Spotify Album Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Search for Album Radio
+  - Copy Album URI to Clipboard
+  - Copy Album Preset Info to Clipboard
 
 Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
 - click heart icon following Artist name to add / remove Spotify Artist Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Search Playlists for Artist
+  - Search Tracks for Artist
+  - Search for Artist Radio
+  - Show Artist Top Tracks
+  - Show Artist Albums
+  - Show Artist Albums Compilations
+  - Show Artist Albums Singles
+  - Show Artist Albums AppearsOn
+  - Show Artist Related Artists
+  - Copy Artist URI to Clipboard
+  - Copy Artist Preset Info to Clipboard
 
 Information details displayed include the following:
 
@@ -389,13 +434,24 @@ Note - a solid heart following an item indicates the item is currently a Spotify
 Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
 - click heart icon following Artist name to add / remove Spotify Artist Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Search Playlists for Artist
+  - Search Tracks for Artist
+  - Show Artist Top Tracks
+  - Show Artist Albums
+  - Show Artist Albums Compilations
+  - Show Artist Albums Singles
+  - Show Artist Albums AppearsOn
+  - Show Artist Related Artists
+  - Copy Artist URI to Clipboard
+  - Copy Artist Preset Info to Clipboard
 
 Information details displayed include the following:
 
 - `# Followers` - total number of artist followers.
 - `Genres` - various genres this artist is known for.
 
-A list of albums offered by the Artist is also displayed.  Album information includes the album number, title, release date, and the type of release (album, compilation, solo, etc).  You can click an item's play icon to start playing the associated content.
+Artist bio information is displayed, as well as any social media icon links that are defined.  
 
 
 ## Track Favorites Section
@@ -424,14 +480,36 @@ Note - a solid heart following an item indicates the item is currently a Spotify
 Track Actions available:
 - click icon that preceeds Track name to view Spotify details web-page.
 - click heart icon following Track name to add / remove Spotify Track Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Search Playlists for Track
+  - Search for Track Radio
+  - Add Track to Play Queue
+  - Copy Track URI to Clipboard
+  - Copy Track Preset Info to Clipboard
 
 Album Actions available:
 - click icon that preceeds Album name to view Spotify details web-page.
 - click heart icon following Album name to add / remove Spotify Album Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Search for Album Radio
+  - Copy Album URI to Clipboard
+  - Copy Album Preset Info to Clipboard
 
 Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
 - click heart icon following Artist name to add / remove Spotify Artist Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Search Playlists for Artist
+  - Search Tracks for Artist
+  - Search for Artist Radio
+  - Show Artist Top Tracks
+  - Show Artist Albums
+  - Show Artist Albums Compilations
+  - Show Artist Albums Singles
+  - Show Artist Albums AppearsOn
+  - Show Artist Related Artists
+  - Copy Artist URI to Clipboard
+  - Copy Artist Preset Info to Clipboard
 
 Information details displayed include the following:
 
@@ -469,6 +547,8 @@ Note - a solid heart following an item indicates the item is currently a Spotify
 Audiobook Actions available:
 - click icon that preceeds Audiobook name to view Spotify details web-page.
 - click heart icon following Audiobook name to add / remove Spotify Audiobook Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Copy Audiobook URI to Clipboard
 
 Information details displayed include the following:
 
@@ -508,6 +588,8 @@ Note - a solid heart following an item indicates the item is currently a Spotify
 Show Actions available:
 - click icon that preceeds Show name to view Spotify details web-page.
 - click heart icon following Show name to add / remove Spotify Show Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Copy Show URI to Clipboard
 
 Information details displayed include the following:
 
@@ -547,10 +629,14 @@ Note - a solid heart following an item indicates the item is currently a Spotify
 Episode Actions available:
 - click icon that preceeds Episode name to view Spotify details web-page.
 - click heart icon following Episode name to add / remove Spotify Episode Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Copy Episode URI to Clipboard
 
 Show Actions available:
 - click icon that preceeds Show name to view Spotify details web-page.
 - click heart icon following Show name to add / remove Spotify Episode Favorite.
+- click actions icon (3 dots) to display more action items.
+  - Copy Show URI to Clipboard
 
 Information details displayed include the following:
 
