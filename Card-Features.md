@@ -79,6 +79,7 @@ This section will display information about the media content that is currently 
 The Player section is divided into 4 separate parts:  
 
   - A header area, used to display nowPlaying media information.  
+
     <img src="images/ui/player_header.png?v01_20241116">   
 
   - A body area, used to display action / information details.  
