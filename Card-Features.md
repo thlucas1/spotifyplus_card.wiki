@@ -105,14 +105,14 @@ You can also control the background opacity of the header status area and the co
 The actions / information details control will display details about the playing track, audiobook chapter, or podcast show episode.  It will also allow you to add / remove favorites based on the playing media context.
 
 #### Actions / Information Details - Track (Masonry Format)  
-<img src="images/ui/masonry/player_track_actions.png?v01_20241024">   
+<img src="images/ui/masonry/player_track_actions.png?v01_20241116">   
 
 Track information details displayed include the track name, the album name, the artist name, track #, it's duration, when the track was released, etc.  Note that only the first artist name is listed, in the event the track has multiple artists defined.
 
 You can also add / remove track favorite, add / remove album favorite, and add / remove artist favorite.  You can also click the icon image preceding the track / album / artist name, which will open up a web-browser tab to the Spotify content page.
 
 #### Actions / Information Details - Podcast Episode (Masonry Format)
-<img src="images/ui/masonry/player_show_actions.png?v01_20241024">   
+<img src="images/ui/masonry/player_show_actions.png?v01_20241116">   
 
 Podcast episode details displayed include the podcast episode name, podcast show name, episode release date, duration, etc.  
 
@@ -120,7 +120,7 @@ For podcast episodes, you can add / remove podcast episode favorite, and add / r
 
 
 #### Actions / Information Details - Audiobook Chapter (Masonry Format)
-<img src="images/ui/masonry/player_audiobook_actions.png?v01_20241024">   
+<img src="images/ui/masonry/player_audiobook_actions.png?v01_20241116">   
 
 Audiobook chapter details displayed include the audiobook chapter name, audiobook name, chapter release date, duration, authors, the publisher, narrators, etc.  
 
@@ -165,7 +165,7 @@ Results are presented to the user in a media browser list format.  You can filte
 You can transfer playback to a device by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list. 
 
 #### Actions / Information Details - Device (Masonry Format)
-<img src="images/ui/masonry/devices_actions.png?v01_20241024">   
+<img src="images/ui/masonry/devices_actions.png?v01_20241116">   
 
 There are currently no actions available for this section.
 
@@ -211,7 +211,7 @@ Results are presented to the user in a media browser list format.  You can filte
 You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
 
 #### Actions / Information Details - Recently Played (Masonry Format)
-<img src="images/ui/masonry/recents_actions.png?v01_20241024">   
+<img src="images/ui/masonry/recents_actions.png?v01_20241116">   
 
 Note - a solid heart following an item indicates the item is currently a Spotify favorite; an outlined heart indicates the item is currently NOT a Spotify favorite.
 
@@ -266,7 +266,7 @@ Please refer to the [Spotify Web API Get Recommendations](https://developer.spot
 Check out the [userPresets Track Recommendation](./Configuration-Options#userpresets-track-recommendations) page for examples.
 
 #### Actions / Information Details - User Preset (Masonry Format)
-<img src="images/ui/masonry/userpresets_actions.png?v01_20241024">   
+<img src="images/ui/masonry/userpresets_actions.png?v01_20241116">   
 
 There are currently no actions available for this section.
 
@@ -300,7 +300,7 @@ Results are presented to the user in a media browser list format.  You can filte
 You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
 
 #### Actions / Information Details - Playlist Favorites (Masonry Format)
-<img src="images/ui/masonry/playlist_favorites_actions.png?v01_20241024">   
+<img src="images/ui/masonry/playlist_favorites_actions.png?v01_20241116">   
 
 Note - a solid heart following an item indicates the item is currently a Spotify favorite; an outlined heart indicates the item is currently NOT a Spotify favorite.
 
@@ -417,7 +417,7 @@ Results are presented to the user in a media browser list format.  You can filte
 You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
 
 #### Actions / Information Details - Track Favorites (Masonry Format)
-<img src="images/ui/masonry/track_favorites_actions.png?v01_20241024">   
+<img src="images/ui/masonry/track_favorites_actions.png?v01_20241116">   
 
 Note - a solid heart following an item indicates the item is currently a Spotify favorite; an outlined heart indicates the item is currently NOT a Spotify favorite.
 
@@ -462,7 +462,7 @@ Results are presented to the user in a media browser list format.  You can filte
 You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
 
 #### Actions / Information Details - Audiobook Favorites (Masonry Format)
-<img src="images/ui/masonry/audiobook_favorites_actions.png?v01_20241024">   
+<img src="images/ui/masonry/audiobook_favorites_actions.png?v01_20241116">   
 
 Note - a solid heart following an item indicates the item is currently a Spotify favorite; an outlined heart indicates the item is currently NOT a Spotify favorite.
 
@@ -501,7 +501,7 @@ Results are presented to the user in a media browser list format.  You can filte
 You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
 
 #### Actions / Information Details - Show Favorites (Masonry Format)
-<img src="images/ui/masonry/show_favorites_actions.png?v01_20241024">   
+<img src="images/ui/masonry/show_favorites_actions.png?v01_20241116">   
 
 Note - a solid heart following an item indicates the item is currently a Spotify favorite; an outlined heart indicates the item is currently NOT a Spotify favorite.
 
