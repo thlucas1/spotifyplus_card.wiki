@@ -382,7 +382,7 @@ Results are presented to the user in a media browser list format.  You can filte
 You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
 
 #### Actions / Information Details - Artist Favorites (Masonry Format)
-<img src="images/ui/masonry/artist_favorites_actions.png?v01_20241024">   
+<img src="images/ui/masonry/artist_favorites_actions.png?v01_20241116">   
 
 Note - a solid heart following an item indicates the item is currently a Spotify favorite; an outlined heart indicates the item is currently NOT a Spotify favorite.
 
