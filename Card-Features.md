@@ -83,7 +83,7 @@ The Player section is divided into 4 separate parts:
 
   - A body area, used to display action / information details.  
 
-    <img src="images/ui/player_body.png?v01_20241024">   
+    <img src="images/ui/player_body.png?v01_20241116">   
 
   - A media controls area, used to display transport control buttons.  
 
