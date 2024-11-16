@@ -27,7 +27,7 @@ This area is used to display a title that represents the card as a whole (e.g. "
 The header will not be shown if the [title option](./Configuration-Options#title) is empty or not configured.
 
 ##### How It Looks
-<img src="images/ui/card_header.png?v01_20241024">   
+<img src="images/ui/card_header.png?v01_20241116">   
 
 #### Content Area
 
@@ -39,7 +39,7 @@ This area is used to display section selection icons if multiple sections of the
 The footer will not be shown if only one section is selected.  When displayed in the player section, the background color is a gradient that will match the cover art displayed; otherwise, it's just the card background color.
 
 ##### How It Looks
-<img src="images/ui/card_footer.png?v01_20241024">   
+<img src="images/ui/card_footer.png?v01_20241116">   
 
 ### Section Content
 
@@ -74,12 +74,12 @@ This section will display information about the media content that is currently 
 [Configuration options](./Configuration-Options#player-section-options) can be changed to hide / display individual controls, as well as set title and sub-title text with nowPlaying information.
 
 #### How It Looks (Masonry Format)
-<img src="images/ui/masonry/player_track.png?v01_20241024">   
+<img src="images/ui/masonry/player_track.png?v01_20241116">   
 
 The Player section is divided into 4 separate parts:  
 
   - A header area, used to display nowPlaying media information.  
-    <img src="images/ui/player_header.png?v01_20241024">   
+    <img src="images/ui/player_header.png?v01_20241116">   
 
   - A body area, used to display action / information details.  
 
@@ -87,11 +87,11 @@ The Player section is divided into 4 separate parts:
 
   - A media controls area, used to display transport control buttons.  
 
-    <img src="images/ui/player_controls.png?v01_20241024">   
+    <img src="images/ui/player_controls.png?v01_20241116">   
 
   - A volume controls area, used to display volume and power control buttons.  
 
-    <img src="images/ui/player_volume.png?v01_20241024">   
+    <img src="images/ui/player_volume.png?v01_20241116">   
 
 #### How It Works
 The following controls are available for controlling playback: play / pause, next track, previous track, shuffle, repeat, and actions / information details.  Seek is also available via the progress bar.  The player controls area can be completely hidden, or individual control buttons can be shown / hidden as desired.
@@ -145,10 +145,10 @@ Queue information details include the queue position, title, and show name.  You
 Custom images can be specified for the player background image when the player is in various states.  Please refer to the [`customImageUrls`](./Configuration-Options#customimageurls) configuration options for more details.
 
 - [`customImageUrls - playerBackground`](./Configuration-Options#customimageurls---playerbackground) configuration option specifies the Player section background image to use when the player is powered on.  This will override the entity_picture attribute of the media player; the background image will remain constant, and will not change as track / episodes change.
-  <img src="images/ui/masonry/player_customimages_background_static.png?v01_20241024">   
+  <img src="images/ui/masonry/player_customimages_background_static.png?v01_20241116">   
 
 - [`customImageUrls - playerOffBackground`](./Configuration-Options#customimageurls---playeroffbackground) configuration option specifies the Player section background image to use when the player is powered off.  
-  <img src="images/ui/masonry/player_customimages_state_off.png?v01_20241024">   
+  <img src="images/ui/masonry/player_customimages_state_off.png?v01_20241116">   
 
 
 ## Devices Section
@@ -160,7 +160,7 @@ Use the [Devices Card Configuration Editor](./Configuration-Options#devices-sect
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Looks (Masonry Format)
-<img src="images/ui/masonry/devices.png?v01_20241024">   
+<img src="images/ui/masonry/devices.png?v01_20241116">   
 
 #### How It Works
 The SpotifyPlus integration [`get_spotify_connect_devices`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-spotify-connect-devices) service is called to retrieve the list of available Spotify Connect Zeroconf devices found on the local network.  It gathers detailed information about each device, including Zeroconf details (IP Address, port, cpath, etc) and device details (manufacturer, model, firmware version, etc).
@@ -206,7 +206,7 @@ Use the [Recently Played Card Configuration Editor](./Configuration-Options#rece
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Looks (Masonry Format)
-<img src="images/ui/masonry/recents.png?v01_20241024">   
+<img src="images/ui/masonry/recents.png?v01_20241116">   
 
 #### How It Works
 The SpotifyPlus integration [`get_player_recent_tracks`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-player-recent-tracks) service is called to retrieve the list of Spotify recently played tracks.
@@ -277,7 +277,7 @@ These presets can be defined directly in the card configuration, or defined in a
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Looks (Masonry Format)
-<img src="images/ui/masonry/userpresets.png?v01_20241024">   
+<img src="images/ui/masonry/userpresets.png?v01_20241116">   
 
 #### How It Works
 The SpotifyPlus Card retrieves the [list of presets](./Configuration-Options#userpresets) from the card configuration, as well as from the specified JSON-formatted file.
@@ -317,7 +317,7 @@ Use the [Playlist Favorites Card Configuration Editor](./Configuration-Options#p
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Looks (Masonry Format)
-<img src="images/ui/masonry/playlist_favorites.png?v01_20241024">   
+<img src="images/ui/masonry/playlist_favorites.png?v01_20241116">   
 
 #### How It Works
 The SpotifyPlus integration [`get_playlist_favorites`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-playlist-favorites) service is called to retrieve the list of Spotify Playlist favorites.
@@ -360,7 +360,7 @@ Use the [Album Favorites Card Configuration Editor](./Configuration-Options#albu
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Looks (Masonry Format)
-<img src="images/ui/masonry/album_favorites.png?v01_20241024">   
+<img src="images/ui/masonry/album_favorites.png?v01_20241116">   
 
 #### How It Works
 The SpotifyPlus integration [`get_album_favorites`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-album-favorites) service is called to retrieve the list of Spotify Album favorites.
@@ -417,7 +417,7 @@ Use the [Artist Favorites Card Configuration Editor](./Configuration-Options#art
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Looks (Masonry Format)
-<img src="images/ui/masonry/artist_favorites.png?v01_20241024">   
+<img src="images/ui/masonry/artist_favorites.png?v01_20241116">   
 
 #### How It Works
 The SpotifyPlus integration [`get_artists_followed`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-artists-followed) service is called to retrieve the list of Spotify Artists followed.
@@ -463,7 +463,7 @@ Use the [Track Favorites Card Configuration Editor](./Configuration-Options#trac
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Looks (Masonry Format)
-<img src="images/ui/masonry/track_favorites.png?v01_20241024">   
+<img src="images/ui/masonry/track_favorites.png?v01_20241116">   
 
 #### How It Works
 The SpotifyPlus integration [`get_track_favorites`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-track-favorites) service is called to retrieve the list of Spotify Track favorites.
@@ -530,7 +530,7 @@ Use the [Audiobook Favorites Card Configuration Editor](./Configuration-Options#
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Looks (Masonry Format)
-<img src="images/ui/masonry/audiobook_favorites.png?v01_20241024">   
+<img src="images/ui/masonry/audiobook_favorites.png?v01_20241116">   
 
 #### How It Works
 The SpotifyPlus integration [`get_audiobook_favorites`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-audiobook-favorites) service is called to retrieve the list of Spotify Audiobook favorites.
@@ -571,7 +571,7 @@ Use the [Show Favorites Card Configuration Editor](./Configuration-Options#show-
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Looks (Masonry Format)
-<img src="images/ui/masonry/show_favorites.png?v01_20241024">   
+<img src="images/ui/masonry/show_favorites.png?v01_20241116">   
 
 #### How It Works
 The SpotifyPlus integration [`get_show_favorites`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-show-favorites) service is called to retrieve the list of Spotify Show favorites.
@@ -612,7 +612,7 @@ Use the [Episode Favorites Card Configuration Editor](./Configuration-Options#ep
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Looks (Masonry Format)
-<img src="images/ui/masonry/episode_favorites.png?v01_20241024">   
+<img src="images/ui/masonry/episode_favorites.png?v01_20241116">   
 
 #### How It Works
 The SpotifyPlus integration [`get_episode_favorites`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-episode-favorites) service is called to retrieve the list of Spotify Episode favorites.
@@ -658,7 +658,7 @@ The results are displayed in a media list that supports both icon and list forma
 
 #### How It Looks (Masonry Format)
 This example shows the Playlist search results; other search types are similar.  
-<img src="images/ui/masonry/search_playlists.png?v01_20241024">   
+<img src="images/ui/masonry/search_playlists.png?v01_20241116">   
 
 #### How It Works
 The following SpotifyPlus integration services are called to search Spotify for content:
