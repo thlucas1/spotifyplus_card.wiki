@@ -406,7 +406,7 @@ Information details displayed include the following:
 - `Label` - record label that released the album.
 - `Copyright` - copyright information.
 
-A list of tracks contained in the Album is also displayed.  Track information includes the track number, title, artist, and duration.  You can click an item's play icon to start playing the associated content.
+A list of tracks contained in the Album is also displayed.  Track information includes the track number, title, artist, and duration.  You can click a track's action icon to add it to the the end of the play queue.
 
 
 ## Artist Favorites Section
@@ -452,7 +452,7 @@ Information details displayed include the following:
 - `# Followers` - total number of artist followers.
 - `Genres` - various genres this artist is known for.
 
-Artist bio information is displayed, as well as any social media icon links that are defined.  
+Artist bio information is displayed, as well as any social media icon links that are defined.  Note that the artist bio information is taken from the Spotify artist summary page, as it is currently not available via the Spotify Web API endpoints.
 
 
 ## Track Favorites Section
@@ -549,7 +549,10 @@ Audiobook Actions available:
 - click icon that preceeds Audiobook name to view Spotify details web-page.
 - click heart icon following Audiobook name to add / remove Spotify Audiobook Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Other Audiobooks by the same Author
+  - Other Audiobooks by the same Narrator
   - Copy Audiobook URI to Clipboard
+  - Copy Audiobook Preset Info to Clipboard
 
 Information details displayed include the following:
 
@@ -560,7 +563,9 @@ Information details displayed include the following:
 - `Edition` - edition of the audiobook.
 - `Released` - date the audiobook was released.
 
-A list of chapters contained in the Audiobook is also displayed.  Chapter information includes the title, status, and duration.  You can click an item's play icon to start playing the associated content from the status resume point.
+The Audiobook description is displayed below the details, if one exists.
+
+A list of chapters contained in the Audiobook is also displayed.  Chapter information includes the title, status, and duration.  You can click an item's action icon to add the item to the play queue; once the item is started in the player, it will start play from the status resume point.
 
 
 ## Show Favorites Section
@@ -590,7 +595,9 @@ Show Actions available:
 - click icon that preceeds Show name to view Spotify details web-page.
 - click heart icon following Show name to add / remove Spotify Show Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Search for Show Episodes
   - Copy Show URI to Clipboard
+  - Copy Show Preset Info to Clipboard
 
 Information details displayed include the following:
 
@@ -599,9 +606,9 @@ Information details displayed include the following:
 - `Publisher` - publisher of the show.
 - `Copyright` - copyright information.
 
-The Show description is displayed below the details.
+The Show description is displayed below the details, if one exists.
 
-A list of episodes contained in the Show is also displayed.  Episode information includes the title, status, and duration.  You can click an item's play icon to start playing the associated content from the status resume point.
+A list of episodes contained in the Show is also displayed.  Episode information includes the title, status, and duration.  You can click an item's action icon to add the item to the play queue; once the item is started in the player, it will start play from the status resume point.
 
 
 ## Show Episode Favorites Section
@@ -632,12 +639,15 @@ Episode Actions available:
 - click heart icon following Episode name to add / remove Spotify Episode Favorite.
 - click actions icon (e.g. `...`) to display more action items.
   - Copy Episode URI to Clipboard
+  - Copy Episode Preset Info to Clipboard
 
 Show Actions available:
 - click icon that preceeds Show name to view Spotify details web-page.
 - click heart icon following Show name to add / remove Spotify Episode Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Search for Show Episodes
   - Copy Show URI to Clipboard
+  - Copy Show Preset Info to Clipboard
 
 Information details displayed include the following:
 
@@ -675,5 +685,5 @@ Results are presented to the user in a media browser list format.  You can filte
 
 You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
 
-#### Actions / Information Details - Playlist Favorites (Masonry Format)
+#### Actions / Information Details - Search Results (Masonry Format)
 Actions and information details are the same as displayed by the individual sections.  Please refer to the individual [Section Content](#section-content) types for their respective actions / information details.
