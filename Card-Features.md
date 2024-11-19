@@ -235,6 +235,7 @@ Album Actions available:
 - click icon that preceeds Album name to view Spotify details web-page.
 - click heart icon following Album name to add / remove Spotify Album Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Show Album Tracks
   - Search for Album Radio
   - Copy Album URI to Clipboard
   - Copy Album Preset Info to Clipboard
@@ -379,6 +380,7 @@ Album Actions available:
 - click icon that preceeds Album name to view Spotify details web-page.
 - click heart icon following Album name to add / remove Spotify Album Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Show Album Tracks
   - Search for Album Radio
   - Copy Album URI to Clipboard
   - Copy Album Preset Info to Clipboard
@@ -492,6 +494,7 @@ Album Actions available:
 - click icon that preceeds Album name to view Spotify details web-page.
 - click heart icon following Album name to add / remove Spotify Album Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Show Album Tracks
   - Search for Album Radio
   - Copy Album URI to Clipboard
   - Copy Album Preset Info to Clipboard
