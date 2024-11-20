@@ -171,7 +171,7 @@ Results are presented to the user in a media browser list format.  You can filte
 You can transfer playback to a device by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list. 
 
 #### Actions / Information Details - Device (Masonry Format)
-<img src="images/ui/masonry/devices_actions.png?v01_20241116">   
+<img src="images/ui/masonry/devices_actions.png?v01_20241120">   
 
 Device Actions available:
 - click actions icon (e.g. `...`) to display more action items.
@@ -194,8 +194,10 @@ Information details displayed include the following:
 - `IP Address` - IP address at which the host can be reached (e.g. "192.168.1.81").
 - `Zeroconf IP Port` - Port number for the Spotify Connect Zeroconf service on the host (e.g. 8200).
 - `Zeroconf CPath` - Spotify Connect Zeroconf CPath property value (e.g. "/zc").
-- `Is Dynamic Device` - True if the device is a dynamic device; otherwise, False.  
+- `Is Dynamic Device?` - True if the device is a dynamic device; otherwise, False.  
     Dynamic devices are Spotify Connect devices that are not found in Zeroconf discovery process, but still exist in the player device list.  These are usually Spotify Connect web or mobile players with temporary device id's.
+- `Is in Device List?` - True if the device is found in the Spotify Player device list; otherwise, False.  
+    Note that Spotify Player device list is different than the Spotify Connect Zeroconf device list.  The Spotify Player device list contains a list of devices that are active and immediately available for play.  The Spotify Connect Zeroconf device list contains a list of devices that are found on the local network, both active and inactive; you must activate a device before it can be selected for playing content.
 - `Auth Token Type` - Authorization Token type provided by the client (e.g. "accesstoken")
 - `Cliend ID` - Client id of the application (e.g. "79ebcb219e8e4e123456789000123456").
 - `Library Version` - Client library version that processed the Zeroconf action (e.g. "3.88.29-gc4d4bb01").
