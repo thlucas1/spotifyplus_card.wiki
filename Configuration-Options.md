@@ -790,7 +790,7 @@ Loads user presets from the `/config/www/soundtouchplus/userpresets.json` locati
 userPresetsFile: /local/soundtouchplus/userpresets.json
 ```
 _JSON File Example_  
-The following tries to document the various Spotify media types that are available to play content from: playlist, artist, album, track, show (podcast), show episode, audiobook, and audiobook episode (chapter).  
+The following tries to document the various Spotify media types that are available to play content from: playlist, artist, album, track, show (podcast), show episode, audiobook, and audiobook episode (chapter).  It also documents the [Track Recommendations](#userpresets-track-recommendations) type as well, which can be used for playing random content based on user specifications.
 ```
 [
   {
@@ -848,6 +848,29 @@ The following tries to document the various Spotify media types that are availab
     "image_url": "https://i.scdn.co/image/ab676663000022a8d0264ae7ad91341a2859b281",
     "uri": "spotify:episode:7sVra5uQv7ce9KFXY7lCzJ",
     "type": "episode"
+  },
+  {
+    "name": "I Wanna Rock!",
+    "subtitle": "Recommended",
+    "image_url": "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg",
+    "type": "recommendations",
+    "recommendations": {
+      "seed_genres": "rock,hard-rock,rock-n-roll",
+      "min_loudness": -9.201,
+      "min_time_signature": 4,
+      "min_energy": 0.975
+    }
+  },
+  {
+    "name": "Wind Down Piano",
+    "subtitle": "Recommended",
+    "image_url": "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg",
+    "type": "recommendations",
+    "recommendations": {
+      "seed_artists": "3jdODvx7rIdq0UGU7BOVR3",
+      "seed_genres": "piano",
+      "min_energy": 0.175
+    }
   }
 ]
 ```
