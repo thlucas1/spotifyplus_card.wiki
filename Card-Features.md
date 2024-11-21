@@ -175,10 +175,10 @@ You can transfer playback to a device by clicking a media list tile image.  Acti
 
 Device Actions available:
 - click actions icon (e.g. `...`) to display more action items.
-  - Disconnect / Logout from this device  
-    This will remove the device from the Spotify Connect player device list.
   - Connect / Login to this device  
     This will add the device to the Spotify Connect player device list.
+  - Disconnect / Logout from this device  
+    This will remove the device from the Spotify Connect player device list.
 
 Information details displayed include the following:
 

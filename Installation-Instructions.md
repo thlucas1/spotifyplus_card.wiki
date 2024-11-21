@@ -5,6 +5,14 @@ The following requirements must be met prior to installing the SpotifyPlus Card.
 * [SpotifyPlus integration >= v1.0.64](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki) must be installed an configured.
 * Home Assistant 2024.10+ release. 
 
+## Limitations
+The following limitations are imposed if you choose to install the SpotifyPlus Card.
+
+* Non-administrator users are limited to player functions only, and user-preset selections.  An Error message of `unauthorized` will be displayed if a non-administrator tries to access card functions that display Spotify media data (e.g. favorites, devices, search, categorys, etc).
+
+* Administrator user access is required when using card functions that display Spotify media data  (e.g. favorites, devices, search, categorys, etc).
+
+
 ## How To Install
 The easiest way to install the card is via the Home Assistant Community Store (or HACS for short).  Check out the [HACS Install Documentation](https://hacs.xyz/docs/use/) page for more information on how to install HACS in your Home Assistant environment.
 
