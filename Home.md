@@ -1,4 +1,4 @@
-Welcome to the SpotifyPlus Custom Card for Home Assistant wiki.
+Welcome to the SpotifyPlus Card Dashboard for Home Assistant wiki.
 
 Here are a few helpful links to get you started:
 * [Installation Instructions](./Installation-Instructions)
