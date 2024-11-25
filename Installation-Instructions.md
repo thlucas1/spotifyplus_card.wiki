@@ -8,6 +8,8 @@ The following requirements must be met prior to installing the SpotifyPlus Card.
 ## Limitations
 The following limitations are imposed if you choose to install the SpotifyPlus Card.
 
+* Limited control of Chromecast devices.  Chromecast devices are currently not fully supported by the SpotifyPlus integration. You can perform player functions (e.g. pause, resume, next track, etc) if the device is the currently active player, but you can’t wake up a device or initiate play of tracks / context.
+
 * Non-administrator users are limited to player functions only, and user-preset selections.  An Error message of `unauthorized` will be displayed if a non-administrator tries to access card functions that display Spotify media data (e.g. favorites, devices, search, categorys, etc).
 
 * Administrator user access is required when using card functions that display Spotify media data  (e.g. favorites, devices, search, categorys, etc).
