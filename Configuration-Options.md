@@ -61,6 +61,7 @@ Use the following index to get to where you want to be.
   * [`userPresetBrowserItemsHideSubTitle`](#userpresetbrowseritemshidesubtitle)
   * [`userPresets`](#userpresets)
   * [`userPresets` (Track Recommendations)](#userpresets-track-recommendations)
+  * [`userPresets` (Category Shortcut)](#userpresets-category-shortcut)
 
 * [Recently Played Section Options](#recently-played-section-options)
   * [`recentBrowserTitle`](#recentbrowsertitle)
@@ -929,6 +930,50 @@ userPresets:
     uri: "spotify:episode:7sVra5uQv7ce9KFXY7lCzJ"
     type: "episode"
 ```  
+
+#### `userPresets` Category Shortcut
+To invoke the category shortcut functionality for a preset, specify the following parameters:
+
+* `name` (string)  
+  The category list name; the value must match the name of an existing category list entry.
+  Example: `Made For You`
+
+* `subtitle` (string)  
+  The category playlist name filter criteria; this value is used to limit the list of category playlists that are presented for the given category name.
+  Example: `Daily Mix` - would display all category playlists that start with `Daily Mix`.
+
+* `image_url` (string)  
+  The url of the image to display for the category shortcut preset.
+
+* `type` (string)  
+  The type of the preset item; must be `category`.
+
+* `uri` (string)  
+  The category uri that will be displayed in the category browser.  
+  Example: `spotify:category:0JQ5DAt0tbjZptfcdMSKl3`.  
+  This value can be found by calling the `get_browse_categorys_list` in the developer tools, and searching through the returned list for the `name` and `uri` values.
+  ```
+  action: spotifyplus.get_browse_categorys_list
+    data:
+      entity_id: media_player.spotifyplus_myusername
+  ```
+
+_YAML Example_  
+The following tries to document some examples of user presets that utilize the category shortcut functionality.  
+```
+userPresets:
+  - name: Made For You
+    subtitle: Daily Mix
+    image_url: https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg
+    uri: spotify:category:0JQ5DAt0tbjZptfcdMSKl3
+    type: category
+  - name: Made For You
+    subtitle: Discover Weekly
+    image_url: >-
+      https://newjams-images.scdn.co/image/ab676477000033ad/dt/v3/discover-weekly/3ywPiXQ3kieD0ZU8qxiTyYQ_Nm2CCDZIEr8r1z-S1C_pqI-FSMysCCr92mPlW6rfoiBkFwI7muo7sms7j85XU7CoXZa5XEdSAyEX62J4x2s=/OTE6MTA6MDJUODAtMjEtNA==
+    uri: spotify:category:0JQ5DAt0tbjZptfcdMSKl3
+    type: category
+```
 
 #### `userPresets` Track Recommendations
 To invoke the track recommendations functionality for a preset, the `type` parameter must be set to `recommendations` with sub-parameters defined that contain the criteria to search for.
