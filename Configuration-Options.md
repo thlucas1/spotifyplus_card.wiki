@@ -783,12 +783,12 @@ Omit this parameter to not define any user presets in a file.
 
 Use this option if you wish to share your presets among multiple card definitions.
 
-I suggest that you place this file in your HA configration directory (e.g. where configuration.yaml resides) `www` folder (e.g. `/config/www/soundtouchplus/userpresets.json`).  Note that you can create the `www` folder if it does not exist.  Also note that you must use the `/local/` prefix in lieu of the `/config/www/` prefix.  It's weird I know, but it's the way HA looks for things in the local file system under the `www` folder.
+I suggest that you place this file in your HA configration directory (e.g. where configuration.yaml resides) `www` folder (e.g. `/config/www/spotifyplus/userpresets.json`).  Note that you can create the `www` folder if it does not exist.  Also note that you must use the `/local/` prefix in lieu of the `/config/www/` prefix.  It's weird I know, but it's the way HA looks for things in the local file system under the `www` folder.
 
 _YAML Example_  
-Loads user presets from the `/config/www/soundtouchplus/userpresets.json` location.  Note the prefix use of `/local/` instead of `/config/www/`.
+Loads user presets from the `/config/www/spotifyplus/userpresets.json` location.  Note the prefix use of `/local/` instead of `/config/www/`.
 ```
-userPresetsFile: /local/soundtouchplus/userpresets.json
+userPresetsFile: /local/spotifyplus/userpresets.json
 ```
 _JSON File Example_  
 The following tries to document the various Spotify media types that are available to play content from: playlist, artist, album, track, show (podcast), show episode, audiobook, and audiobook episode (chapter).  It also documents the [Track Recommendations](#userpresets-track-recommendations) type as well, which can be used for playing random content based on user specifications.
@@ -2149,7 +2149,7 @@ _YAML Example_
 Display the specified text along with the formatted date time of when the recently played media list was last updated on the device.  
 Renders the following:  `last updated on 5/10/2024, 10:43:20 AM`
 ```
-recentBrowserSubTitle: last updated on {player.soundtouchplus_recents_lastupdated}
+recentBrowserSubTitle: last updated on {medialist.lastupdatedon}
 ```  
 
 
