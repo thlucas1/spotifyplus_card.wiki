@@ -795,6 +795,13 @@ The following tries to document the various Spotify media types that are availab
 ```
 [
   {
+    "name": "Spotify DJ",
+    "subtitle": "Various Artists",
+    "image_url": "https://lexicon-assets.spotifycdn.com/miscellaneous/2024/DJ-CoverArt-300.jpg",
+    "uri": "spotify:playlist:37i9dQZF1EYkqdzj48dyYq",
+    "type": "playlist"
+  },
+  {
     "name": "Daily Mix 1 (Playlist)",
     "subtitle": "Various Artists",
     "image_url": "https://dailymix-images.scdn.co/v2/img/ab6761610000e5ebcd3f796bd7ea49ed7615a550/1/en/default",
