@@ -5,7 +5,7 @@ Card theme variables and functionality index.
   * [macOS](#theme---macos)
 
 
-### Theme Variables
+## Theme Variables
 
 The following variables are available for theming the card via Home Assistant theme files.
 
@@ -19,10 +19,10 @@ The following variables are available for theming the card via Home Assistant th
   Card footer icon foreground color; default value is `inherit`, which is card foreground color value.
 
 
-### Theme Additions
+## Theme Additions
 The following are provided for popular user-defined themes.  Just add the contents to the appropriate theme file in the Home Assistant confguration `themes` folder.
 
-#### Theme - macOS
+### Theme - macOS
 ```
 # Theme based on the macOS light and dark mode UI
 # Creator: Juan - @juanmtech
