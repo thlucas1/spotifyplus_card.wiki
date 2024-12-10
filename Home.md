@@ -4,6 +4,7 @@ Here are a few helpful links to get you started:
 * [Installation Instructions](./Installation-Instructions)
 * [Card Features](./Card-Features)
 * [Configuration Options](./Configuration-Options)
+* [Theme Support](./Themes)
 * [UI Dashboards](./UI-Dashboards)
 * [Troubleshooting Guide](./Troubleshooting-Guide)
 
