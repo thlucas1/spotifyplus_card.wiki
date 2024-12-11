@@ -237,6 +237,7 @@ Track Actions available:
   - Add Track to Play Queue
   - Copy Track URI to Clipboard
   - Copy Track Preset Info to Clipboard
+  - Copy Track Preset JSON to Clipboard
 
 Album Actions available:
 - click icon that preceeds Album name to view Spotify details web-page.
@@ -246,6 +247,7 @@ Album Actions available:
   - Search for Album Radio
   - Copy Album URI to Clipboard
   - Copy Album Preset Info to Clipboard
+  - Copy Album Preset JSON to Clipboard
 
 Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
@@ -262,6 +264,7 @@ Artist Actions available:
   - Show Artist Related Artists
   - Copy Artist URI to Clipboard
   - Copy Artist Preset Info to Clipboard
+  - Copy Artist Preset JSON to Clipboard
 
 Information details displayed include the following:
 
@@ -344,7 +347,11 @@ Playlist Actions available:
 - click icon that preceeds Playlist name to view Spotify details web-page.
 - click heart icon following Playlist name to add / remove Spotify Playlist Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Recover Playlist via Spotify Web UI
+  - Delete (unfollow) Playlist
   - Copy Playlist URI to Clipboard
+  - Copy Playlist Preset Info to Clipboard
+  - Copy Playlist Preset JSON to Clipboard
 
 Information details displayed include the following:
 
@@ -391,6 +398,7 @@ Album Actions available:
   - Search for Album Radio
   - Copy Album URI to Clipboard
   - Copy Album Preset Info to Clipboard
+  - Copy Album Preset JSON to Clipboard
 
 Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
@@ -407,6 +415,7 @@ Artist Actions available:
   - Show Artist Related Artists
   - Copy Artist URI to Clipboard
   - Copy Artist Preset Info to Clipboard
+  - Copy Artist Preset JSON to Clipboard
 
 Information details displayed include the following:
 
@@ -455,6 +464,7 @@ Artist Actions available:
   - Show Artist Related Artists
   - Copy Artist URI to Clipboard
   - Copy Artist Preset Info to Clipboard
+  - Copy Artist Preset JSON to Clipboard
 
 Information details displayed include the following:
 
@@ -496,6 +506,7 @@ Track Actions available:
   - Add Track to Play Queue
   - Copy Track URI to Clipboard
   - Copy Track Preset Info to Clipboard
+  - Copy Track Preset JSON to Clipboard
 
 Album Actions available:
 - click icon that preceeds Album name to view Spotify details web-page.
@@ -504,7 +515,7 @@ Album Actions available:
   - Show Album Tracks
   - Search for Album Radio
   - Copy Album URI to Clipboard
-  - Copy Album Preset Info to Clipboard
+  - Copy Album Preset JSON to Clipboard
 
 Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
@@ -521,6 +532,7 @@ Artist Actions available:
   - Show Artist Related Artists
   - Copy Artist URI to Clipboard
   - Copy Artist Preset Info to Clipboard
+  - Copy Artist Preset JSON to Clipboard
 
 Information details displayed include the following:
 
@@ -562,7 +574,7 @@ Audiobook Actions available:
   - Other Audiobooks by the same Author
   - Other Audiobooks by the same Narrator
   - Copy Audiobook URI to Clipboard
-  - Copy Audiobook Preset Info to Clipboard
+  - Copy Audiobook Preset JSON to Clipboard
 
 Information details displayed include the following:
 
@@ -608,6 +620,7 @@ Show Actions available:
   - Search for Show Episodes
   - Copy Show URI to Clipboard
   - Copy Show Preset Info to Clipboard
+  - Copy Show Preset JSON to Clipboard
 
 Information details displayed include the following:
 
@@ -650,6 +663,7 @@ Episode Actions available:
 - click actions icon (e.g. `...`) to display more action items.
   - Copy Episode URI to Clipboard
   - Copy Episode Preset Info to Clipboard
+  - Copy Episode Preset JSON to Clipboard
 
 Show Actions available:
 - click icon that preceeds Show name to view Spotify details web-page.
@@ -658,6 +672,7 @@ Show Actions available:
   - Search for Show Episodes
   - Copy Show URI to Clipboard
   - Copy Show Preset Info to Clipboard
+  - Copy Show Preset JSON to Clipboard
 
 Information details displayed include the following:
 
