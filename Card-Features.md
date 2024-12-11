@@ -322,11 +322,13 @@ Information details displayed include the following:
 
 This section will display a list of Spotify Playlist Favorites.  
 
-Note that Spotify does not return playlists, audiobook, or podcast episodes in this list (tracks only).  Spotify currently limits the maximum number of items returned to 50.
-
 Use the [Playlist Favorites Card Configuration Editor](./Configuration-Options#playlist-favorites-section-options) to change the look and feel of the section.
 
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
+
+<span style="background-color:maroon;padding:0 0.5rem">__WARNING__</span>
+__As of 2024/11/27, the Spotify Web API will only return user-defined playlists in the results. It will not return any Spotify Algorithmic playlists (e.g. “Daily Mix 1”, “Discover Weekly”, and other “Made For You” playlists). It will also not return playlist folders. More information about the deprecated functionality can be found on the 
+<a href="https://developer.spotify.com/blog/2024-11-27-changes-to-the-web-api" target="_blank">Spotify Developer Forum Blog</a> page.__
 
 #### How It Looks (Masonry Format)
 <img src="images/ui/masonry/playlist_favorites.png?v01_20241116">   
