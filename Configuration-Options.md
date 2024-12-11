@@ -44,6 +44,7 @@ Use the following index to get to where you want to be.
     * [`playerVolumeControlsHideMute`](#playervolumecontrolshidemute)
     * [`playerVolumeControlsHidePower`](#playervolumecontrolshidepower)
     * [`playerVolumeControlsHideSlider`](#playervolumecontrolshideslider)
+    * [`playerVolumeControlsHideLevels`](#playervolumecontrolshidelevels)
 
 * [Devices Section Options](#devices-section-options)
   * [`deviceBrowserTitle`](#devicebrowsertitle)
@@ -73,6 +74,7 @@ Use the following index to get to where you want to be.
 * [Playlist Favorites Section Options](#playlist-favorites-section-options)
   * [`playlistFavBrowserTitle`](#playlistfavbrowsertitle)
   * [`playlistFavBrowserSubTitle`](#playlistfavbrowsersubtitle)
+  * [`playlistFavBrowserItemsLimit`](#playlistfavbrowseritemslimit)
   * [`playlistFavBrowserItemsPerRow`](#playlistfavbrowseritemsperrow)
   * [`playlistFavBrowserItemsHideTitle`](#playlistfavbrowseritemshidetitle)
   * [`playlistFavBrowserItemsHideSubTitle`](#playlistfavbrowseritemshidesubtitle)
@@ -81,6 +83,7 @@ Use the following index to get to where you want to be.
 * [Album Favorites Section Options](#album-favorites-section-options)
   * [`albumFavBrowserTitle`](#albumfavbrowsertitle)
   * [`albumFavBrowserSubTitle`](#albumfavbrowsersubtitle)
+  * [`albumFavBrowserItemsLimit`](#albumfavbrowseritemslimit)
   * [`albumFavBrowserItemsPerRow`](#albumfavbrowseritemsperrow)
   * [`albumFavBrowserItemsHideTitle`](#albumfavbrowseritemshidetitle)
   * [`albumFavBrowserItemsHideSubTitle`](#albumfavbrowseritemshidesubtitle)
@@ -89,6 +92,7 @@ Use the following index to get to where you want to be.
 * [Artist Favorites Section Options](#artist-favorites-section-options)
   * [`artistFavBrowserTitle`](#artistfavbrowsertitle)
   * [`artistFavBrowserSubTitle`](#artistfavbrowsersubtitle)
+  * [`artistFavBrowserItemsLimit`](#artistfavbrowseritemslimit)
   * [`artistFavBrowserItemsPerRow`](#artistfavbrowseritemsperrow)
   * [`artistFavBrowserItemsHideTitle`](#artistfavbrowseritemshidetitle)
   * [`artistFavBrowserItemsHideSubTitle`](#artistfavbrowseritemshidesubtitle)
@@ -97,6 +101,7 @@ Use the following index to get to where you want to be.
 * [Track Favorites Section Options](#track-favorites-section-options)
   * [`trackFavBrowserTitle`](#trackfavbrowsertitle)
   * [`trackFavBrowserSubTitle`](#trackfavbrowsersubtitle)
+  * [`trackFavBrowserItemsLimit`](#trackfavbrowseritemslimit)
   * [`trackFavBrowserItemsPerRow`](#trackfavbrowseritemsperrow)
   * [`trackFavBrowserItemsHideTitle`](#trackfavbrowseritemshidetitle)
   * [`trackFavBrowserItemsHideSubTitle`](#trackfavbrowseritemshidesubtitle)
@@ -105,6 +110,7 @@ Use the following index to get to where you want to be.
 * [Audiobook Favorites Section Options](#audiobook-favorites-section-options)
   * [`audiobookFavBrowserTitle`](#audiobookfavbrowsertitle)
   * [`audiobookFavBrowserSubTitle`](#audiobookfavbrowsersubtitle)
+  * [`audiobookFavBrowserItemsLimit`](#audiobookfavbrowseritemslimit)
   * [`audiobookFavBrowserItemsPerRow`](#audiobookfavbrowseritemsperrow)
   * [`audiobookFavBrowserItemsHideTitle`](#audiobookfavbrowseritemshidetitle)
   * [`audiobookFavBrowserItemsHideSubTitle`](#audiobookfavbrowseritemshidesubtitle)
@@ -113,6 +119,7 @@ Use the following index to get to where you want to be.
 * [Episode Favorites Section Options](#episode-favorites-section-options)
   * [`episodeFavBrowserTitle`](#episodefavbrowsertitle)
   * [`episodeFavBrowserSubTitle`](#episodefavbrowsersubtitle)
+  * [`episodeFavBrowserItemsLimit`](#episodefavbrowseritemslimit)
   * [`episodeFavBrowserItemsPerRow`](#episodefavbrowseritemsperrow)
   * [`episodeFavBrowserItemsHideTitle`](#episodefavbrowseritemshidetitle)
   * [`episodeFavBrowserItemsHideSubTitle`](#episodefavbrowseritemshidesubtitle)
@@ -121,6 +128,7 @@ Use the following index to get to where you want to be.
 * [Show Favorites Section Options](#show-favorites-section-options)
   * [`showFavBrowserTitle`](#showfavbrowsertitle)
   * [`showFavBrowserSubTitle`](#showfavbrowsersubtitle)
+  * [`showFavBrowserItemsLimit`](#showfavbrowseritemslimit)
   * [`showFavBrowserItemsPerRow`](#showfavbrowseritemsperrow)
   * [`showFavBrowserItemsHideTitle`](#showfavbrowseritemshidetitle)
   * [`showFavBrowserItemsHideSubTitle`](#showfavbrowseritemshidesubtitle)
@@ -547,7 +555,7 @@ The following document the options for the Volume Controls area of the Player se
 
 ### How it Looks
 
-<img src="images/config/editor_player_volume.png?v01_20241024">
+<img src="images/config/editor_player_volume.png?v01_20241210">
 
 ### `playerControlsBackgroundColor`
 Color value for the Player controls area background gradient, in #HHRRGGBB format.  
@@ -596,6 +604,18 @@ Hide volume slider control in the volume controls area of the Player section for
 _YAML Example_  
 ```
 playerVolumeControlsHideSlider: false
+```  
+
+### `playerVolumeControlsHideLevels`
+Hide volume level numbers and percentages in the volume controls area of the Player section form.  Volume slider control is not affected by this setting.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerVolumeControlsHideLevels: false
 ```  
 
 
@@ -1199,7 +1219,7 @@ These options control the look and feel of the Playlist Favorites section of the
 
 ### How it Looks
 
-<img src="images/config/editor_playlists.png?v01_20241024">
+<img src="images/config/editor_playlists.png?v01_20241210">
 
 ### `playlistFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1235,6 +1255,20 @@ Display the specified text.
 Renders the following:  `click a tile item to play the content; click-hold for actions`
 ```
 playlistFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `playlistFavBrowserItemsLimit`
+Maximum number of items to be returned by the Playlist Favorites media browser.
+A larger value will yield a slower response; a smaller value will yield a faster response.
+
+- type: integer
+- required: false
+- default: 200
+- range: 1 - 1000
+
+_YAML Example_  
+```
+playlistFavBrowserItemsLimit: 100
 ```  
 
 ### `playlistFavBrowserItemsPerRow`
@@ -1298,7 +1332,7 @@ These options control the look and feel of the Album Favorites section of the ca
 
 ### How it Looks
 
-<img src="images/config/editor_albums.png?v01_20241024">
+<img src="images/config/editor_albums.png?v01_20241210">
 
 ### `albumFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1334,6 +1368,20 @@ Display the specified text.
 Renders the following:  `click a tile item to play the content; click-hold for actions`
 ```
 albumFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `albumFavBrowserItemsLimit`
+Maximum number of items to be returned by the Album Favorites media browser.
+A larger value will yield a slower response; a smaller value will yield a faster response.
+
+- type: integer
+- required: false
+- default: 200
+- range: 1 - 1000
+
+_YAML Example_  
+```
+albumFavBrowserItemsLimit: 100
 ```  
 
 ### `albumFavBrowserItemsPerRow`
@@ -1397,7 +1445,7 @@ These options control the look and feel of the Artist Favorites section of the c
 
 ### How it Looks
 
-<img src="images/config/editor_artists.png?v01_20241024">
+<img src="images/config/editor_artists.png?v01_20241210">
 
 ### `artistFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1433,6 +1481,20 @@ Display the specified text.
 Renders the following:  `click a tile item to play the content; click-hold for actions`
 ```
 artistFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `artistFavBrowserItemsLimit`
+Maximum number of items to be returned by the Artist Favorites media browser.
+A larger value will yield a slower response; a smaller value will yield a faster response.
+
+- type: integer
+- required: false
+- default: 200
+- range: 1 - 1000
+
+_YAML Example_  
+```
+artistFavBrowserItemsLimit: 100
 ```  
 
 ### `artistFavBrowserItemsPerRow`
@@ -1496,7 +1558,7 @@ These options control the look and feel of the Track Favorites section of the ca
 
 ### How it Looks
 
-<img src="images/config/editor_tracks.png?v01_20241024">
+<img src="images/config/editor_tracks.png?v01_20241210">
 
 ### `trackFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1532,6 +1594,20 @@ Display the specified text.
 Renders the following:  `click a tile item to play the content; click-hold for actions`
 ```
 trackFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `trackFavBrowserItemsLimit`
+Maximum number of items to be returned by the Track Favorites media browser.
+A larger value will yield a slower response; a smaller value will yield a faster response.
+
+- type: integer
+- required: false
+- default: 200
+- range: 1 - 1000
+
+_YAML Example_  
+```
+trackFavBrowserItemsLimit: 100
 ```  
 
 ### `trackFavBrowserItemsPerRow`
@@ -1595,7 +1671,7 @@ These options control the look and feel of the Audiobook Favorites section of th
 
 ### How it Looks
 
-<img src="images/config/editor_audiobooks.png?v01_20241024">
+<img src="images/config/editor_audiobooks.png?v01_20241210">
 
 ### `audiobookFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1631,6 +1707,20 @@ Display the specified text.
 Renders the following:  `click a tile item to play the content; click-hold for actions`
 ```
 audiobookFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `audiobookFavBrowserItemsLimit`
+Maximum number of items to be returned by the Audiobook Favorites media browser.
+A larger value will yield a slower response; a smaller value will yield a faster response.
+
+- type: integer
+- required: false
+- default: 200
+- range: 1 - 1000
+
+_YAML Example_  
+```
+audiobookFavBrowserItemsLimit: 100
 ```  
 
 ### `audiobookFavBrowserItemsPerRow`
@@ -1694,7 +1784,7 @@ These options control the look and feel of the Episode Favorites section of the 
 
 ### How it Looks
 
-<img src="images/config/editor_episodes.png?v01_20241024">
+<img src="images/config/editor_episodes.png?v01_20241210">
 
 ### `episodeFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1730,6 +1820,20 @@ Display the specified text.
 Renders the following:  `click a tile item to play the content; click-hold for actions`
 ```
 episodeFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `episodeFavBrowserItemsLimit`
+Maximum number of items to be returned by the Episode Favorites media browser.
+A larger value will yield a slower response; a smaller value will yield a faster response.
+
+- type: integer
+- required: false
+- default: 200
+- range: 1 - 1000
+
+_YAML Example_  
+```
+episodeFavBrowserItemsLimit: 100
 ```  
 
 ### `episodeFavBrowserItemsPerRow`
@@ -1793,7 +1897,7 @@ These options control the look and feel of the Show Favorites section of the car
 
 ### How it Looks
 
-<img src="images/config/editor_shows.png?v01_20241024">
+<img src="images/config/editor_shows.png?v01_20241210">
 
 ### `showFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1829,6 +1933,20 @@ Display the specified text.
 Renders the following:  `click a tile item to play the content; click-hold for actions`
 ```
 showFavBrowserSubTitle: click a tile item to play the content; click-hold for actions
+```  
+
+### `showFavBrowserItemsLimit`
+Maximum number of items to be returned by the Show Favorites media browser.
+A larger value will yield a slower response; a smaller value will yield a faster response.
+
+- type: integer
+- required: false
+- default: 200
+- range: 1 - 1000
+
+_YAML Example_  
+```
+showFavBrowserItemsLimit: 100
 ```  
 
 ### `showFavBrowserItemsPerRow`
