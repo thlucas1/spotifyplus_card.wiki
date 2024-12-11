@@ -1,6 +1,8 @@
 Card theme variables and functionality index.
 
 * [Theme Variables](#theme-variables)  
+  * [Card Footer Area](#theme-variables---card-footer-area)  
+  * [Media List](#theme-variables---media-lists)  
 * [Theme Additions](#theme-variables)  
   * [macOS](#theme---macos)
 
@@ -8,6 +10,8 @@ Card theme variables and functionality index.
 ## Theme Variables
 
 The following variables are available for theming the card via Home Assistant theme files.
+
+### Theme Variables - Card Footer Area
 
 * `spc-card-footer-background-color`  
   Card footer area background color; default value is vibrant color, which is set based upon cover art colors.
@@ -17,6 +21,11 @@ The following variables are available for theming the card via Home Assistant th
 
 * `spc-card-footer-color`  
   Card footer icon foreground color; default value is `inherit`, which is card foreground color value.
+
+### Theme Variables - Media Lists
+
+* `spc-medialist-items-color`  
+  Media list item title and sub-title text color; default value is `white`.
 
 
 ## Theme Additions
@@ -39,6 +48,8 @@ The following are provided for popular user-defined themes.  Just add the conten
       #spc-card-footer-background-color: var(--card-background-color)
       #spc-card-footer-background-image: var(--card-background-color)
       spc-card-footer-color: white
+      # Section Media List Tile Text:
+      spc-medialist-items-color: white
 #
     dark:
       # -------------------------------------------------------------------------------
@@ -49,4 +60,6 @@ The following are provided for popular user-defined themes.  Just add the conten
       #spc-card-footer-background-color: var(--card-background-color)
       #spc-card-footer-background-image: var(--card-background-color)
       spc-card-footer-color: var(--primary-text-color)
+      # Section Media List Tile Text:
+      spc-medialist-items-color: white
 ```

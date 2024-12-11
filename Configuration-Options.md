@@ -939,6 +939,8 @@ userPresets:
 ```  
 
 #### `userPresets` Category Shortcut
+_NOTE: As of 2024/11/27, the Spotify Developer team deprecated (aka removed) this functionality and it will no longer work as described below.  A `SAM1010E` error message will be displayed if you try to use this functionality.  Please refer to the [Troubleshooting Guide `SAM1010E` Deprecated Error Messages`](https://github.com/thlucas1/spotifyplus_card/wiki/Troubleshooting-Guide#issue---sam1010e-deprecated-error-messages) for more information._
+
 To invoke the category shortcut functionality for a preset, specify the following parameters:
 
 * `name` (string)  
@@ -983,6 +985,8 @@ userPresets:
 ```
 
 #### `userPresets` Track Recommendations
+_NOTE: As of 2024/11/27, the Spotify Developer team deprecated (aka removed) this functionality and it will no longer work as described below.  A `SAM1010E` error message will be displayed if you try to use this functionality.  Please refer to the [Troubleshooting Guide `SAM1010E` Deprecated Error Messages`](https://github.com/thlucas1/spotifyplus_card/wiki/Troubleshooting-Guide#issue---sam1010e-deprecated-error-messages) for more information._
+
 To invoke the track recommendations functionality for a preset, the `type` parameter must be set to `recommendations` with sub-parameters defined that contain the criteria to search for.
 
 The following sub-parameters are allowed for the `recommendations` parameter:
