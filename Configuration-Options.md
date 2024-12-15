@@ -2251,8 +2251,8 @@ The following keywords can be specified in various title fields, and are replace
   - `{player.media_track}` currently playing media content track (e.g. "What Faith Can Do").
   - `{player.state}` media player current state (e.g. "playing", "off", etc).
   - `{player.sp_context_uri}` Spotify uri for the currently playing context (e.g. "spotify:album:5ovMagVMhha9qq0OYDzXFm").  
-  - `{player.sp_playlist_name}` Playlist name being played, if the current context is a playlist (e.g. "Daily Mix 1").
-  - `{player.sp_playlist_name_title}` Playlist name being played along with a "Playlist: " prefix, if the current context is a playlist (e.g. "Playlist: Daily Mix 1").
+  - `{player.sp_playlist_name}` Playlist name being played, if the current context is a playlist (e.g. "DJ").
+  - `{player.sp_playlist_name_title}` Playlist name being played along with surrounding parenthesis (e.g. "(My Playlist Name)"), if the current context is a playlist.  If the playlist name is not known, then the keyword is replaced with an empty string (no parenthesis either).
   - `{player.sp_playlist_uri}` Playlist uri being played, if the current context is a playlist (e.g. "spotify:playlist:37i9dQZF1EYkqdzj48dyYq").
   - `{player.sp_item_type}`  Denotes the type of item being played: `track`, `podcast`, or `audiobook`.
 
