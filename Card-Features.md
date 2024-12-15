@@ -74,13 +74,13 @@ This section will display information about the media content that is currently 
 [Configuration options](./Configuration-Options#player-section-options) can be changed to hide / display individual controls, as well as set title and sub-title text with nowPlaying information.
 
 #### How It Looks (Masonry Format)
-<img src="images/ui/masonry/player_track.png?v01_20241116">   
+<img src="images/ui/masonry/player_track.png?v01_20241215">   
 
 The Player section is divided into 4 separate parts:  
 
   - A header area, used to display nowPlaying media information.  
 
-    <img src="images/ui/player_header.png?v01_20241116">  
+    <img src="images/ui/player_header.png?v01_20241215">  
 
   - A body area, used to display action / information details.  
 
@@ -106,7 +106,7 @@ You can also control the background opacity of the header status area and the co
 The actions / information details control will display details about the playing track, audiobook chapter, or podcast show episode.  It will also allow you to add / remove favorites based on the playing media context.
 
 #### Actions / Information Details - Track (Masonry Format)  
-<img src="images/ui/masonry/player_track_actions.png?v01_20241116">   
+<img src="images/ui/masonry/player_track_actions.png?v01_20241215">   
 
 Track information details displayed include the track name, the album name, the artist name, track #, it's duration, when the track was released, etc.  Note that only the first artist name is listed, in the event the track has multiple artists defined.
 
@@ -115,7 +115,7 @@ You can also add / remove track favorite, add / remove album favorite, and add /
 Click any of the actions icons (e.g. `...`) to display more action items for the Track, Album, and Artist.
 
 #### Actions / Information Details - Podcast Episode (Masonry Format)
-<img src="images/ui/masonry/player_show_actions.png?v01_20241116">   
+<img src="images/ui/masonry/player_show_actions.png?v01_20241215">   
 
 Podcast episode details displayed include the podcast episode name, podcast show name, episode release date, duration, etc.  
 
@@ -124,7 +124,7 @@ For podcast episodes, you can add / remove podcast episode favorite, and add / r
 Click any of the actions icons (e.g. `...`) to display more action items for the Podcast Show and Episode.
 
 #### Actions / Information Details - Audiobook Chapter (Masonry Format)
-<img src="images/ui/masonry/player_audiobook_actions.png?v01_20241116">   
+<img src="images/ui/masonry/player_audiobook_actions.png?v01_20241215">   
 
 Audiobook chapter details displayed include the audiobook chapter name, audiobook name, chapter release date, duration, authors, the publisher, narrators, etc.  
 
