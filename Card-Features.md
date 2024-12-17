@@ -142,7 +142,7 @@ Queue information details include the queue position, title, and artist name.  Y
 
 Queue information details include the queue position, title, and show name.  You can also click the icon image preceding the title, which will play the selected item.  __Note that this will reset the queue to just the selected item!__
 
-> [!WARNING]
+> [!CAUTION]
 > This feature is not available without a Spotify Premium membership.  A `Forbidden` error will be returned if not a premium user.
 
 #### Player Section Custom Images (Masonry Format)
