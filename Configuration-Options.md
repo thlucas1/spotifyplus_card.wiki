@@ -2255,6 +2255,8 @@ The following keywords can be specified in various title fields, and are replace
   - `{player.sp_playlist_name_title}` Playlist name being played along with surrounding parenthesis (e.g. "(My Playlist Name)"), if the current context is a playlist.  If the playlist name is not known, then the keyword is replaced with an empty string (no parenthesis either).
   - `{player.sp_playlist_uri}` Playlist uri being played, if the current context is a playlist (e.g. "spotify:playlist:37i9dQZF1EYkqdzj48dyYq").
   - `{player.sp_item_type}`  Denotes the type of item being played: `track`, `podcast`, or `audiobook`.
+  - `{player.sp_playing_type}`  The object type of the currently playing item, or null if nothing is playing.  If not null, it can be one of `track`, `episode`, `ad` or `unknown`.  
+  - `{sp_track_is_explicit}`  True if the track / episode has explicit content; otherwise, false.
 
 - Keywords related to active device:
   - `{player.source}` media player source name (e.g. "LivingRoom Soundbar").  This is also the Spotify Connect RemoteName of the selected source device.
