@@ -61,6 +61,7 @@ Use the following index to get to where you want to be.
   * [`userPresetBrowserItemsHideTitle`](#userpresetbrowseritemshidetitle)
   * [`userPresetBrowserItemsHideSubTitle`](#userpresetbrowseritemshidesubtitle)
   * [`userPresets`](#userpresets)
+  * [`userPresets` (Track Favorites)](#userpresets-track-favorites)
   * [`userPresets` (Track Recommendations)](#userpresets-track-recommendations)
   * [`userPresets` (Category Shortcut)](#userpresets-category-shortcut)
 
@@ -1003,6 +1004,42 @@ userPresets:
       https://newjams-images.scdn.co/image/ab676477000033ad/dt/v3/discover-weekly/3ywPiXQ3kieD0ZU8qxiTyYQ_Nm2CCDZIEr8r1z-S1C_pqI-FSMysCCr92mPlW6rfoiBkFwI7muo7sms7j85XU7CoXZa5XEdSAyEX62J4x2s=/OTE6MTA6MDJUODAtMjEtNA==
     uri: spotify:category:0JQ5DAt0tbjZptfcdMSKl3
     type: category
+```
+
+#### `userPresets` Track Favorites
+To invoke the track favorites functionality for a preset, specify the following parameters:
+
+* `name` (string)  
+  Title that will be displayed in the media browser tile (e.g. "My Track Favorites").
+
+* `subtitle` (string)  
+  Subtitle that will be displayed in the media browser tile (e.g. "Various Artists").
+
+* `image_url` (string)  
+  The url of the image to display for the media browser tile.  
+
+* `type` (string)  
+  The type of the preset item; must be `trackfavorites`.
+
+* `shuffle` (boolean)  
+  The shuffle mode to be set prior to playing the tracks (True or False).  
+  If `true`, tracks will be played in random order.  
+  If `false`, tracks will be played in the order that they appear in the Spotify `Liked Songs` folder.  
+
+_YAML Example_  
+The following documents some examples of user presets that utilize the track favorites functionality.  
+```
+userPresets:
+  - name: My Track Favorites
+    subtitle: Not Shuffled
+    image_url: https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg
+    shuffle: false
+    type: trackfavorites
+  - name: My Track Favorites
+    subtitle: Shuffled
+    image_url: https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg
+    shuffle: true
+    type: trackfavorites
 ```
 
 #### `userPresets` Track Recommendations
