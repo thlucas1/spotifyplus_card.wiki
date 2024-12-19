@@ -61,6 +61,7 @@ Use the following index to get to where you want to be.
   * [`userPresetBrowserItemsHideTitle`](#userpresetbrowseritemshidetitle)
   * [`userPresetBrowserItemsHideSubTitle`](#userpresetbrowseritemshidesubtitle)
   * [`userPresets`](#userpresets)
+  * [`userPresets` Image URL Caching](#userpresets-image-url-caching)
   * [`userPresets` (Track Favorites)](#userpresets-track-favorites)
   * [`userPresets` (Track Recommendations)](#userpresets-track-recommendations)
   * [`userPresets` (Category Shortcut)](#userpresets-category-shortcut)
@@ -959,6 +960,22 @@ userPresets:
     type: "episode"
 ```  
 
+#### `userPresets` Image URL Caching
+
+The `image_url` value is a url link that points to an image, whether it be on your local HA instance (e.g. in the `www` folder) or on a remote server (e.g. a Spotify CDN provider). 
+
+Sometimes the actual image that a url value refers to will be refreshed by an external source or process, while the url value remains the same.  This can cause issues in HA, as it heavily caches image content in the interest of speedy response times.  In other words, the iimage content that is found in the browser cache may be old while the image on the server that the url points to contains the most recent image.  This is a common occurance for the Spotify Algorithmic playlists, specifically the "Daily Mix n" images that constantly change as they are updated by the Spotify AI engine.
+
+This "caching issue" can be overcome by utilizing the `{nocache}` url querystring parameter in your `image_url` values.  This will replace the `{nocache}` keyword with a `nocache=n` value, where the `n` value is the current epoch timestamp.  This will result in a unique image url value, and will force the browser to retrieve the most recent version of the image from the server.
+
+It is only recommended that you do this for image content that is changed externally, as the whole point of caching is to speed things up by using the cached copy of the image.  In other words, don't add the `{nocache}` url querystring parameter for images that are static and do not change.
+
+Example:
+```
+    image_url: "/local/userpreset_images/daily_mix_01.jpg?{nocache}"
+    image_url: "/local/userpreset_images/daily_mix_02.jpg?parm1=value1&{nocache}"
+```
+
 #### `userPresets` Category Shortcut
 > [!CAUTION]
 > This functionality is no longer supported by the Spotify Web API as of 2024/11/27.  A `SAM1010E` exception will be raised if this functionality is used.  More information about the exception and the deprecated functionality can be found on the [TroubleShooting Guide wiki page](Troubleshooting-Guide#issue---sam1010e-deprecated-error-messages).
@@ -974,7 +991,7 @@ To invoke the category shortcut functionality for a preset, specify the followin
   Example: `Daily Mix` - would display all category playlists that start with `Daily Mix`.
 
 * `image_url` (string)  
-  The url of the image to display for the category shortcut preset.
+  The url of the image to display for the category shortcut preset.  
 
 * `type` (string)  
   The type of the preset item; must be `category`.
