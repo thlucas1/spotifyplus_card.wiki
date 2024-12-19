@@ -29,9 +29,11 @@ The Spotify Developer Team deprecated (aka removed) the following functionality 
 5. [Get Featured Playlists](https://developer.spotify.com/documentation/web-api/reference/get-featured-playlists)
 6. [Get Category's Playlists](https://developer.spotify.com/documentation/web-api/reference/get-a-categories-playlists)
 7. [30-second preview URLs](https://developer.spotify.com/documentation/web-api/reference/get-track), in multi-get responses (`SimpleTrack` object)
-8. Algorithmic and Spotify-owned editorial playlists (e.g. "Made For You", etc)
+8. Algorithmic and Spotify-owned editorial playlists (e.g. "Daily Mix 1", etc)
 
 What these changes mean for [SpotifyPlus Integration](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki) and [SpotifyPlus Card Dashboard](https://github.com/thlucas1/spotifyplus_card/wiki) users is that the corresponding functions that access the above features will no longer work, and in most case will return the `SAM1010E` error message.
+
+It also means other endpoints that retrieve data for Spotify Algorithmic playlists will now return a `404 - Resource Not Found` error (e.g. `GetPlaylist`, etc).  We can no longer return even basic information about thesee playlists (e.g. name, description, etc), which is really frustrating!
 
 Unfortunately, this is out of my control as the Spotify developers just decided to make the change to their API without prior notice, and my (and many other) complaints fall on deaf ears.  Let's just say I lost a LOT of respect for the Spotify platform after over the past few days after realizing what they did and their lack of communication!
 
