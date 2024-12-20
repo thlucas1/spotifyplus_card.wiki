@@ -1077,7 +1077,7 @@ The following documents some examples of user presets that utilize the track fav
 userPresets:
   - name: Section Filter
     subtitle: Shannara Playlists
-    image_url: https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg
+    image_url: https://t.scdn.co/media/original/genre-images-square-274x274_5e50d72b846a198fcd2ca9b3aef5f0c8_274x274.jpg
     filter_section: playlistfavorites
     filter_criteria: Shannara
     type: filtersection
