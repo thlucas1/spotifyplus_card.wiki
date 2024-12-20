@@ -62,6 +62,7 @@ Use the following index to get to where you want to be.
   * [`userPresetBrowserItemsHideSubTitle`](#userpresetbrowseritemshidesubtitle)
   * [`userPresets`](#userpresets)
   * [`userPresets` Image URL Caching](#userpresets-image-url-caching)
+  * [`userPresets` (Filter Section Media)](#userpresets-filter-section-media)
   * [`userPresets` (Track Favorites)](#userpresets-track-favorites)
   * [`userPresets` (Track Recommendations)](#userpresets-track-recommendations)
   * [`userPresets` (Category Shortcut)](#userpresets-category-shortcut)
@@ -880,6 +881,21 @@ The following tries to document the various Spotify media types that are availab
     "type": "episode"
   },
   {
+    "name": "My Track Favorites",
+    "subtitle": "Not Shuffled",
+    "image_url": "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg",
+    "type": "trackfavorites",
+    "shuffle": false
+  },
+  {
+    "name": "Section Filter",
+    "subtitle": "Playlist Favorites",
+    "image_url": "https://t.scdn.co/media/original/genre-images-square-274x274_5e50d72b846a198fcd2ca9b3aef5f0c8_274x274.jpg",
+    "filter_section": "playlistfavorites",
+    "filter_criteria": "my updated",
+    "type": "filtersection"
+  },
+  {
     "name": "I Wanna Rock!",
     "subtitle": "Recommended",
     "image_url": "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg",
@@ -964,7 +980,7 @@ userPresets:
 
 The `image_url` value is a url link that points to an image, whether it be on your local HA instance (e.g. in the `www` folder) or on a remote server (e.g. a Spotify CDN provider). 
 
-Sometimes the actual image that a url value refers to will be refreshed by an external source or process, while the url value remains the same.  This can cause issues in HA, as it heavily caches image content in the interest of speedy response times.  In other words, the iimage content that is found in the browser cache may be old while the image on the server that the url points to contains the most recent image.  This is a common occurance for the Spotify Algorithmic playlists, specifically the "Daily Mix n" images that constantly change as they are updated by the Spotify AI engine.
+Sometimes the actual image that a url value refers to will be refreshed by an external source or process, while the url value remains the same.  This can cause issues in HA, as it heavily caches image content in the interest of speedy response times.  In other words, the image content that is found in the browser cache may be old while the image on the server that the url points to contains the most recent image.  This is a common occurance for the Spotify Algorithmic playlists, specifically the "Daily Mix n" images that constantly change as they are updated by the Spotify AI engine.
 
 This "caching issue" can be overcome by utilizing the `{nocache}` url querystring parameter in your `image_url` values.  This will replace the `{nocache}` keyword with a `nocache=n` value, where the `n` value is the current epoch timestamp.  This will result in a unique image url value, and will force the browser to retrieve the most recent version of the image from the server.
 
@@ -1021,6 +1037,50 @@ userPresets:
       https://newjams-images.scdn.co/image/ab676477000033ad/dt/v3/discover-weekly/3ywPiXQ3kieD0ZU8qxiTyYQ_Nm2CCDZIEr8r1z-S1C_pqI-FSMysCCr92mPlW6rfoiBkFwI7muo7sms7j85XU7CoXZa5XEdSAyEX62J4x2s=/OTE6MTA6MDJUODAtMjEtNA==
     uri: spotify:category:0JQ5DAt0tbjZptfcdMSKl3
     type: category
+```
+
+#### `userPresets` Filter Section Media
+This can be used to quickly display a section with the specified filter criteria.  For example, if you create a bunch of playlists that contain "Shannara" in the name you can quickly jump to and filter the Playlist Favorites section for those matching titles.
+
+To invoke the filter section functionality for a preset, specify the following parameters:
+
+* `name` (string)  
+  Title that will be displayed in the media browser tile (e.g. "Section Filter").
+
+* `subtitle` (string)  
+  Subtitle that will be displayed in the media browser tile (e.g. "Shannara Playlists").
+
+* `image_url` (string)  
+  The url of the image to display for the media browser tile.  
+
+* `type` (string)  
+  The type of the preset item; must be `filtersection`.
+
+* `filter_section` (string)  
+  Must be one of the following (case-sensitive) values:
+  - `albumfavorites` - Album Favorites section
+  - `artistfavorites` - Artist Favorites section
+  - `audiobookfavorites` - Audiobook Favorites section
+  - `devices` - Devices section
+  - `episodefavorites` - Episode Favorites section
+  - `playlistfavorites` - Playlist Favorites section
+  - `recents` - Recently Played section
+  - `showfavorites` - Show Favorites section
+  - `trackfavorites` - Track Favorites section
+
+* `filter_criteria` (string)  
+  Filter criteria to place in the filter text field of the specified filter section.
+
+_YAML Example_  
+The following documents some examples of user presets that utilize the track favorites functionality.  
+```
+userPresets:
+  - name: Section Filter
+    subtitle: Shannara Playlists
+    image_url: https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg
+    filter_section: playlistfavorites
+    filter_criteria: Shannara
+    type: filtersection
 ```
 
 #### `userPresets` Track Favorites
