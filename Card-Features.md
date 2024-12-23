@@ -157,7 +157,9 @@ Custom images can be specified for the player background image when the player i
 
 ## Devices Section
 
-This section will display a list of Spotify Connect Zeroconf Devices that have been discovered on the local network.
+This section will display a list of Spotify Connect Zeroconf Devices that have been discovered on the local network.  It also displays devices that are registered with the Spotify Web API "Available Devices" list.
+
+Note that Spotify Web API "Available Devices" list items will intermittently drop into and out of the list as they are not Spotify Connect Zeroconf registered devices.  For example, Google devices use the ChromeCast API to register / unregister their devices.  I believe Amazon Echo devices utilize the something of the same (not ChromeCast of course, but another proprietary service specific to Amazon).
 
 Use the [Devices Card Configuration Editor](./Configuration-Options#devices-section-options) to change the look and feel of the section.
 
