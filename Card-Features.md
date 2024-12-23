@@ -495,7 +495,9 @@ The SpotifyPlus integration [`get_track_favorites`](https://github.com/thlucas1/
 
 Results are presented to the user in a media browser list format.  You can filter the list (by name) if necessary, as well as refresh the list content.
 
-You can select an item for playing by clicking a media list tile image.  Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
+You can select an item for playing by clicking a media list tile image.  When an item is selected for playing, it and the next 49 tracks (50 max) are added to the Spotify Play Queue and play begins immediately.  If there are less than 50 items to play, then it will select items to the end of the media list (does not wrap to beginning).
+
+Actions / information details can be displayed by click-holding the selected media list tile image; click the back button to return to the media list.  
 
 #### Actions / Information Details - Track Favorites (Masonry Format)
 <img src="images/ui/masonry/track_favorites_actions.png?v01_20241116">   
