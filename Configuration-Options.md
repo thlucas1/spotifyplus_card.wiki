@@ -19,6 +19,9 @@ Use the following index to get to where you want to be.
 
 * [Player Section Options](#player-section-options)
 
+  * [Player Section General Status Options](#player-section-general-status-options)
+    * [`playerBackgroundImageSize`](#playerbackgroundimagesize)
+
   * [Player Section Header Status Options](#player-section-header-status-options)
     * [`playerHeaderTitle`](#playerheadertitle)
     * [`playerHeaderArtistTrack`](#playerheaderartisttrack)
@@ -319,6 +322,32 @@ height: fill
 ## Player Section Options
 
 These options control the look and feel of the Player section of the card.  This section is divided into 3 subsections: header status, media controls, and volume controls.
+
+### Player Section General Status Options
+
+The following document the options for the General Status area of the Player section.  
+
+### How it Looks
+<img src="images/config/editor_player_general.png?v01_20241224">
+
+### `playerBackgroundImageSize`
+Size of the player background image.
+
+- type: string
+- required: false
+- default: 100% 100%
+
+Suggested values for this option are:
+* `100% 100%` - image size is 100%, stretching to fill available space.
+* `contain` - image is contained in the boundaries without stretching.
+* `cover` - image covers the entire background, stretching to fill available space.
+
+_YAML Example_  
+Display the specified text along with the name of the media player.  
+Renders the following:  `"Bose-ST10-1" Player`
+```
+playerBackgroundImageSize: cover
+```  
 
 ### Player Section Header Status Options
 
