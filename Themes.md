@@ -3,6 +3,7 @@ Card theme variables and functionality index.
 * [Theme Variables](#theme-variables)  
   * [Card Footer Area](#theme-variables---card-footer-area)  
   * [Media List](#theme-variables---media-lists)  
+  * [Player](#theme-variables---player)  
 * [Theme Additions](#theme-variables)  
   * [macOS](#theme---macos)
 
@@ -26,6 +27,13 @@ The following variables are available for theming the card via Home Assistant th
 
 * `spc-medialist-items-color`  
   Media list item title and sub-title text color; default value is `white`.
+
+### Theme Variables - Player
+
+* `spc-player-background-size`  
+  Size of the player background image; default value is `100% 100%`.
+
+  This value is overridden by configuration option [playerBackgroundImageSize](/Configuration-Options#playerbackgroundimagesize)
 
 
 ## Theme Additions
