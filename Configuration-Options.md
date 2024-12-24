@@ -345,8 +345,7 @@ Suggested values for this option are:
 * `cover` - image covers the entire background, stretching to fill available space.
 
 _YAML Example_  
-Display the specified text along with the name of the media player.  
-Renders the following:  `"Bose-ST10-1" Player`
+Image covers the entire background, stretching to fill available space.
 ```
 playerBackgroundImageSize: cover
 ```  
