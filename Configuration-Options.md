@@ -337,6 +337,8 @@ Size of the player background image.
 - required: false
 - default: 100% 100%
 
+This option value can contain any valid value for the CSS `background-size` property.
+
 Suggested values for this option are:
 * `100% 100%` - image size is 100%, stretching to fill available space.
 * `contain` - image is contained in the boundaries without stretching.
