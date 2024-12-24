@@ -33,7 +33,7 @@ The following variables are available for theming the card via Home Assistant th
 * `spc-player-background-size`  
   Size of the player background image; default value is `100% 100%`.
 
-  This value is overridden by configuration option [playerBackgroundImageSize](/Configuration-Options#playerbackgroundimagesize)
+  This value is overridden by configuration option [`playerBackgroundImageSize`](./Configuration-Options#playerbackgroundimagesize)
 
 
 ## Theme Additions
