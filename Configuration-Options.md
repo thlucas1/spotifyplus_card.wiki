@@ -328,7 +328,7 @@ These options control the look and feel of the Player section of the card.  This
 The following document the options for the General Status area of the Player section.  
 
 ### How it Looks
-<img src="images/config/editor_player_general.png?v01_20241224">
+<img src="images/config/editor_player_general.png?v01_20241223">
 
 ### `playerBackgroundImageSize`
 Size of the player background image.
