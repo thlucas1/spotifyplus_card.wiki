@@ -55,6 +55,7 @@ Use the following index to get to where you want to be.
   * [`deviceBrowserItemsPerRow`](#devicebrowseritemsperrow)
   * [`deviceBrowserItemsHideTitle`](#devicebrowseritemshidetitle)
   * [`deviceBrowserItemsHideSubTitle`](#devicebrowseritemshidesubtitle)
+  * [`deviceBrowserItemsShowHiddenDevices`](#devicebrowseritemsshowhiddendevices)
 
 * [UserPreset Section Options](#userpreset-section-options)
   * [`userPresetBrowserTitle`](#userpresetbrowsertitle)
@@ -736,6 +737,20 @@ Hide sub-title displayed for the section browser list items.
 _YAML Example_  
 ```
 deviceBrowserItemsHideSubTitle: true
+```  
+
+### `deviceBrowserItemsShowHiddenDevices`
+Show SpotifyPlus configured hidden devices in Device browser.
+
+If true, the SpotifyPlus configuration option to hide specified device names in the media source list is ignored and ALL known devices are listed.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+deviceBrowserItemsShowHiddenDevices: true
 ```  
 
 
