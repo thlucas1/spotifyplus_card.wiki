@@ -15,6 +15,7 @@ Use the following index to get to where you want to be.
   * [`sections`](#sections)
   * [`footerIconSize`](#footericonsize)
   * [`title`](#title)
+  * [`touchSupportDisabled`](#touchsupportdisabled)
   * [`width`](#width)
 
 * [Player Section Options](#player-section-options)
@@ -317,6 +318,23 @@ height: 40.5
 Renders the card with a height of 100%.
 ```
 height: fill
+```  
+
+### `touchSupportDisabled`
+True to disable touch events for media browser content tile items; othersie, False to enable touch events if touch screen support is detected programatically.
+
+- type: boolean
+- required: false
+- default: false
+
+This will disable the addition of `@touchstart` and `@touchend` even handlers, even if touchscreen events are supported.  It will force the addition of `@click`, `@mousedown`, and `@mouseup` event handlers to be added instead.  These events are utilized to enable the "click and hold" / "tap and hold" / "long-press" functionality of media browser content tile items.
+
+You should set this option to `true` if you have issues while trying to click on a media browser content tile and nothing happens.
+
+_YAML Example_  
+Will disable touch support events for media browser items
+```
+touchSupportDisabled: true
 ```  
 
 
