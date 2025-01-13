@@ -10,13 +10,13 @@ Use the following index to get to where you want to be.
 * [Pick a Card](#card-picker)
 
 * [General Options](#general-options)
-  * [`entity_id`](#entity_id)
-  * [`height`](#height)
   * [`sections`](#sections)
-  * [`footerIconSize`](#footericonsize)
+  * [`entity_id`](#entity_id)
   * [`title`](#title)
-  * [`touchSupportDisabled`](#touchsupportdisabled)
+  * [`footerIconSize`](#footericonsize)
   * [`width`](#width)
+  * [`height`](#height)
+  * [`touchSupportDisabled`](#touchsupportdisabled)
 
 * [Player Section Options](#player-section-options)
 
