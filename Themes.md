@@ -28,10 +28,10 @@ The following variables are available for theming the card via Home Assistant th
 * `spc-medialist-items-color`  
   Media list item title and sub-title text color; default value is `white`.
 
-* `--spc-medialist-items-title-font-size`  
+* `spc-medialist-items-title-font-size`  
   Title text font-size for media browser items (in 'rem' units); default value is `0.8rem`.
   
-* `--spc-medialist-items-subtitle-font-size`  
+* `spc-medialist-items-subtitle-font-size`  
   Sub-title text font-size for media browser items (in 'rem' units); default value is `0.8rem`.
 
 ### Theme Variables - Player
