@@ -2,7 +2,7 @@ Card theme variables and functionality index.
 
 * [Theme Variables](#theme-variables)  
   * [Card Footer Area](#theme-variables---card-footer-area)  
-  * [Media List](#theme-variables---media-lists)  
+  * [Media Browser Sections](#theme-variables---media-browser-sections)  
   * [Player](#theme-variables---player)  
 
 * [Theme Additions](#theme-additions)  
@@ -29,7 +29,7 @@ Please refer to the [Card Configuration Options](./Configuration-Options) wiki d
 * `spc-card-footer-color`  
   Card footer icon foreground color; default value is `inherit`, which is card foreground color value.
 
-### Theme Variables - Media Lists
+### Theme Variables - Media Browser Sections
 
 * `--spc-media-browser-section-title-font-size` [`mediaBrowserSectionTitleFontSize`]  
   Media Browser section title text font-size (default `1.0rem`).
