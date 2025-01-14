@@ -31,6 +31,12 @@ Please refer to the [Card Configuration Options](./Configuration-Options) wiki d
 
 ### Theme Variables - Media Lists
 
+* `--spc-media-browser-section-title-font-size` [`mediaBrowserSectionTitleFontSize`]  
+  Media Browser section title text font-size (default `1.0rem`).
+  
+* `--spc-media-browser-section-subtitle-font-size` [`mediaBrowserSectionSubTitleFontSize`]  
+  Sub-title text font-size for media browser items (default `0.85rem`).
+
 * `spc-medialist-items-color`  
   Media list item title and sub-title text color; default value is `white`.
 
@@ -39,12 +45,6 @@ Please refer to the [Card Configuration Options](./Configuration-Options) wiki d
   
 * `spc-medialist-items-subtitle-font-size` [`medialistItemsSubTitleFontSize`]  
   Sub-title text font-size for media browser items (default `0.8rem`).
-
-* `--spc-media-browser-section-title-font-size` [`mediaBrowserSectionTitleFontSize`]  
-  Media Browser section title text font-size (default `1.0rem`).
-  
-* `--spc-media-browser-section-subtitle-font-size` [`mediaBrowserSectionSubTitleFontSize`]  
-  Sub-title text font-size for media browser items (default `0.85rem`).
 
 
 ### Theme Variables - Player
@@ -57,6 +57,9 @@ Please refer to the [Card Configuration Options](./Configuration-Options) wiki d
 
 ## Theme Additions
 The following are provided for popular user-defined themes.  Just add the contents to the appropriate theme file in the Home Assistant confguration `themes` folder.
+
+- [macOS](#theme---macos)
+
 
 ### Theme - macOS
 ```
@@ -75,6 +78,9 @@ The following are provided for popular user-defined themes.  Just add the conten
       #spc-card-footer-background-color: var(--card-background-color)
       #spc-card-footer-background-image: var(--card-background-color)
       spc-card-footer-color: white
+      # Section Browser Headers:
+      spc-media-browser-section-title-font-size: 1.0rem
+      spc-media-browser-section-subtitle-font-size: 0.85rem
       # Media Browser Items:
       spc-medialist-items-color: white
       spc-medialist-items-title-font-size: 0.8rem
@@ -89,6 +95,9 @@ The following are provided for popular user-defined themes.  Just add the conten
       #spc-card-footer-background-color: var(--card-background-color)
       #spc-card-footer-background-image: var(--card-background-color)
       spc-card-footer-color: var(--primary-text-color)
+      # Section Browser Headers:
+      spc-media-browser-section-title-font-size: 1.0rem
+      spc-media-browser-section-subtitle-font-size: 0.85rem
       # Media Browser Items:
       spc-medialist-items-color: white
       spc-medialist-items-title-font-size: 0.8rem
