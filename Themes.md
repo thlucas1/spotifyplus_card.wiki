@@ -32,27 +32,43 @@ Please refer to the [Card Configuration Options](./Configuration-Options) wiki d
 ### Theme Variables - Media Browser Sections
 
 * `--spc-media-browser-section-title-font-size` [`mediaBrowserSectionTitleFontSize`]  
-  Media Browser section title text font-size (default `1.0rem`).
+  Media browser section title text font-size (default `1.0rem`).
   
 * `--spc-media-browser-section-subtitle-font-size` [`mediaBrowserSectionSubTitleFontSize`]  
-  Sub-title text font-size for media browser items (default `0.85rem`).
+  Media browser section sub-title text font-size (default `0.85rem`).
 
-* `spc-medialist-items-color`  
-  Media list item title and sub-title text color; default value is `white`.
+* `spc-media-browser-items-color`  [`mediaBrowserItemsColor`]  
+  Media browser items title and sub-title text colors; default value is `white`.
 
-* `spc-medialist-items-title-font-size` [`medialistItemsTitleFontSize`]  
-  Title text font-size for media browser items (default `0.8rem`).
+* `spc-media-browser-items-title-font-size` [`mediaBrowserItemsTitleFontSize`]  
+  Media browser items title text font-size (default `0.8rem`).
   
-* `spc-medialist-items-subtitle-font-size` [`medialistItemsSubTitleFontSize`]  
-  Sub-title text font-size for media browser items (default `0.8rem`).
+* `spc-media-browser-items-subtitle-font-size` [`mediaBrowserItemsSubTitleFontSize`]  
+  Media browser items sub-title text font-size (default `0.8rem`).
 
 
 ### Theme Variables - Player
 
-* `spc-player-background-size`  
+* `spc-player-background-size` [`playerBackgroundImageSize`]  
   Size of the player background image; default value is `100% 100%`.
 
-  This value is overridden by configuration option [`playerBackgroundImageSize`](./Configuration-Options#playerbackgroundimagesize).
+* `spc-player-header-title1-color` [`playerHeaderTitle1Color`]  
+  Player header title 1 text color (default `#ffffff`).
+
+* `spc-player-header-title1-font-size` [`playerHeaderTitle1FontSize`]  
+  Player header title 1 text font-size (default `1.0rem`).
+
+* `spc-player-header-title2-color` [`playerHeaderTitle2Color`]  
+  Player header title 2 text color (default `#ffffff`).
+
+* `spc-player-header-title2-font-size` [`playerHeaderTitle2FontSize`]  
+  Player header title 2 text font-size (default `1.15rem`).
+
+* `spc-player-header-title3-color` [`playerHeaderTitle3Color`]  
+  Player header title 3 text color (default `#ffffff`).
+
+* `spc-player-header-title3-font-size` [`playerHeaderTitle3FontSize`]  
+  Player header title 3 text font-size (default `1.0rem`).
 
 
 ## Theme Additions
@@ -81,9 +97,16 @@ The following are provided for popular user-defined themes.  Just add the conten
       # Media Browser Sections:
       spc-media-browser-section-title-font-size: 1.0rem
       spc-media-browser-section-subtitle-font-size: 0.85rem
-      spc-medialist-items-color: white
-      spc-medialist-items-title-font-size: 0.8rem
-      spc-medialist-items-subtitle-font-size: 0.8rem
+      spc-media-browser-items-color: white
+      spc-media-browser-items-title-font-size: 0.8rem
+      spc-media-browser-items-subtitle-font-size: 0.8rem
+      # Player Section:
+      spc-player-header-title1-color: white
+      spc-player-header-title1-font-size: 1.0rem
+      spc-player-header-title2-color: white
+      spc-player-header-title2-font-size: 1.2rem
+      spc-player-header-title3-color: white
+      spc-player-header-title3-font-size: 1.0rem
 #
     dark:
       # -------------------------------------------------------------------------------
@@ -97,7 +120,14 @@ The following are provided for popular user-defined themes.  Just add the conten
       # Media Browser Sections:
       spc-media-browser-section-title-font-size: 1.0rem
       spc-media-browser-section-subtitle-font-size: 0.85rem
-      spc-medialist-items-color: white
-      spc-medialist-items-title-font-size: 0.8rem
-      spc-medialist-items-subtitle-font-size: 0.8rem
+      spc-media-browser-items-color: white
+      spc-media-browser-items-title-font-size: 0.8rem
+      spc-media-browser-items-subtitle-font-size: 0.8rem
+      # Player Section:
+      spc-player-header-title1-color: white
+      spc-player-header-title1-font-size: 1.0rem
+      spc-player-header-title2-color: white
+      spc-player-header-title2-font-size: 1.2rem
+      spc-player-header-title3-color: white
+      spc-player-header-title3-font-size: 1.0rem
 ```
