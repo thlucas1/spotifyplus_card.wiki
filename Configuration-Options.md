@@ -2421,9 +2421,15 @@ The following special `customImageUrls` titles are also available:
 
 These options control the overall look and feel of the card.  
 
-Theming variables are documented in the [Themes](./Themes) wiki document.  Use the [Theme Variables index](./Themes#theme-variables) to find the section that you want to style.  
+These options are configured manually by clicking on the `Show Code Editor` button on the card editor form.
 
-Some of the variables have an equivalent card configuration option, which can be specified in the card configuration editor.  For these variables, the equivalent card configuration option name is listed in brackets (e.g. `[configurationOptionName]`) next to the theming variable name.  The card configuration option value (if specified) will override the theme file variable value.  
+Theming variables are documented in the [Themes](./Themes) wiki document.  Use the [Theme Variables index](./Themes#theme-variables) to find the section that you want to style.  The wiki documents both the variable name (used in a theming file) and (if applicable) the card configuration option name (used in the card configuration editor) setting.  Note that the card configuration option name is listed in brackets (e.g. `[configurationOptionName]`) next to the theming variable name.  Card configuration option values will override theme file variable values if specified in the card configuration.  
+
+For example, if you wanted to make the media browser section titles larger, add the following option value to the card configuration:
+```
+mediaBrowserSectionTitleFontSize: 2.0rem
+mediaBrowserSectionSubTitleFontSize: 1.8rem
+```
 
 
 ## Title Formatter Options
