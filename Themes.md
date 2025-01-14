@@ -35,10 +35,16 @@ Please refer to the [Card Configuration Options](./Configuration-Options) wiki d
   Media list item title and sub-title text color; default value is `white`.
 
 * `spc-medialist-items-title-font-size` [`medialistItemsTitleFontSize`]  
-  Title text font-size for media browser items (in 'rem' units); default value is `0.8rem`.
+  Title text font-size for media browser items (default `0.8rem`).
   
 * `spc-medialist-items-subtitle-font-size` [`medialistItemsSubTitleFontSize`]  
-  Sub-title text font-size for media browser items (in 'rem' units); default value is `0.8rem`.
+  Sub-title text font-size for media browser items (default `0.8rem`).
+
+* `--spc-media-browser-section-title-font-size` [`mediaBrowserSectionTitleFontSize`]  
+  Media Browser section title text font-size (default `1.0rem`).
+  
+* `--spc-media-browser-section-subtitle-font-size` [`mediaBrowserSectionSubTitleFontSize`]  
+  Sub-title text font-size for media browser items (default `0.85rem`).
 
 
 ### Theme Variables - Player
