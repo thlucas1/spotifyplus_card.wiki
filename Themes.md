@@ -28,12 +28,18 @@ The following variables are available for theming the card via Home Assistant th
 * `spc-medialist-items-color`  
   Media list item title and sub-title text color; default value is `white`.
 
+* `--spc-medialist-items-title-font-size`  
+  Title text font-size for media browser items (in 'rem' units); default value is `0.8rem`.
+  
+* `--spc-medialist-items-subtitle-font-size`  
+  Sub-title text font-size for media browser items (in 'rem' units); default value is `0.8rem`.
+
 ### Theme Variables - Player
 
 * `spc-player-background-size`  
   Size of the player background image; default value is `100% 100%`.
 
-  This value is overridden by configuration option [`playerBackgroundImageSize`](./Configuration-Options#playerbackgroundimagesize)
+  This value is overridden by configuration option [`playerBackgroundImageSize`](./Configuration-Options#playerbackgroundimagesize).
 
 
 ## Theme Additions
@@ -56,8 +62,10 @@ The following are provided for popular user-defined themes.  Just add the conten
       #spc-card-footer-background-color: var(--card-background-color)
       #spc-card-footer-background-image: var(--card-background-color)
       spc-card-footer-color: white
-      # Section Media List Tile Text:
+      # Media Browser Items:
       spc-medialist-items-color: white
+      spc-medialist-items-title-font-size: 0.8rem
+      spc-medialist-items-subtitle-font-size: 0.8rem
 #
     dark:
       # -------------------------------------------------------------------------------
@@ -68,6 +76,8 @@ The following are provided for popular user-defined themes.  Just add the conten
       #spc-card-footer-background-color: var(--card-background-color)
       #spc-card-footer-background-image: var(--card-background-color)
       spc-card-footer-color: var(--primary-text-color)
-      # Section Media List Tile Text:
+      # Media Browser Items:
       spc-medialist-items-color: white
+      spc-medialist-items-title-font-size: 0.8rem
+      spc-medialist-items-subtitle-font-size: 0.8rem
 ```

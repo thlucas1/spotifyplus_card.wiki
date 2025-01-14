@@ -158,6 +158,9 @@ Use the following index to get to where you want to be.
     * [`playerBackground`](#customimageurls---playerbackground)
     * [`playerOffBackground`](#customimageurls---playeroffbackground)
 
+* [Theming Options](#theming-options)
+  * [`medialistItemsTitleFontSize`](#touchsupportdisabled)
+
 * [Title Formatter Options](#title-formatter-options)
 
 * [Debug Support](#debug-support)
@@ -2413,6 +2416,19 @@ The following special `customImageUrls` titles are also available:
   ```  
   _How it Looks_  
   <img src="images/ui/masonry/player_customimages_state_off.png?v01_20241024">   
+
+
+## Theming Options
+
+These options control the overall look and feel of the card.  Most of the options have equivalent theme variables, which can be utilized in a Home Assistant theme file.  Please refer to the [Themes](/Themes) wiki document for more information about theme file configuration.
+
+These options are configured manually by clicking on the `Show Code Editor` button on the card editor form.
+
+### `medialistItemsTitleFontSize`
+Title text font-size for media browser items (in 'rem' units); default value is `0.8rem`.
+
+### `medialistItemsSubTitleFontSize`
+Sub-title text font-size for media browser items (in 'rem' units); default value is `0.8rem`.
 
 
 ## Title Formatter Options
