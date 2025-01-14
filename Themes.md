@@ -4,13 +4,17 @@ Card theme variables and functionality index.
   * [Card Footer Area](#theme-variables---card-footer-area)  
   * [Media List](#theme-variables---media-lists)  
   * [Player](#theme-variables---player)  
-* [Theme Additions](#theme-variables)  
+
+* [Theme Additions](#theme-additions)  
   * [macOS](#theme---macos)
 
 
 ## Theme Variables
 
 The following variables are available for theming the card via Home Assistant theme files.
+
+Some of the variables have an equivalent card configuration option, which can be specified in the card configuration editor.  For these variables, the equivalent card configuration option name is listed in brackets (e.g. `[configurationOptionName]`) next to the theming variable name.  The card configuration option value (if specified) will override the theme file variable value.  Please refer to the [Configuration Options](./Configuration-Options) wiki document for more information about card configuration options.
+
 
 ### Theme Variables - Card Footer Area
 
@@ -28,11 +32,12 @@ The following variables are available for theming the card via Home Assistant th
 * `spc-medialist-items-color`  
   Media list item title and sub-title text color; default value is `white`.
 
-* `spc-medialist-items-title-font-size`  
+* `spc-medialist-items-title-font-size` [`medialistItemsTitleFontSize`]  
   Title text font-size for media browser items (in 'rem' units); default value is `0.8rem`.
   
-* `spc-medialist-items-subtitle-font-size`  
+* `spc-medialist-items-subtitle-font-size` [`medialistItemsSubTitleFontSize`]  
   Sub-title text font-size for media browser items (in 'rem' units); default value is `0.8rem`.
+
 
 ### Theme Variables - Player
 

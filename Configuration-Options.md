@@ -2419,12 +2419,11 @@ The following special `customImageUrls` titles are also available:
 
 ## Theming Options
 
-These options control the overall look and feel of the card.  Most of the options have equivalent theme variables, which can be utilized in a Home Assistant theme file.  Please refer to the [Themes](./Themes) wiki document for more information about theme file configuration.
+These options control the overall look and feel of the card.  
 
-These options are configured manually by clicking on the `Show Code Editor` button on the card editor form.
+Theming variables are documented in the [Themes](./Themes) wiki document.  Use the [Theme Variables index](./Themes#theme-variables) to find the section that you want to style.  
 
-- `medialistItemsTitleFontSize` Title text font-size for media browser items (in 'rem' units); default value is 0.8rem.
-- `medialistItemsSubTitleFontSize` Sub-title text font-size for media browser items (in 'rem' units); default value is 0.8rem.
+Some of the variables have an equivalent card configuration option, which can be specified in the card configuration editor.  For these variables, the equivalent card configuration option name is listed in brackets (e.g. `[configurationOptionName]`) next to the theming variable name.  The card configuration option value (if specified) will override the theme file variable value.  
 
 
 ## Title Formatter Options
