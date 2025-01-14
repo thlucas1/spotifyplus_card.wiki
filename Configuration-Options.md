@@ -2424,10 +2424,10 @@ These options control the overall look and feel of the card.  Most of the option
 
 These options are configured manually by clicking on the `Show Code Editor` button on the card editor form.
 
-### `medialistItemsTitleFontSize`
+- #### `medialistItemsTitleFontSize`
 Title text font-size for media browser items (in 'rem' units); default value is `0.8rem`.
 
-### `medialistItemsSubTitleFontSize`
+- #### `medialistItemsSubTitleFontSize`
 Sub-title text font-size for media browser items (in 'rem' units); default value is `0.8rem`.
 
 
