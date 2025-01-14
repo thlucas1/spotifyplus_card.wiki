@@ -13,7 +13,9 @@ Card theme variables and functionality index.
 
 The following variables are available for theming the card via Home Assistant theme files.
 
-Some of the variables have an equivalent card configuration option, which can be specified in the card configuration editor.  For these variables, the equivalent card configuration option name is listed in brackets (e.g. `[configurationOptionName]`) next to the theming variable name.  The card configuration option value (if specified) will override the theme file variable value.  Please refer to the [Configuration Options](./Configuration-Options) wiki document for more information about card configuration options.
+Some of the variables have an equivalent [Card Configuration Option](./Configuration-Options) that can be specified in the card configuration editor.  For these variables, the equivalent card configuration option name is listed in brackets next to the theming variable name (e.g. `[configurationOptionName]`).  The card configuration option value (if specified) will override the theme file variable value.  
+
+Please refer to the [Card Configuration Options](./Configuration-Options) wiki document for more information about card configuration.
 
 
 ### Theme Variables - Card Footer Area
