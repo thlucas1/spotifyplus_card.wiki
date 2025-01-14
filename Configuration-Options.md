@@ -159,7 +159,6 @@ Use the following index to get to where you want to be.
     * [`playerOffBackground`](#customimageurls---playeroffbackground)
 
 * [Theming Options](#theming-options)
-  * [`medialistItemsTitleFontSize`](#touchsupportdisabled)
 
 * [Title Formatter Options](#title-formatter-options)
 
