@@ -2420,7 +2420,7 @@ The following special `customImageUrls` titles are also available:
 
 ## Theming Options
 
-These options control the overall look and feel of the card.  Most of the options have equivalent theme variables, which can be utilized in a Home Assistant theme file.  Please refer to the [Themes](/Themes) wiki document for more information about theme file configuration.
+These options control the overall look and feel of the card.  Most of the options have equivalent theme variables, which can be utilized in a Home Assistant theme file.  Please refer to the [Themes](./Themes) wiki document for more information about theme file configuration.
 
 These options are configured manually by clicking on the `Show Code Editor` button on the card editor form.
 
