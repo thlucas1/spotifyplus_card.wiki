@@ -45,6 +45,7 @@ Use the following index to get to where you want to be.
 
   * [Player Section Volume Control Options](#player-section-volume-control-options)
     * [`playerControlsBackgroundColor`](#playercontrolsbackgroundcolor)
+    * [`playerVolumeMaxValue`](#playervolumemaxvalue)
     * [`playerVolumeControlsHideMute`](#playervolumecontrolshidemute)
     * [`playerVolumeControlsHidePower`](#playervolumecontrolshidepower)
     * [`playerVolumeControlsHideSlider`](#playervolumecontrolshideslider)
@@ -53,6 +54,7 @@ Use the following index to get to where you want to be.
 * [Devices Section Options](#devices-section-options)
   * [`deviceBrowserTitle`](#devicebrowsertitle)
   * [`deviceBrowserSubTitle`](#devicebrowsersubtitle)
+  * [`deviceDefaultId`](#devicedefaultid)
   * [`deviceBrowserItemsPerRow`](#devicebrowseritemsperrow)
   * [`deviceBrowserItemsHideTitle`](#devicebrowseritemshidetitle)
   * [`deviceBrowserItemsHideSubTitle`](#devicebrowseritemshidesubtitle)
@@ -158,7 +160,7 @@ Use the following index to get to where you want to be.
     * [`playerBackground`](#customimageurls---playerbackground)
     * [`playerOffBackground`](#customimageurls---playeroffbackground)
 
-* [Theming Options](#theming-options)
+* [Theming Card Configuration Options](#theming-card-configuration-options)
 
 * [Title Formatter Options](#title-formatter-options)
 
@@ -624,6 +626,20 @@ _YAML Example_
 playerControlsBackgroundColor: transparent
 ```  
 
+### `playerVolumeMaxValue`
+Maximum volume value allowed to be set via the card user-interface.  This value does not apply if adjusting the volume via services or other media player UI's.
+
+- type: integer
+- required: false
+- default: 100
+- range: 10 - 100
+
+Limit max volume to 75 percent.
+_YAML Example_  
+```
+playerVolumeMaxValue: 75
+```  
+
 ### `playerVolumeControlsHideMute`
 Hide mute button in the volume controls area of the Player section form.
 
@@ -715,6 +731,20 @@ Display the specified text.
 Renders the following:  `click an item to select the device; click-hold for device info`
 ```
 deviceBrowserSubTitle: click an item to select the device; click-hold for device info
+```  
+
+### `deviceDefaultId`
+Device ID (or name) to use for all SpotifyPlus service calls that require a deviceId argument.  
+This allows you to hide the Devices section, and utilize the specific device for all service requests that require a deviceId.
+
+- type: string
+- required: false
+- default: none
+
+_YAML Example_  
+```
+deviceDefaultId: "Office Speaker"
+deviceDefaultId: "30fbc80e35598f3c242f2120413c943dfd9715fe"
 ```  
 
 ### `deviceBrowserItemsPerRow`
@@ -2417,19 +2447,9 @@ The following special `customImageUrls` titles are also available:
   <img src="images/ui/masonry/player_customimages_state_off.png?v01_20241024">   
 
 
-## Theming Options
+## Theming Card Configuration Options
 
-These options control the overall look and feel of the card.  
-
-These options are configured manually by clicking on the `Show Code Editor` button on the card editor form.
-
-Theming variables are documented in the [Themes](./Themes) wiki document.  Use the [Theme Variables index](./Themes#theme-variables) to find the section that you want to style.  The wiki documents both the variable name (used in a theming file) and (if applicable) the card configuration option name (used in the card configuration editor) setting.  Note that the card configuration option name is listed in brackets (e.g. `[configurationOptionName]`) next to the theming variable name.  Card configuration option values will override theme file variable values if specified in the card configuration.  
-
-For example, if you wanted to make the media browser section titles larger, add the following option value to the card configuration:
-```
-mediaBrowserSectionTitleFontSize: 2.0rem
-mediaBrowserSectionSubTitleFontSize: 1.8rem
-```
+Theming options are documented in the [Theme Card Configuration Options](./Themes#card-configuration-options) wiki document.  
 
 
 ## Title Formatter Options

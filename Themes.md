@@ -1,53 +1,83 @@
-Card theme variables and functionality index.
+Theme variables control the overall look and feel of the card.  You can easily change text colors, font sizes, media control button sizes, etc using these variables.
 
-* [Theme Variables](#theme-variables)  
-  * [Card Footer Area](#theme-variables---card-footer-area)  
-  * [Media Browser Sections](#theme-variables---media-browser-sections)  
-  * [Player](#theme-variables---player)  
-
-* [Theme Additions](#theme-additions)  
-  * [macOS](#theme---macos)
+Themes can be applied to the card in the following ways:
+* [Card Configuration Options](#card-configuration-options)
+* [Theme File Variables](#theme-file-variables)
 
 
-## Theme Variables
+## Card Configuration Options
+Theming can be applied using card configuration options.  Any theme changes applied using this method are for the specific card instance where they are applied - they will not affect other card instances.  
 
-The following variables are available for theming the card via Home Assistant theme files.
+There is no card configuration editor UI to set theme options due to the large number of options; they must be manually defined in the card configuration editor via the `Show Code Editor` button.
 
-Some of the variables have an equivalent [Card Configuration Option](./Configuration-Options) that can be specified in the card configuration editor.  For these variables, the equivalent card configuration option name is listed in brackets next to the theming variable name (e.g. `[configurationOptionName]`).  The card configuration option value (if specified) will override the theme file variable value.  
+Use the [Theme Variables Index](./Themes#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name.  The card configuration option name is listed in brackets (e.g. `[configurationOptionName]`) next to the theming variable name.  
 
-Please refer to the [Card Configuration Options](./Configuration-Options) wiki document for more information about card configuration.
+For example if you wanted to change the text color to `red` in the each of the media browser sections, add the following card configuration option value via the card configuration editor (using `Show Code Editor`):
+```
+mediaBrowserItemsColor: red
+```
+_How it Looks_
+  <img src="images/config/editor_theme_options.png?v01_20250125">   
 
+
+## Theme File Variables
+Theming can be applied using Home Assistant theme file variables.  Any theme changes applied using this method apply to ALL card instances.  Card configuration option values will override theme file variable values if specified in an individual card configuration.  
+
+Use the [Theme Variables Index](./Themes#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name.  The card configuration option name is listed in brackets (e.g. `[configurationOptionName]`) next to the theming variable name.  
+
+Use the [Theme Files Index](#theme-files-index) below to find popular Home Assistant theme files that can be updated.
+
+For example if you wanted to change the text color to `red` in the each of the media browser sections for both light and dark mode, add the following options to your selected theme file:
+```
+
+  modes:
+    light:
+      # -------------------------------------------------------------------------------
+      # SpotifyPlus Card theme customizations (light).
+      # -------------------------------------------------------------------------------
+      # Media Browser Sections:
+      spc-media-browser-items-color: red
+#
+    dark:
+      # -------------------------------------------------------------------------------
+      # SpotifyPlus Card theme customizations (dark).
+      # -------------------------------------------------------------------------------
+      # Media Browser Sections:
+      spc-media-browser-items-color: red
+```
+
+
+## Theme Variables Index
+
+Use the following index to locate the specific card section you would like to theme:
+
+* [Card Footer Area](#theme-variables---card-footer-area)  
+* [Media Browser Sections](#theme-variables---media-browser-sections)  
+* [Player](#theme-variables---player)  
 
 ### Theme Variables - Card Footer Area
 
-* `spc-card-footer-background-color`  
-  Card footer area background color; default value is vibrant color, which is set based upon cover art colors.
-
-* `spc-card-footer-background-image`  
-  Card footer area background image; default value is a gradient, which provides good contrast.
-
-* `spc-card-footer-color`  
-  Card footer icon foreground color; default value is `inherit`, which is card foreground color value.
+| Theme File Variable | Config Option | Description
+| :------------------ | :------------ | :---------- |
+| `spc-card-footer-background-color` | n/a | Card footer area background color; default value is vibrant color, which is set based upon cover art colors.|
+| `spc-card-footer-background-image` | n/a | Card footer area background image; default value is a gradient, which provides good contrast.|
+| `spc-card-footer-color` | n/a | Card footer icon foreground color; default value is `inherit`, which is card foreground color value. |
 
 ### Theme Variables - Media Browser Sections
 
-* `--spc-media-browser-section-title-font-size` [`mediaBrowserSectionTitleFontSize`]  
-  Media browser section title text font-size (default `1.0rem`).
-  
-* `--spc-media-browser-section-subtitle-font-size` [`mediaBrowserSectionSubTitleFontSize`]  
-  Media browser section sub-title text font-size (default `0.85rem`).
-
-* `spc-media-browser-items-color`  [`mediaBrowserItemsColor`]  
-  Media browser items title and sub-title text colors; default value is `white`.
-
-* `spc-media-browser-items-title-font-size` [`mediaBrowserItemsTitleFontSize`]  
-  Media browser items title text font-size (default `0.8rem`).
-  
-* `spc-media-browser-items-subtitle-font-size` [`mediaBrowserItemsSubTitleFontSize`]  
-  Media browser items sub-title text font-size (default `0.8rem`).
-
+| Theme File Variable | Config Option | Description
+| :------------------ | :------------ | :---------- |
+| `spc-media-browser-section-title-font-size`| `mediaBrowserSectionTitleFontSize` | Media browser section title text font-size (default `1.0rem`).|
+| `spc-media-browser-section-subtitle-font-size`| `mediaBrowserSectionSubTitleFontSize` | Media browser section sub-title text font-size (default `0.85rem`).|
+| `spc-media-browser-items-color`| `mediaBrowserItemsColor` | Media browser items title and sub-title text colors; default value is `white`.|
+| `spc-media-browser-items-title-font-size`| `mediaBrowserItemsTitleFontSize` | Media browser items title text font-size (default `0.8rem`).|
+| `spc-media-browser-items-subtitle-font-size`| `mediaBrowserItemsSubTitleFontSize` | Media browser items sub-title text font-size (default `0.8rem`).|
 
 ### Theme Variables - Player
+
+| Theme File Variable | Config Option | Description
+| :------------------ | :------------ | :---------- |
+| | | |
 
 * `spc-player-background-size` [`playerBackgroundImageSize`]  
   Size of the player background image; default value is `100% 100%`.
@@ -71,13 +101,13 @@ Please refer to the [Card Configuration Options](./Configuration-Options) wiki d
   Player header title 3 text font-size (default `1.0rem`).
 
 
-## Theme Additions
+## Theme Files Index
 The following are provided for popular user-defined themes.  Just add the contents to the appropriate theme file in the Home Assistant confguration `themes` folder.
 
-- [macOS](#theme---macos)
+- [macOS](#theme-file---macos)
 
 
-### Theme - macOS
+### Theme File - macOS
 ```
 # Theme based on the macOS light and dark mode UI
 # Creator: Juan - @juanmtech
