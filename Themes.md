@@ -57,7 +57,7 @@ Use the following index to locate the specific card section you would like to th
 
 ### Theme Variables - Card Footer Area
 
-| Theme File Variable | Config Option | Description
+| Theme File Variable <img width="300" height="1"> | Config Option <img width="200" height="1"> | Description <img width="500" height="1">
 | :------------------ | :------------ | :---------- |
 | `spc-card-footer-background-color` | n/a | Card footer area background color; default value is vibrant color, which is set based upon cover art colors.|
 | `spc-card-footer-background-image` | n/a | Card footer area background image; default value is a gradient, which provides good contrast.|
@@ -65,7 +65,7 @@ Use the following index to locate the specific card section you would like to th
 
 ### Theme Variables - Media Browser Sections
 
-| Theme File Variable | Config Option | Description
+| Theme File Variable <img width="300" height="1"> | Config Option <img width="200" height="1"> | Description <img width="500" height="1">
 | :------------------ | :------------ | :---------- |
 | `spc-media-browser-section-title-font-size`| `mediaBrowserSectionTitleFontSize` | Media browser section title text font-size (default `1.0rem`).|
 | `spc-media-browser-section-subtitle-font-size`| `mediaBrowserSectionSubTitleFontSize` | Media browser section sub-title text font-size (default `0.85rem`).|
@@ -75,7 +75,7 @@ Use the following index to locate the specific card section you would like to th
 
 ### Theme Variables - Player
 
-| Theme File Variable | Config Option | Description
+| Theme File Variable <img width="300" height="1"> | Config Option <img width="200" height="1"> | Description <img width="500" height="1">
 | :------------------ | :------------ | :---------- |
 | | | |
 
