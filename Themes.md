@@ -23,7 +23,7 @@ _How it Looks_
 ## Theme File Variables
 Theming can be applied using Home Assistant theme file variables.  Any theme changes applied using this method apply to ALL card instances.  You can also utilizie [Card Configuration Options](#card-configuration-options) to apply themes to individual card instances if you wish.
 
-Use the [Theme Variables Index](./Themes#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name.  The card configuration option name is listed in brackets (e.g. `[configurationOptionName]`) next to the theming variable name.  
+Use the [Theme Variables Index](./Themes#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name.  
 
 Use the [Theme Files Index](#theme-files-index) below to find popular Home Assistant theme files that can be updated.
 
