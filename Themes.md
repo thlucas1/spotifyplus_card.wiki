@@ -77,7 +77,7 @@ Use the following index to locate the specific card section you would like to th
 
 | Config Option | Theme File Variable | Description |
 | :------------ | :------------------ | :---------- |
-| `playerBackgroundImageSize` | `spc-player-background-size` | Size of the player background image; default value is `100% 100%`. |
+| `playerBackgroundImageSize` | `spc-player-background-size` | Size of the player background image; default value is `100% 100%`.  Other possible values: `contain`, `cover`. |
 | `playerHeaderTitle1Color` | `spc-player-header-title1-color` | Player header title 1 text color (default `#ffffff`). |
 | `playerHeaderTitle1FontSize` | `spc-player-header-title1-font-size` | Player header title 1 text font-size (default `1.0rem`). |
 | `playerHeaderTitle2Color` | `spc-player-header-title2-color` | Player header title 2 text color (default `#ffffff`). |
