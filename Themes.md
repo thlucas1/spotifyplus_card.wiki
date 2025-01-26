@@ -57,55 +57,39 @@ Use the following index to locate the specific card section you would like to th
 
 ### Theme Variables - Card Footer Area
 
-| Theme File Variable <img width="300" height="1"> | Config Option <img width="200" height="1"> | Description <img width="500" height="1">
-| :------------------ | :------------ | :---------- |
-| `spc-card-footer-background-color` | n/a | Card footer area background color; default value is vibrant color, which is set based upon cover art colors.|
-| `spc-card-footer-background-image` | n/a | Card footer area background image; default value is a gradient, which provides good contrast.|
-| `spc-card-footer-color` | n/a | Card footer icon foreground color; default value is `inherit`, which is card foreground color value. |
+| Config Option | Theme File Variable | Description  
+| :------------ | :------------------ | :----------  
+| n/a | `spc-card-footer-background-color` | Card footer area background color; default value is vibrant color, which is set based upon cover art colors. |
+| n/a | `spc-card-footer-background-image` | Card footer area background image; default value is a gradient, which provides good contrast. |
+| n/a | `spc-card-footer-color` | Card footer icon foreground color; default value is `inherit`, which is card foreground color value. |
 
 ### Theme Variables - Media Browser Sections
 
-| Theme File Variable <img width="300" height="1"> | Config Option <img width="200" height="1"> | Description <img width="500" height="1">
-| :------------------ | :------------ | :---------- |
-| `spc-media-browser-section-title-font-size`| `mediaBrowserSectionTitleFontSize` | Media browser section title text font-size (default `1.0rem`).|
-| `spc-media-browser-section-subtitle-font-size`| `mediaBrowserSectionSubTitleFontSize` | Media browser section sub-title text font-size (default `0.85rem`).|
-| `spc-media-browser-items-color`| `mediaBrowserItemsColor` | Media browser items title and sub-title text colors; default value is `white`.|
-| `spc-media-browser-items-title-font-size`| `mediaBrowserItemsTitleFontSize` | Media browser items title text font-size (default `0.8rem`).|
-| `spc-media-browser-items-subtitle-font-size`| `mediaBrowserItemsSubTitleFontSize` | Media browser items sub-title text font-size (default `0.8rem`).|
+| Config Option | Theme File Variable | Description |
+| :------------ | :------------------ | :---------- |
+| `mediaBrowserSectionTitleFontSize` | `spc-media-browser-section-title-font-size`| Media browser section title text font-size (default `1.0rem`).|
+| `mediaBrowserSectionSubTitleFontSize` | `spc-media-browser-section-subtitle-font-size` | Media browser section sub-title text font-size (default `0.85rem`).|
+|  `mediaBrowserItemsColor` |`spc-media-browser-items-color`| Media browser items title and sub-title text colors; default value is `white`.|
+| `mediaBrowserItemsTitleFontSize` | `spc-media-browser-items-title-font-size` | Media browser items title text font-size (default `0.8rem`).|
+| `mediaBrowserItemsSubTitleFontSize` | `spc-media-browser-items-subtitle-font-size`| Media browser items sub-title text font-size (default `0.8rem`).|
 
 ### Theme Variables - Player
 
-| Theme File Variable <img width="300" height="1"> | Config Option <img width="200" height="1"> | Description <img width="500" height="1">
-| :------------------ | :------------ | :---------- |
-| | | |
-
-* `spc-player-background-size` [`playerBackgroundImageSize`]  
-  Size of the player background image; default value is `100% 100%`.
-
-* `spc-player-header-title1-color` [`playerHeaderTitle1Color`]  
-  Player header title 1 text color (default `#ffffff`).
-
-* `spc-player-header-title1-font-size` [`playerHeaderTitle1FontSize`]  
-  Player header title 1 text font-size (default `1.0rem`).
-
-* `spc-player-header-title2-color` [`playerHeaderTitle2Color`]  
-  Player header title 2 text color (default `#ffffff`).
-
-* `spc-player-header-title2-font-size` [`playerHeaderTitle2FontSize`]  
-  Player header title 2 text font-size (default `1.15rem`).
-
-* `spc-player-header-title3-color` [`playerHeaderTitle3Color`]  
-  Player header title 3 text color (default `#ffffff`).
-
-* `spc-player-header-title3-font-size` [`playerHeaderTitle3FontSize`]  
-  Player header title 3 text font-size (default `1.0rem`).
+| Config Option | Theme File Variable | Description |
+| :------------ | :------------------ | :---------- |
+| `playerBackgroundImageSize` | `spc-player-background-size` | Size of the player background image; default value is `100% 100%`. |
+| `playerHeaderTitle1Color` | `spc-player-header-title1-color` | Player header title 1 text color (default `#ffffff`). |
+| `playerHeaderTitle1FontSize` | `spc-player-header-title1-font-size` | Player header title 1 text font-size (default `1.0rem`). |
+| `playerHeaderTitle2Color` | `spc-player-header-title2-color` | Player header title 2 text color (default `#ffffff`). |
+| `playerHeaderTitle2FontSize` | `spc-player-header-title2-font-size` | Player header title 2 text font-size (default `1.15rem`). |
+| `playerHeaderTitle3Color` | `spc-player-header-title3-color` | Player header title 3 text color (default `#ffffff`). |
+| `playerHeaderTitle3FontSize` | `spc-player-header-title3-font-size` | Player header title 3 text font-size (default `1.0rem`). |
 
 
 ## Theme Files Index
 The following are provided for popular user-defined themes.  Just add the contents to the appropriate theme file in the Home Assistant confguration `themes` folder.
 
 - [macOS](#theme-file---macos)
-
 
 ### Theme File - macOS
 ```
