@@ -6,11 +6,11 @@ Themes can be applied to the card in the following ways:
 
 
 ## Card Configuration Options
-Theming can be applied using card configuration options.  Any theme changes applied using this method are for the specific card instance where they are applied - they will not affect other card instances.  
+Theming can be applied using card configuration options.  Any theme changes applied using this method are for the specific card instance where they are applied - they will not affect other card instances.  You can also utilizie [Theme File Variables](#theme-file-variables) to apply themes to ALL card instances if you wish.
 
 There is no card configuration editor UI to set theme options due to the large number of options; they must be manually defined in the card configuration editor via the `Show Code Editor` button.
 
-Use the [Theme Variables Index](./Themes#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name.  The card configuration option name is listed in brackets (e.g. `[configurationOptionName]`) next to the theming variable name.  
+Use the [Theme Variables Index](./Themes#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name. 
 
 For example if you wanted to change the text color to `red` in the each of the media browser sections, add the following card configuration option value via the card configuration editor (using `Show Code Editor`):
 ```
@@ -21,7 +21,7 @@ _How it Looks_
 
 
 ## Theme File Variables
-Theming can be applied using Home Assistant theme file variables.  Any theme changes applied using this method apply to ALL card instances.  Card configuration option values will override theme file variable values if specified in an individual card configuration.  
+Theming can be applied using Home Assistant theme file variables.  Any theme changes applied using this method apply to ALL card instances.  You can also utilizie [Card Configuration Options](#card-configuration-options) to apply themes to individual card instances if you wish.
 
 Use the [Theme Variables Index](./Themes#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name.  The card configuration option name is listed in brackets (e.g. `[configurationOptionName]`) next to the theming variable name.  
 
