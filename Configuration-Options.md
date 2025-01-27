@@ -735,7 +735,7 @@ deviceBrowserSubTitle: click an item to select the device; click-hold for device
 
 ### `deviceDefaultId`
 Device ID (or name) to use for all SpotifyPlus service calls that require a deviceId argument.  
-This allows you to hide the Devices section, and utilize the specific device for all service requests that require a deviceId.
+This allows you to hide the Devices section, and utilize the specific device for all service requests that require a deviceId.  Note that other devices can still be selected by the Devices section, if it remains enabled.
 
 A Spotify Premium account is required to use this feature, as it utilizes the transfer playback service to transfer player control to the specified device.
 
