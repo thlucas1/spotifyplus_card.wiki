@@ -1171,7 +1171,7 @@ To invoke the filter section functionality for a preset, specify the following p
   Filter criteria to place in the filter text field of the specified filter section.
 
 _YAML Example_  
-The following documents some examples of user presets that utilize the track favorites functionality.  
+The following documents an example of a user preset that utilizes the filter section functionality.  It will display the Playlist Favorites section, and apply filter criteria of "Shannara" to the list of defined playlists.
 ```
 userPresets:
   - name: Section Filter
