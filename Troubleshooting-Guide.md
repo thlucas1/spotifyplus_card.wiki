@@ -4,9 +4,17 @@ This page tries to document common issues (and their solutions) that you might e
 
 Use the following index to get to where you want to be:  
 
+-[Why am I missing most of the icons in the Player section?](#why-am-i-missing-most-of-the-icons-in-the-player-section)
 - [SAM1010E Deprecated Error Messages](#issue---sam1010e-deprecated-error-messages)
 - [Search Media Type Icons Weird, No Search Text Field](#issue---search-media-type-icons-weird-no-search-text-field)
 
+
+## Why am I missing most of the icons in the Player section?
+Player control requires a Spotify Premium account (Spotify rules, not mine) to control the player via the Spotify Web API.  If you are using a Spotify Free account, then all of the player deck controls will be hidden / unavailable (e.g. pause, resume, skip next / prev, shuffle, repeat, volume up / down / mute).  You also cannot start play of tracks or context. 
+
+For Spotify Free accounts, you have to control the player on a Spotify mobile / desktop / web player which does allow you limited functionality.
+
+In summary, the only things you can really do with SpotifyPlus and a Spotify Free account are manage your favorites, and search for / display Spotify catalog information.
 
 
 ## Issue - SAM1010E Deprecated Error Messages
