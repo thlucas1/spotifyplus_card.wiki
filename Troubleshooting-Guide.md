@@ -14,7 +14,10 @@ Player control requires a Spotify Premium account (Spotify rules, not mine) to c
 
 For Spotify Free accounts, you have to control the player on a Spotify mobile / desktop / web player which does allow you limited functionality.
 
-In summary, the only things you can really do with SpotifyPlus and a Spotify Free account are manage your favorites, and search for / display Spotify catalog information.
+In summary, the only things you can really do with SpotifyPlus and a Spotify Free account are:
+- display currently playing track information via the Player section.
+- add / remove Spotify favorites (tracks, playlists, albums, artists, podcasts).
+- search for and display Spotify catalog information.
 
 
 ## Issue - SAM1010E Deprecated Error Messages
