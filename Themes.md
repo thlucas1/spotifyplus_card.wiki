@@ -69,7 +69,8 @@ Use the following index to locate the specific card section you would like to th
 | :------------ | :------------------ | :---------- |
 | `mediaBrowserSectionTitleFontSize` | `spc-media-browser-section-title-font-size`| Media browser section title text font-size (default `1.0rem`).|
 | `mediaBrowserSectionSubTitleFontSize` | `spc-media-browser-section-subtitle-font-size` | Media browser section sub-title text font-size (default `0.85rem`).|
-|  `mediaBrowserItemsColor` |`spc-media-browser-items-color`| Media browser items title and sub-title text colors; default value is `white`.|
+|  `mediaBrowserItemsSvgIconColor` |`spc-media-browser-items-svgicon-color`| Media browser svg icon items color; default value is `white`.|
+|  `mediaBrowserItemsColor` |`spc-media-browser-items-color`| Media browser items title and sub-title text colors; default value is `#2196F3` (e.g. light blue) .|
 | `mediaBrowserItemsTitleFontSize` | `spc-media-browser-items-title-font-size` | Media browser items title text font-size (default `0.8rem`).|
 | `mediaBrowserItemsSubTitleFontSize` | `spc-media-browser-items-subtitle-font-size`| Media browser items sub-title text font-size (default `0.8rem`).|
 
