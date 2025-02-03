@@ -111,13 +111,13 @@ The following are provided for popular user-defined themes.  Just add the conten
       # comment out the following to use vibrant auto-generated background color:
       #spc-card-footer-background-color: var(--card-background-color)
       #spc-card-footer-background-image: var(--card-background-color)
-      spc-card-footer-color: white
+      #spc-card-footer-color: white
       # Media Browser Items:
       spc-media-browser-section-title-font-size: 1.0rem
       spc-media-browser-section-subtitle-font-size: 0.85rem
-      spc-media-browser-items-svgicon-color: white
-      spc-media-browser-items-color: white
-      spc-media-browser-items-title-font-size: 0.8rem
+      spc-media-browser-items-svgicon-color: rgb(33, 150, 243)
+      #spc-media-browser-items-color: rgb(33, 150, 243)
+      spc-media-browser-items-title-font-size: 1.0rem
       spc-media-browser-items-subtitle-font-size: 0.8rem
       # Player Section:
       spc-player-header-title1-color: white
@@ -138,13 +138,13 @@ The following are provided for popular user-defined themes.  Just add the conten
       # comment out the following to use vibrant auto-generated background color:
       #spc-card-footer-background-color: var(--card-background-color)
       #spc-card-footer-background-image: var(--card-background-color)
-      spc-card-footer-color: var(--primary-text-color)
+      #spc-card-footer-color: var(--primary-text-color)
       # Media Browser Items:
       spc-media-browser-section-title-font-size: 1.0rem
       spc-media-browser-section-subtitle-font-size: 0.85rem
-      spc-media-browser-items-svgicon-color: white
-      spc-media-browser-items-color: white
-      spc-media-browser-items-title-font-size: 0.8rem
+      spc-media-browser-items-svgicon-color: rgb(33, 150, 243)
+      #spc-media-browser-items-color: rgb(33, 150, 243)
+      spc-media-browser-items-title-font-size: 1.0rem
       spc-media-browser-items-subtitle-font-size: 0.8rem
       # Player Section:
       spc-player-header-title1-color: white
