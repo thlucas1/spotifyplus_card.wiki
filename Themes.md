@@ -112,9 +112,10 @@ The following are provided for popular user-defined themes.  Just add the conten
       #spc-card-footer-background-color: var(--card-background-color)
       #spc-card-footer-background-image: var(--card-background-color)
       spc-card-footer-color: white
-      # Media Browser Sections:
+      # Media Browser Items:
       spc-media-browser-section-title-font-size: 1.0rem
       spc-media-browser-section-subtitle-font-size: 0.85rem
+      spc-media-browser-items-svgicon-color: white
       spc-media-browser-items-color: white
       spc-media-browser-items-title-font-size: 0.8rem
       spc-media-browser-items-subtitle-font-size: 0.8rem
@@ -125,6 +126,9 @@ The following are provided for popular user-defined themes.  Just add the conten
       spc-player-header-title2-font-size: 1.2rem
       spc-player-header-title3-color: white
       spc-player-header-title3-font-size: 1.0rem
+      spc-player-controls-color: white
+      spc-player-controls-icon-color: white
+      spc-player-controls-icon-toggle-color: rgb(33, 150, 243)
 #
     dark:
       # -------------------------------------------------------------------------------
@@ -135,9 +139,10 @@ The following are provided for popular user-defined themes.  Just add the conten
       #spc-card-footer-background-color: var(--card-background-color)
       #spc-card-footer-background-image: var(--card-background-color)
       spc-card-footer-color: var(--primary-text-color)
-      # Media Browser Sections:
+      # Media Browser Items:
       spc-media-browser-section-title-font-size: 1.0rem
       spc-media-browser-section-subtitle-font-size: 0.85rem
+      spc-media-browser-items-svgicon-color: white
       spc-media-browser-items-color: white
       spc-media-browser-items-title-font-size: 0.8rem
       spc-media-browser-items-subtitle-font-size: 0.8rem
@@ -148,4 +153,7 @@ The following are provided for popular user-defined themes.  Just add the conten
       spc-player-header-title2-font-size: 1.2rem
       spc-player-header-title3-color: white
       spc-player-header-title3-font-size: 1.0rem
+      spc-player-controls-color: white
+      spc-player-controls-icon-color: white
+      spc-player-controls-icon-toggle-color: rgb(33, 150, 243)
 ```
