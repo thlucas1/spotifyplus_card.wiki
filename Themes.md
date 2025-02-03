@@ -116,7 +116,7 @@ The following are provided for popular user-defined themes.  Just add the conten
       spc-media-browser-section-title-font-size: 1.0rem
       spc-media-browser-section-subtitle-font-size: 0.85rem
       spc-media-browser-items-svgicon-color: rgb(33, 150, 243)
-      #spc-media-browser-items-color: rgb(33, 150, 243)
+      spc-media-browser-items-color: var(--primary-text-color)
       spc-media-browser-items-title-font-size: 1.0rem
       spc-media-browser-items-subtitle-font-size: 0.8rem
       # Player Section:
@@ -143,7 +143,7 @@ The following are provided for popular user-defined themes.  Just add the conten
       spc-media-browser-section-title-font-size: 1.0rem
       spc-media-browser-section-subtitle-font-size: 0.85rem
       spc-media-browser-items-svgicon-color: rgb(33, 150, 243)
-      #spc-media-browser-items-color: rgb(33, 150, 243)
+      spc-media-browser-items-color: var(--primary-text-color)
       spc-media-browser-items-title-font-size: 1.0rem
       spc-media-browser-items-subtitle-font-size: 0.8rem
       # Player Section:
