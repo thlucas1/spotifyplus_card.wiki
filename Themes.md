@@ -69,8 +69,8 @@ Use the following index to locate the specific card section you would like to th
 | :------------ | :------------------ | :---------- |
 | `mediaBrowserSectionTitleFontSize` | `spc-media-browser-section-title-font-size`| Media browser section title text font-size (default `1.0rem`).|
 | `mediaBrowserSectionSubTitleFontSize` | `spc-media-browser-section-subtitle-font-size` | Media browser section sub-title text font-size (default `0.85rem`).|
-|  `mediaBrowserItemsSvgIconColor` |`spc-media-browser-items-svgicon-color`| Media browser svg icon items color; default value is `white`.|
-|  `mediaBrowserItemsColor` |`spc-media-browser-items-color`| Media browser items title and sub-title text colors; default value is `#2196F3` (e.g. light blue) .|
+|  `mediaBrowserItemsSvgIconColor` |`spc-media-browser-items-svgicon-color`| Media browser svg icon items color (default `white`).|
+|  `mediaBrowserItemsColor` |`spc-media-browser-items-color`| Media browser items title and sub-title text colors (default `#2196F3`).|
 | `mediaBrowserItemsTitleFontSize` | `spc-media-browser-items-title-font-size` | Media browser items title text font-size (default `0.8rem`).|
 | `mediaBrowserItemsSubTitleFontSize` | `spc-media-browser-items-subtitle-font-size`| Media browser items sub-title text font-size (default `0.8rem`).|
 
@@ -79,6 +79,9 @@ Use the following index to locate the specific card section you would like to th
 | Config Option | Theme File Variable | Description |
 | :------------ | :------------------ | :---------- |
 | `playerBackgroundImageSize` | `spc-player-background-size` | Size of the player background image; default value is `100% 100%`.  Other possible values: `contain`, `cover`. |
+| `playerControlsColor` | `spc-player-controls-color` | Color of the player media control labels (default `white`). |
+| `playerControlsIconColor` | `spc-player-controls-icon-color` | Color of the player media control icons (default `white`). |
+| `playerControlsIconToggleColor` | `spc-player-controls-icon-toggle-color` | Color of the player media control icons when they are toggled (default `#2196F3`). |
 | `playerHeaderTitle1Color` | `spc-player-header-title1-color` | Player header title 1 text color (default `#ffffff`). |
 | `playerHeaderTitle1FontSize` | `spc-player-header-title1-font-size` | Player header title 1 text font-size (default `1.0rem`). |
 | `playerHeaderTitle2Color` | `spc-player-header-title2-color` | Player header title 2 text color (default `#ffffff`). |
