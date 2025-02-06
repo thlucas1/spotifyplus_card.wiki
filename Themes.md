@@ -51,9 +51,16 @@ For example if you wanted to change the text color to `red` in the each of the m
 
 Use the following index to locate the specific card section you would like to theme:
 
+* [Card (in general)](#theme-variables---card-in-general)  
 * [Card Footer Area](#theme-variables---card-footer-area)  
 * [Media Browser Sections](#theme-variables---media-browser-sections)  
-* [Player](#theme-variables---player)  
+* [Player Section](#theme-variables---player-section)  
+
+### Theme Variables - Card (in general)
+
+| Config Option | Theme File Variable | Description  
+| :------------ | :------------------ | :----------  
+| `cardWaitProgressSliderColor` | `spc-card-wait-progress-slider-color` | Color of the card area wait progress indicator (default `#2196F3`). |
 
 ### Theme Variables - Card Footer Area
 
@@ -74,7 +81,7 @@ Use the following index to locate the specific card section you would like to th
 | `mediaBrowserItemsTitleFontSize` | `spc-media-browser-items-title-font-size` | Media browser items title text font-size (default `0.8rem`).|
 | `mediaBrowserItemsSubTitleFontSize` | `spc-media-browser-items-subtitle-font-size`| Media browser items sub-title text font-size (default `0.8rem`).|
 
-### Theme Variables - Player
+### Theme Variables - Player Section
 
 | Config Option | Theme File Variable | Description |
 | :------------ | :------------------ | :---------- |
@@ -88,6 +95,10 @@ Use the following index to locate the specific card section you would like to th
 | `playerHeaderTitle2FontSize` | `spc-player-header-title2-font-size` | Player header title 2 text font-size (default `1.15rem`). |
 | `playerHeaderTitle3Color` | `spc-player-header-title3-color` | Player header title 3 text color (default `#ffffff`). |
 | `playerHeaderTitle3FontSize` | `spc-player-header-title3-font-size` | Player header title 3 text font-size (default `1.0rem`). |
+| `playerProgressLabelColor` | `spc-player-progress-label-color` | Color of the player progress text labels (default `#ffffff`). |
+| `playerProgressSliderColor` | `spc-player-progress-slider-color` | Color of the player progress slider bar (default `#2196F3`). |
+| `playerVolumeLabelColor` | `spc-player-volume-label-color` | Color of the player volume text labels (default `#ffffff`). |
+| `playerVolumeSliderColor` | `spc-player-volume-slider-color` | Color of the player volume slider bar (default `#2196F3`). |
 
 
 ## Theme Files Index
