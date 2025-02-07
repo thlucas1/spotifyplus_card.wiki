@@ -153,6 +153,7 @@ Use the following index to get to where you want to be.
   * [`searchMediaBrowserItemsHideTitle`](#searchmediabrowseritemshidetitle)
   * [`searchMediaBrowserItemsHideSubTitle`](#searchmediabrowseritemshidesubtitle)
   * [`searchMediaBrowserItemsSortTitle`](#searchmediabrowseritemssorttitle)
+  * [`searchMediaBrowserQueueSelection`](#searchmediabrowserqueueselection)
 
 * [Manual Configuration Options](#manual-configuration-options)
   * [`customImageUrls`](#customimageurls)
@@ -2377,6 +2378,21 @@ _YAML Example_
 ```
 searchMediaBrowserItemsSortTitle: true
 ```  
+
+### `searchMediaBrowserQueueSelection`
+True to add track / episode to play queue when search result is clicked; Otherwise, false to play the track / episode immediately when track search result is clicked.
+
+This option only affects track and episode search results - all other search result types (e.g. playlist, albums, artists, etc) cannot be added to the player queue, and will play immediately when the search result is clicked.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+searchMediaBrowserQueueSelection: true
+```  
+
 
 ## Manual Configuration Options
 
