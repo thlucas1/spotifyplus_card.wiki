@@ -89,6 +89,7 @@ Use the following index to get to where you want to be.
   * [`playlistFavBrowserItemsHideTitle`](#playlistfavbrowseritemshidetitle)
   * [`playlistFavBrowserItemsHideSubTitle`](#playlistfavbrowseritemshidesubtitle)
   * [`playlistFavBrowserItemsSortTitle`](#playlistfavbrowseritemssorttitle)
+  * [`playlistFavBrowserShuffleOnPlay`](#playlistfavbrowsershuffleonplay)
 
 * [Album Favorites Section Options](#album-favorites-section-options)
   * [`albumFavBrowserTitle`](#albumfavbrowsertitle)
@@ -98,6 +99,7 @@ Use the following index to get to where you want to be.
   * [`albumFavBrowserItemsHideTitle`](#albumfavbrowseritemshidetitle)
   * [`albumFavBrowserItemsHideSubTitle`](#albumfavbrowseritemshidesubtitle)
   * [`albumFavBrowserItemsSortTitle`](#albumfavbrowseritemssorttitle)
+  * [`albumFavBrowserShuffleOnPlay`](#albumfavbrowsershuffleonplay)
 
 * [Artist Favorites Section Options](#artist-favorites-section-options)
   * [`artistFavBrowserTitle`](#artistfavbrowsertitle)
@@ -107,6 +109,7 @@ Use the following index to get to where you want to be.
   * [`artistFavBrowserItemsHideTitle`](#artistfavbrowseritemshidetitle)
   * [`artistFavBrowserItemsHideSubTitle`](#artistfavbrowseritemshidesubtitle)
   * [`artistFavBrowserItemsSortTitle`](#artistfavbrowseritemssorttitle)
+  * [`artistFavBrowserShuffleOnPlay`](#artistfavbrowsershuffleonplay)
 
 * [Track Favorites Section Options](#track-favorites-section-options)
   * [`trackFavBrowserTitle`](#trackfavbrowsertitle)
@@ -1541,6 +1544,20 @@ _YAML Example_
 playlistFavBrowserItemsSortTitle: true
 ```  
 
+### `playlistFavBrowserShuffleOnPlay`
+True to enable shuffle prior to starting play of the context; otherwise, False to start the context with the current shuffle mode.  
+
+Note that if False, this will NOT disable shuffle mode prior to start of play - it will simply use the current shuffle mode setting.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playlistFavBrowserShuffleOnPlay: true
+```  
+
 
 ## Album Favorites Section Options
 
@@ -1654,6 +1671,20 @@ _YAML Example_
 albumFavBrowserItemsSortTitle: true
 ```  
 
+### `albumFavBrowserShuffleOnPlay`
+True to enable shuffle prior to starting play of the context; otherwise, False to start the context with the current shuffle mode.  
+
+Note that if False, this will NOT disable shuffle mode prior to start of play - it will simply use the current shuffle mode setting.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+albumFavBrowserShuffleOnPlay: true
+```  
+
 
 ## Artist Favorites Section Options
 
@@ -1765,6 +1796,20 @@ True to sort displayed media browser item titles by name; otherwise, False to di
 _YAML Example_  
 ```
 artistFavBrowserItemsSortTitle: true
+```  
+
+### `artistFavBrowserShuffleOnPlay`
+True to enable shuffle prior to starting play of the context; otherwise, False to start the context with the current shuffle mode.  
+
+Note that if False, this will NOT disable shuffle mode prior to start of play - it will simply use the current shuffle mode setting.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+artistFavBrowserShuffleOnPlay: true
 ```  
 
 
