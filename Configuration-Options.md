@@ -716,7 +716,7 @@ _YAML Example_
 Display the specified text along with the number of Spotify Connect Zeroconf devices found.  
 Renders the following:  `Spotify Connect Devices (5 items)`
 ```
-deviceBrowserTitle: Spotify Connect Devices ({medialist.itemcount} items)
+deviceBrowserTitle: Spotify Connect Devices ({medialist.filteritemcount} items)
 ```  
 
 ### `deviceBrowserSubTitle`
@@ -835,7 +835,7 @@ _YAML Example_
 Display the specified text along with the number of userpresets found.  
 Renders the following:  `User Presets for Todd L (26 items)`
 ```
-userPresetBrowserTitle: User Presets for {player.sp_user_display_name} ({medialist.itemcount} items)
+userPresetBrowserTitle: User Presets for {player.sp_user_display_name} ({medialist.filteritemcount} items)
 ```  
 
 ### `userPresetBrowserSubTitle`
@@ -1368,7 +1368,7 @@ _YAML Example_
 Display the specified text along with the number of media list items found.  
 Renders the following:  `Recently Played by Todd L (25 items)`
 ```
-recentBrowserTitle: Recently Played by {player.sp_user_display_name} ({medialist.itemcount} items)
+recentBrowserTitle: Recently Played by {player.sp_user_display_name} ({medialist.filteritemcount} items)
 ```  
 
 ### `recentBrowserSubTitle`
@@ -1455,7 +1455,7 @@ _YAML Example_
 Display the specified text along with the number of media list items found.  
 Renders the following:  `Playlist Favorites for Todd L (35 items)`
 ```
-playlistFavBrowserTitle: Playlist Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+playlistFavBrowserTitle: Playlist Favorites for {player.sp_user_display_name} ({medialist.filteritemcount} items)
 ```  
 
 ### `playlistFavBrowserSubTitle`
@@ -1582,7 +1582,7 @@ _YAML Example_
 Display the specified text along with the number of media list items found.  
 Renders the following:  `Album Favorites for Todd L (35 items)`
 ```
-albumFavBrowserTitle: Album Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+albumFavBrowserTitle: Album Favorites for {player.sp_user_display_name} ({medialist.filteritemcount} items)
 ```  
 
 ### `albumFavBrowserSubTitle`
@@ -1709,7 +1709,7 @@ _YAML Example_
 Display the specified text along with the number of media list items found.  
 Renders the following:  `Artist Favorites for Todd L (35 items)`
 ```
-artistFavBrowserTitle: Artist Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+artistFavBrowserTitle: Artist Favorites for {player.sp_user_display_name} ({medialist.filteritemcount} items)
 ```  
 
 ### `artistFavBrowserSubTitle`
@@ -1836,7 +1836,7 @@ _YAML Example_
 Display the specified text along with the number of media list items found.  
 Renders the following:  `Track Favorites for Todd L (35 items)`
 ```
-trackFavBrowserTitle: Track Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+trackFavBrowserTitle: Track Favorites for {player.sp_user_display_name} ({medialist.filteritemcount} items)
 ```  
 
 ### `trackFavBrowserSubTitle`
@@ -1949,7 +1949,7 @@ _YAML Example_
 Display the specified text along with the number of media list items found.  
 Renders the following:  `Audiobook Favorites for Todd L (35 items)`
 ```
-audiobookFavBrowserTitle: Audiobook Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+audiobookFavBrowserTitle: Audiobook Favorites for {player.sp_user_display_name} ({medialist.filteritemcount} items)
 ```  
 
 ### `audiobookFavBrowserSubTitle`
@@ -2062,7 +2062,7 @@ _YAML Example_
 Display the specified text along with the number of media list items found.  
 Renders the following:  `Episode Favorites for Todd L (35 items)`
 ```
-episodeFavBrowserTitle: Episode Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+episodeFavBrowserTitle: Episode Favorites for {player.sp_user_display_name} ({medialist.filteritemcount} items)
 ```  
 
 ### `episodeFavBrowserSubTitle`
@@ -2175,7 +2175,7 @@ _YAML Example_
 Display the specified text along with the number of media list items found.  
 Renders the following:  `Show Favorites for Todd L (35 items)`
 ```
-showFavBrowserTitle: Show Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+showFavBrowserTitle: Show Favorites for {player.sp_user_display_name} ({medialist.filteritemcount} items)
 ```  
 
 ### `showFavBrowserSubTitle`
@@ -2288,7 +2288,7 @@ _YAML Example_
 Display the specified text along with the number of media list items found.  
 Renders the following:  `Search Favorites for Todd L (35 items)`
 ```
-searchMediaBrowserTitle: Search Favorites for {player.sp_user_display_name} ({medialist.itemcount} items)
+searchMediaBrowserTitle: Search Favorites for {player.sp_user_display_name} ({medialist.filteritemcount} items)
 ```  
 
 ### `searchMediaBrowserSubTitle`
@@ -2554,6 +2554,7 @@ The following keywords can be specified in various title fields, and are replace
 - Keywords related to media list results:
   - `{medialist.lastupdatedon}` Date and Time the media list was last refreshed.
   - `{medialist.itemcount}` Number of items in the media list.
+  - `{medialist.filteritemcount}` Number of filtered items in the media list.
 
 For date field replacements, the JavaScript `toLocaleString()` method is used to return the formatted date using the current locale.
 
