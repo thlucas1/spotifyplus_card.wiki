@@ -2506,7 +2506,7 @@ The following special `customImageUrls` titles are also available:
   _YAML Example_  
   ```
   customImageUrls:
-    playerOffBackground: /local/images/spotifyplus_card_customimages/playerBackground.jpg
+    playerOffBackground: /local/images/spotifyplus_card_customimages/playerOffBackground.jpg
   ```  
   _How it Looks_  
   <img src="images/ui/masonry/player_customimages_state_off.png?v01_20241024">   
