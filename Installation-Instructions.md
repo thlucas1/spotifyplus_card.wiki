@@ -2,7 +2,7 @@
 The following requirements must be met prior to installing the SpotifyPlus Card.
 
 * A Spotify Premium account is required.
-* [SpotifyPlus integration >= v1.0.64](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki) must be installed an configured.
+* [SpotifyPlus integration >= v1.0.64](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki) must be installed and configured.
 * Home Assistant 2024.10+ release. 
 
 
@@ -42,9 +42,12 @@ Both installation types are covered below.
 ## Manual Installation
 
 - Using the tool of choice open the directory (folder) for your HA configuration (where you find `configuration.yaml`).
-- If you do not have a `custom_components` directory (folder) there, you need to create it.
-- In the `custom_components` directory (folder) create a new folder called `spotifyplus`.
-- Download _all_ of the files from the `custom_components/spotifyplus/` directory (folder) in this repository.
-- Place the files you downloaded in the new directory (folder) you created.
-- Restart Home Assistant.
-- In the HA UI go to "Configuration" -> "Integrations" click "+" and search for "SpotifyPlus"
+- If you do not have a `www` directory (folder) structure there, you need to create it.
+- From your browser of choice, open the [Github Repository Releases](https://github.com/thlucas1/spotifyplus_card/releases) page and download the `spotifyplus_card.js` file from the latest card release to the `www` folder.
+- From the HA web UI, browse to the [Resources](http://homeassistant.local:8123/config/lovelace/resources) definition page. 
+- click on the "Add Resouce" button to add a new resource (or modify the existing resource entry if you already installed manually).  Enter the following for the resource definition:
+    - URL parameter = `/local/spotifyplus_card.js?v1.0.12` (change version number to match what was downloaded)
+    - Resource Type = `Javascript Module`
+    - click "Create" to create the resource.
+- Refresh your browser to reload any cached resources.
+- Go to the dashboard of your choice and add the card via HA Card Picker.
