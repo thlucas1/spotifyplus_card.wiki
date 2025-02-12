@@ -41,13 +41,14 @@ Both installation types are covered below.
 
 ## Manual Installation
 
-- Using the tool of choice open the directory (folder) for your HA configuration (where you find `configuration.yaml`).
-- If you do not have a `www` directory (folder) structure there, you need to create it.
-- From your browser of choice, open the [Github Repository Releases](https://github.com/thlucas1/spotifyplus_card/releases) page and download the `spotifyplus_card.js` file from the latest card release to the `www` folder.
-- From the HA web UI, browse to the [Resources](http://homeassistant.local:8123/config/lovelace/resources) definition page. 
-- click on the "Add Resouce" button to add a new resource (or modify the existing resource entry if you already installed manually).  Enter the following for the resource definition:
-    - URL parameter = `/local/spotifyplus_card.js?v1.0.12` (change version number to match what was downloaded)
-    - Resource Type = `Javascript Module`
-    - click "Create" to create the resource.
-- Refresh your browser to reload any cached resources.
-- Go to the dashboard of your choice and add the card via HA Card Picker.
+- using the tool of choice open the directory (folder) for your HA configuration (where you find `configuration.yaml`).
+- change directory to the `www` folder; if you don't have this directory, then create it.
+- download the `spotifyplus_card.js` file from the [GitHub repository](https://github.com/thlucas1/spotifyplus_card) into your `<config>/www` folder.
+- on your dashboard click on the icon at the right top corner then on Edit dashboard.
+- click again on that icon and then on Manage resources.
+- click on Add resource.
+- copy and paste this: `/local/spotifyplus_card.js?v=1.0.12` (change version number to match what was downloaded).
+- click on `JavaScript Module` then Create.
+- go back and refresh your page.
+- you can now click on Add card in the bottom right corner and search for "Custom: SpotifyPlus Card".
+- after any update of the file you will have to edit `/local/spotifyplus_card.js?v=1` and change the version (e.g. `v=1`) to any higher number (e.g. `v=1.2`).
