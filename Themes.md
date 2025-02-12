@@ -10,7 +10,7 @@ Theming can be applied using card configuration options.  Any theme changes appl
 
 There is no card configuration editor UI to set theme options due to the large number of options; they must be manually defined in the card configuration editor via the `Show Code Editor` button.
 
-Use the [Theme Variables Index](./Themes#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name. 
+Use the [Theme Variables Index](#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name. 
 
 For example if you wanted to change the text color to `red` in the each of the media browser sections, add the following card configuration option value via the card configuration editor (using `Show Code Editor`):
 ```
