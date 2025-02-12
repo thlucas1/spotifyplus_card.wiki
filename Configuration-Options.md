@@ -348,7 +348,7 @@ touchSupportDisabled: true
 
 ## Player Section Options
 
-These options control the look and feel of the Player section of the card.  This section is divided into 3 subsections: header status, media controls, and volume controls.
+These options control the look and feel of the Player section of the card.  This section is divided into 4 subsections: general status, header status, media controls, and volume controls.
 
 ### Player Section General Status Options
 
@@ -2473,7 +2473,7 @@ Provide custom images for the following media titles:
 customImageUrls:
   My Private Playlist: /local/images/spotifyplus_card_customimages/logo_spotify.png
   Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
-  Daily Mix 2: https://brands.home-assistant.io/spotifyplus/icon.png
+  Daily Mix 2: https://i.scdn.co/image/ab67616d0000b2734bfd0e91bf806bc73d736cfd
 ```  
 
 The following special `customImageUrls` titles are also available:
