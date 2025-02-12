@@ -6,7 +6,7 @@ Themes can be applied to the card in the following ways:
 
 
 ## Card Configuration Options
-Theming can be applied using card configuration options.  Any theme changes applied using this method are for the specific card instance where they are applied - they will not affect other card instances.  You can also utilizie [Theme File Variables](#theme-file-variables) to apply themes to ALL card instances if you wish.
+Theming can be applied using card configuration options.  Any theme changes applied using this method are for the specific card instance where they are applied - they will not affect other card instances.  You can also use [Theme File Variables](#theme-file-variables) to apply themes to ALL card instances if you wish.
 
 There is no card configuration editor UI to set theme options due to the large number of options; they must be manually defined in the card configuration editor via the `Show Code Editor` button.
 
@@ -21,7 +21,7 @@ _How it Looks_
 
 
 ## Theme File Variables
-Theming can be applied using Home Assistant theme file variables.  Any theme changes applied using this method apply to ALL card instances.  You can also utilizie [Card Configuration Options](#card-configuration-options) to apply themes to individual card instances if you wish.
+Theming can be applied using Home Assistant theme file variables.  Any theme changes applied using this method apply to ALL card instances.  You can also use [Card Configuration Options](#card-configuration-options) to apply themes to individual card instances if you wish.
 
 Use the [Theme Variables Index](./Themes#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name.  
 
