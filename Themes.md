@@ -16,6 +16,17 @@ For example if you wanted to change the text color to `red` in the each of the m
 ```
 mediaBrowserItemsColor: red
 ```
+or change it to an [html color code](https://htmlcolorcodes.com/) value:
+```
+mediaBrowserItemsColor: "#ff5733"
+```
+or change it to an [RGB color code](https://htmlcolorcodes.com/) value:
+```
+mediaBrowserItemsColor: rgb(255, 87, 51)
+```
+
+
+
 _How it Looks_
   <img src="images/config/editor_theme_options.png?v01_20250125">   
 
