@@ -1096,8 +1096,8 @@ Example:
 ```
 
 #### `userPresets` Category Shortcut
-> [!CAUTION]
-> This functionality is no longer supported by the Spotify Web API as of 2024/11/27.  A `SAM1010E` exception will be raised if this functionality is used.  More information about the exception and the deprecated functionality can be found on the [TroubleShooting Guide wiki page](Troubleshooting-Guide#issue---sam1010e-deprecated-error-messages).
+> [!NOTE]
+> The [Spotify Web Player Authentication Setup](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Device-Configuration-Options#spotify-web-player-authentication-setup) must be enabled in the SpotifyPlus Integration configuration in order to support this functionality; otherwise, a `SAM1010E` exception will be raised if this functionality is used.  More information about the exception and the deprecated functionality can be found on the [TroubleShooting Guide wiki page](Troubleshooting-Guide#issue---sam1010e-deprecated-error-messages).
 
 To invoke the category shortcut functionality for a preset, specify the following parameters:
 
@@ -1223,8 +1223,8 @@ userPresets:
 ```
 
 #### `userPresets` Track Recommendations
-> [!CAUTION]
-> This functionality is no longer supported by the Spotify Web API as of 2024/11/27.  A `SAM1010E` exception will be raised if this functionality is used.  More information about the exception and the deprecated functionality can be found on the [TroubleShooting Guide wiki page](Troubleshooting-Guide#issue---sam1010e-deprecated-error-messages).
+> [!NOTE]
+> The [Spotify Web Player Authentication Setup](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Device-Configuration-Options#spotify-web-player-authentication-setup) must be enabled in the SpotifyPlus Integration configuration in order to support this functionality; otherwise, a `SAM1010E` exception will be raised if this functionality is used.  More information about the exception and the deprecated functionality can be found on the [TroubleShooting Guide wiki page](Troubleshooting-Guide#issue---sam1010e-deprecated-error-messages).
 
 To invoke the track recommendations functionality for a preset, the `type` parameter must be set to `recommendations` with sub-parameters defined that contain the criteria to search for.
 
