@@ -331,8 +331,10 @@ Use the [Playlist Favorites Card Configuration Editor](./Configuration-Options#p
 
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
-> [!WARNING]
-> As of 2024/11/27, the Spotify Web API will only return user-defined playlists in the results. It will not return any Spotify Algorithmic playlists (e.g. “Daily Mix 1”, “Discover Weekly”, and other “Made For You” playlists). It will also not return playlist folders. More information about the deprecated functionality can be found on the 
+Spotify Playlist folders cannot be listed, as they are not part of the Spotify Web API specification.
+
+> [!NOTE]
+> The [Spotify Web Player Authentication Setup](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Device-Configuration-Options#spotify-web-player-authentication-setup) must be enabled in the SpotifyPlus Integration configuration in order to display Spotify Algorithmic playlists (e.g. “Daily Mix 1”, “Discover Weekly”, and other “Made For You” playlists); otherwise, Spotify Algorithmic playlists will not be included in the returned results. More information about the deprecated functionality can be found on the 
 <a href="https://developer.spotify.com/blog/2024-11-27-changes-to-the-web-api" target="_blank">Spotify Developer Forum Blog</a> page.
 
 #### How It Looks (Masonry Format)
