@@ -2547,6 +2547,7 @@ The following keywords can be specified in various title fields, and are replace
   - `{player.sp_user_country}` Country code for the active Spotify user account (e.g. "US").
   - `{player.sp_user_display_name}` Display name for the active Spotify user account (e.g. "Todd L").
   - `{player.sp_user_email}` Email address for the active Spotify user account (e.g. "youremail@gmail.com").
+  - `{player.sp_user_has_web_player_credentials}` True if user has Spotify Web player Credentials configured for their Spotify user account; otherwise, false.
   - `{player.sp_user_id}` User-id for the active Spotify user account (e.g. "31l77fh76whjfr7987fhebpfhqke").
   - `{player.sp_user_product}` Product code for the active Spotify user account (e.g. "premium").
   - `{player.sp_user_uri}` Uri for the active Spotify user account (e.g. "spotify:user:31l77fh76whjfr7987fhebpfhqke").
