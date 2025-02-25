@@ -14,7 +14,7 @@ Thanks for checking out the wiki - make it a great day!
 ## Limitations
 The following limitations are imposed if you choose to install the SpotifyPlus Card.
 
-* A Spotify Premium level membership is required in order to fully control the Spotify Player (e.g. pause, resume, volume changes, etc) as well as retrieve player queue info.  
+* A Spotify Premium level membership is recommended in order to fully control the Spotify Player (e.g. pause, resume, volume changes, etc) as well as retrieve player queue info.
 
 * A Spotify Free level membership comes with limitations when controlling the Spotify Player.  How severe the limitations are depends on if you have configured the SpotifyPlus Integration [Spotify Web Player Authentication Credentials](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Device-Configuration-Options#spotify-web-player-authentication-setup).  
 
