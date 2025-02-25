@@ -9,12 +9,23 @@ The following requirements must be met prior to installing the SpotifyPlus Card.
 ## Limitations
 The following limitations are imposed if you choose to install the SpotifyPlus Card.
 
-* A Spotify Premium level membership is required in order to control the Spotify Player (e.g. pause, resume, volume changes, etc) as well as retrieve player queue info.  
+* A Spotify Premium level membership is required in order to fully control the Spotify Player (e.g. pause, resume, volume changes, etc) as well as retrieve player queue info.  
 
-  A Spotify Free level membership will work fine if you want to retrieve data, display device details, set / reset / check favorites, etc.  Any changes to the Spotify Player must be made using a Spotify client (e.g. mobile, desktop, etc).
+* A Spotify Free level membership comes with limitations when controlling the Spotify Player.  How severe the limitations are depends on if you have configured the SpotifyPlus Integration [Spotify Web Player Authentication Credentials](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Device-Configuration-Options#spotify-web-player-authentication-setup).  
 
-* Limited control of Chromecast devices.  Chromecast devices are currently not fully supported by the SpotifyPlus integration. You can perform player functions (e.g. pause, resume, next track, etc) if the device is the currently active player, but you can’t wake up a device or initiate play of tracks / context.
+  Limitations if the Spotify Web Player Authentication Credentials is configured:
+  - The Seek, Previous Track, and Shuffle media controls are disabled.
+  - The Repeat media control is limited to context or off values (no single track repeat).
+  - Items cannot be added to the Player Queue.
+  - Player Queue cannot be displayed.
+  - Can start play of tracks / context items (e.g. playlists, albums, artists, etc).
 
+  Limitations if the Spotify Web Player Authentication Credentials is NOT configured:
+  - You must basically control play from a Spotify Application (e.g. mobile, desktop, web).
+  - All player media controls are disabled: Pause, Resume, Next Track, Previous Track, Shuffle, Repeat, Volume up / down / mute.
+  - Items cannot be added to the Player Queue.
+  - Player Queue cannot be displayed.
+  - Cannot start play of tracks / context items (e.g. playlists, albums, artists, etc).  
 
 ## How To Install
 The easiest way to install the card is via the Home Assistant Community Store (or HACS for short).  Check out the [HACS Install Documentation](https://hacs.xyz/docs/use/) page for more information on how to install HACS in your Home Assistant environment.
