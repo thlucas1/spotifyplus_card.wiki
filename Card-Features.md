@@ -135,12 +135,12 @@ Click any of the actions icons (e.g. `...`) to display more action items for the
 #### Player Queue Information - Tracks (Masonry Format)
 <img src="images/ui/masonry/player_queue_info_tracks.png?v01_20241030">   
 
-Queue information details include the queue position, title, and artist name.  You can also click the icon image preceding the title, which will play the selected item.  __Note that this will reset the queue to just the selected item!__
+Queue information details include the queue position, title, and artist name.  You can also click the icon image preceding the title, which will play the selected item.  
 
 #### Player Queue Information - Podcasts (Masonry Format)
 <img src="images/ui/masonry/player_queue_info_podcasts.png?v01_20241030">   
 
-Queue information details include the queue position, title, and show name.  You can also click the icon image preceding the title, which will play the selected item.  __Note that this will reset the queue to just the selected item!__
+Queue information details include the queue position, title, and show name.  You can also click the icon image preceding the title, which will play the selected item.  
 
 > [!CAUTION]
 > This feature is not available without a Spotify Premium membership.  A `Forbidden` error will be returned if not a premium user.
