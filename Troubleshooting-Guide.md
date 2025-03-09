@@ -49,7 +49,7 @@ It also means other endpoints that retrieve data for Spotify Algorithmic playlis
 Unfortunately, this is out of my control as the Spotify developers just decided to make the change to their API without prior notice, and my (and many other) complaints fall on deaf ears.  Let's just say I lost a LOT of respect for the Spotify platform after over the past few days after realizing what they did and their lack of communication!
 
 ### How do I fix it?
-Try enabling the [Spotify Web Player Authentication Setup](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Device-Configuration-Options#spotify-web-player-authentication-setup) in the SpotifyPlus Integration configuration.  This will cause the integration to utilize the Spotify Web Player elevated access token for the functionality in question.
+Try configuring the [Spotify Web Player Cookie Credentials](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Device-Configuration-Options#spotify-web-player-cookie-credentials-sp_dc-sp_key) in the SpotifyPlus Integration configuration options.  This will cause the integration to utilize the Spotify Web Player elevated access token for the functionality in question.
 
 You can also make your voice and opinion heard by posting a reply on the [Spotify Community Forum](https://community.spotify.com/t5/Spotify-for-Developers/Changes-to-Web-API/td-p/6540414).  Let them know that this change is not acceptable and how disappointed you are.  Please be respectful in the process; scream and shout with your internal voice if you have to (like I did).  
 
