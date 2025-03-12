@@ -21,6 +21,7 @@ Use the following index to get to where you want to be.
 * [Player Section Options](#player-section-options)
 
   * [Player Section General Status Options](#player-section-general-status-options)
+    * [`playerMinimizeOnIdle`](#playerminimizeonidle)
     * [`playerBackgroundImageSize`](#playerbackgroundimagesize)
 
   * [Player Section Header Status Options](#player-section-header-status-options)
@@ -162,6 +163,7 @@ Use the following index to get to where you want to be.
   * [`customImageUrls`](#customimageurls)
     * [`default`](#customimageurls---default)
     * [`playerBackground`](#customimageurls---playerbackground)
+    * [`playerIdleBackground`](#customimageurls---playeridlebackground)
     * [`playerOffBackground`](#customimageurls---playeroffbackground)
 
 * [Theming Card Configuration Options](#theming-card-configuration-options)
@@ -314,9 +316,11 @@ Height of the card, as expressed in 'rem' units.
 - required: false
 - default: 35.15
 
-The numeric (rem units) format is good for Masonry dashboard types, where the card must be positioned alongside other cards in the space.
+The numeric (rem units) format is good for Masonry dashboard types, where the card must be positioned alongside other cards in the space.  
 
 A value of "fill" can also be used to utilize 100% of the available vertical space.  This is good for Panel dashboard types, where you want the whole space filled up with the card contents.
+
+The card will always maintain a minimum height value of at least 15rem, so that header / footer areas are displayed.
 
 _YAML Example_  
 Renders the card with a height of 40.5rem units.
@@ -376,6 +380,19 @@ Image covers the entire background, stretching to fill available space.
 ```
 playerBackgroundImageSize: cover
 ```  
+
+### `playerMinimizeOnIdle`
+True to minimize player card height when player state goes to idle (or off) AND card height is not set to `fill`; otherwise, False to use specified card `height` value.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerMinimizeOnIdle: true
+```  
+
 
 ### Player Section Header Status Options
 
@@ -2500,13 +2517,28 @@ The following special `customImageUrls` titles are also available:
   _How it Looks_  
   <img src="images/ui/masonry/player_customimages_background_static.png?v01_20241024">   
 
+- #### `customImageUrls - playerIdleBackground`
+  Specifies the Player section background image to use when the player state is idle.  
+  
+  You can also specify a value of `none` to display no image.  By default (if url is not supplied), the Spotify logo is displayed when the player is idle (or off).
+
+  _YAML Example_  
+  ```
+  customImageUrls:
+    playerIdleBackground: /local/images/spotifyplus_card_customimages/playerOffBackground.jpg
+  ```  
+  ```
+  customImageUrls:
+    playerIdleBackground: none
+  ```  
+
 - #### `customImageUrls - playerOffBackground`
   Specifies the Player section background image to use when the player is powered off.
 
   _YAML Example_  
   ```
   customImageUrls:
-    playerOffBackground: /local/images/spotifyplus_card_customimages/playerOffBackground.jpg
+    playerOffBackground: /local/images/spotifyplus_card_customimages/playerIdleBackground.jpg
   ```  
   _How it Looks_  
   <img src="images/ui/masonry/player_customimages_state_off.png?v01_20241024">   
