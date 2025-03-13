@@ -192,7 +192,7 @@ These options control the overall look and feel of the card.
 
 ### How it Looks
 
-<img src="images/config/editor_general.png?v01_20241021">
+<img src="images/config/editor_general.png?v01_20250313">
 
 ### `sections`
 Controls which sections of the card will be visible.  Values are case-sensitive.
@@ -359,7 +359,7 @@ These options control the look and feel of the Player section of the card.  This
 The following document the options for the General Status area of the Player section.  
 
 ### How it Looks
-<img src="images/config/editor_player_general.png?v01_20241223">
+<img src="images/config/editor_player_general.png?v01_20250313">
 
 ### `playerBackgroundImageSize`
 Size of the player background image.
@@ -632,7 +632,7 @@ The following document the options for the Volume Controls area of the Player se
 
 ### How it Looks
 
-<img src="images/config/editor_player_volume.png?v01_20241210">
+<img src="images/config/editor_player_volume.png?v01_20250313">
 
 ### `playerControlsBackgroundColor`
 Color value for the Player controls area background gradient, in #HHRRGGBB format.  
@@ -716,7 +716,7 @@ These options control the look and feel of the Devices section of the card.
 
 ### How it Looks
 
-<img src="images/config/editor_devices.png?v01_20241024">
+<img src="images/config/editor_devices.png?v01_20250313">
 
 ### `deviceBrowserTitle`
 Title displayed at the top of the section.
@@ -1455,7 +1455,7 @@ These options control the look and feel of the Playlist Favorites section of the
 
 ### How it Looks
 
-<img src="images/config/editor_playlists.png?v01_20241210">
+<img src="images/config/editor_playlists.png?v01_20250313">
 
 ### `playlistFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1582,7 +1582,7 @@ These options control the look and feel of the Album Favorites section of the ca
 
 ### How it Looks
 
-<img src="images/config/editor_albums.png?v01_20241210">
+<img src="images/config/editor_albums.png?v01_20250313">
 
 ### `albumFavBrowserTitle`
 Title displayed at the top of the section.
@@ -1709,7 +1709,7 @@ These options control the look and feel of the Artist Favorites section of the c
 
 ### How it Looks
 
-<img src="images/config/editor_artists.png?v01_20241210">
+<img src="images/config/editor_artists.png?v01_20250313">
 
 ### `artistFavBrowserTitle`
 Title displayed at the top of the section.
@@ -2288,7 +2288,7 @@ These options control the look and feel of the Search Favorites section of the c
 
 ### How it Looks
 
-<img src="images/config/editor_search.png?v01_20241024">
+<img src="images/config/editor_search.png?v01_20250313">
 
 ### `searchMediaBrowserTitle`
 Title displayed at the top of the section.
