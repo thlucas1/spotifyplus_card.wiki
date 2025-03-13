@@ -817,7 +817,7 @@ deviceBrowserItemsHideSubTitle: true
 ### `deviceBrowserItemsShowHiddenDevices`
 Show SpotifyPlus configured hidden devices in Device browser.
 
-If true, the SpotifyPlus configuration option to hide specified device names in the media source list is ignored and ALL known devices are listed.
+If true, the SpotifyPlus configuration option to hide specified device names and id's in the media source list is ignored and ALL known devices are listed.
 
 - type: boolean
 - required: false
