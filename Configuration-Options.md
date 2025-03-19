@@ -2473,7 +2473,7 @@ Some things to keep in mind when adding entries:
 - you can use "local" references for the imageUrl; any spaces in the filename are replaced with "%20".
 - you can use home assistant brands for the imageUrl; "logo.png" reference is replaced with "icon.png".
 - the "default" imageUrl title is used to supply an imageUrl for items that do not have an image.
-- I would suggest creating a special directory under the HA configuration directory `www` folder for these custom images - e.g. `<configuration directory/www/images/spotifyplus_card_customimages`.  The images in this location can then be easily referenced using the `/local/images/spotifyplus_card_customimages/filename.jpg` syntax in the configuration editor.
+- I would suggest creating a special directory under the HA configuration directory `www` folder for these custom images - e.g. `<config>/www/spotifyplus/customimages`.  The images in this location can then be easily referenced using the `/local/spotifyplus/customimages/filename.jpg` syntax in the configuration editor.
 
 The value array is comprised of `title:value` sub-items:
 - `title` is the media title to match on, or one of the special title values (see below).  Any special characters in the title are removed before comparison.  For example, if the media title is `LiGhT rAiLs *ੈ✩‧₊˚` you would specify `LiGhT rAiLs` for the title value.  
@@ -2482,13 +2482,13 @@ The value array is comprised of `title:value` sub-items:
 
 _YAML Example_  
 Provide custom images for the following media titles:
-- "My Private Playlist" - image in the Home Assistant config www folder location (e.g. `/config/www/images/spotifyplus_card_customimages/my_private_playlist.png`).
+- "My Private Playlist" - image in the Home Assistant config www folder location (e.g. `/config/www/spotifyplus/customimages/my_private_playlist.png`).
 - "Daily Mix 1" - uses Home Assistant Brands repository image for SpotifyPlus (e.g. Spotify logo).
 - "Daily Mix 2" - uses an external CDN url to the image (e.g. `https://i.scdn.co/image/ab67616d0000b2734bfd0e91bf806bc73d736cfd`).
 
 ```
 customImageUrls:
-  My Private Playlist: /local/images/spotifyplus_card_customimages/logo_spotify.png
+  My Private Playlist: /local/spotifyplus/customimages/logo_spotify.png
   Daily Mix 1: https://brands.home-assistant.io/spotifyplus/icon.png
   Daily Mix 2: https://i.scdn.co/image/ab67616d0000b2734bfd0e91bf806bc73d736cfd
 ```  
@@ -2501,7 +2501,7 @@ The following special `customImageUrls` titles are also available:
   _YAML Example_  
   ```
   customImageUrls:
-    default: /local/images/spotifyplus_card_customimages/default.png
+    default: /local/spotifyplus/customimages/default.png
   ```  
   _How it Looks_  
   <img src="images/ui/masonry/medialist_image_default.png?v01_20241025">   
@@ -2512,7 +2512,7 @@ The following special `customImageUrls` titles are also available:
   _YAML Example_  
   ```
   customImageUrls:
-    playerBackground: /local/images/spotifyplus_card_customimages/playerBackground.jpg
+    playerBackground: /local/spotifyplus/customimages/playerBackground.jpg
   ```  
   _How it Looks_  
   <img src="images/ui/masonry/player_customimages_background_static.png?v01_20241024">   
@@ -2525,7 +2525,7 @@ The following special `customImageUrls` titles are also available:
   _YAML Example_  
   ```
   customImageUrls:
-    playerIdleBackground: /local/images/spotifyplus_card_customimages/playerOffBackground.jpg
+    playerIdleBackground: /local/spotifyplus/customimages/playerOffBackground.jpg
   ```  
   ```
   customImageUrls:
@@ -2538,7 +2538,7 @@ The following special `customImageUrls` titles are also available:
   _YAML Example_  
   ```
   customImageUrls:
-    playerOffBackground: /local/images/spotifyplus_card_customimages/playerIdleBackground.jpg
+    playerOffBackground: /local/spotifyplus/customimages/playerIdleBackground.jpg
   ```  
   _How it Looks_  
   <img src="images/ui/masonry/player_customimages_state_off.png?v01_20241024">   
