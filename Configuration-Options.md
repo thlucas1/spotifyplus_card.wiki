@@ -10,6 +10,7 @@ Use the following index to get to where you want to be.
 * [Pick a Card](#card-picker)
 
 * [General Options](#general-options)
+  * [`cardUniqueId`](#carduniqueid)
   * [`sections`](#sections)
   * [`entity_id`](#entity_id)
   * [`title`](#title)
