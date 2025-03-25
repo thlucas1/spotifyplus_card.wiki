@@ -194,6 +194,23 @@ These options control the overall look and feel of the card.
 
 <img src="images/config/editor_general.png?v01_20250313">
 
+### `cardUniqueId`
+Contains the unique ID of the card.
+
+This value is used to find the specific card entry in a lovelace storage file, so that it can be updated programatically (no editor) if need be.  
+
+> [!CAUTION]
+> You must ensure that no two values are alike amongst SpotifyPlus cards that are defined on the same dashboard!  Failure to do so will result in cards being overlaid during editor-less configuration option changes.
+
+- type: string array
+- required: true
+- default: `<uuid value>`
+
+_YAML Example_  
+```
+cardUniqueId: 1de2a826-b92b-4528-9b37-a5654ab5abe8
+```
+
 ### `sections`
 Controls which sections of the card will be visible.  Values are case-sensitive.
 
