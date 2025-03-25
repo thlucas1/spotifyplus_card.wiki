@@ -195,14 +195,14 @@ These options control the overall look and feel of the card.
 <img src="images/config/editor_general.png?v01_20250313">
 
 ### `cardUniqueId`
-Contains the unique ID of the card.
+Contains the unique ID of the card; this value is used to find the specific card entry in a lovelace storage file, so that it can be updated programatically (no editor) if need be.  
 
-This value is used to find the specific card entry in a lovelace storage file, so that it can be updated programatically (no editor) if need be.  
+As of v1.0.44, any new card instances created via the card picker will generate a UUID value for this option; card instances created prior to v1.0.44 must have a value manually assigned.  The value can be any type of string (a UUID format is suggested), but it HAS to be unique!
 
 > [!CAUTION]
-> You must ensure that no two values are alike amongst SpotifyPlus cards that are defined on the same dashboard!  Failure to do so will result in cards being overlaid during editor-less configuration option changes.
+> You must ensure that no two values are alike amongst card instances that are defined on the same dashboard!  Failure to do so will result in cards being overlaid during editor-less configuration option changes.
 
-- type: string array
+- type: string
 - required: true
 - default: `<uuid value>`
 
