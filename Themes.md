@@ -108,8 +108,8 @@ Use the following index to locate the specific card section you would like to th
 | `playerHeaderTitle2FontSize` | `spc-player-header-title2-font-size` | Player header title 2 text font-size (default `1.15rem`). |
 | `playerHeaderTitle3Color` | `spc-player-header-title3-color` | Player header title 3 text color (default `#ffffff`). |
 | `playerHeaderTitle3FontSize` | `spc-player-header-title3-font-size` | Player header title 3 text font-size (default `1.0rem`). |
-| `playerIdleTitleColor` | `spc-player-idle-title-color` | Player idle title text color (default `#ffffff`). |
-| `playerIdleTitleFontSize` | `spc-player-idle-title-font-size` | Player idle title text font-size (default `1.0rem`). |
+| `playerMinimizedTitleColor` | `spc-player-minimized-title-color` | Player minimized title text color (default `#ffffff`). |
+| `playerMinimizedTitleFontSize` | `spc-player-minimized-title-font-size` | Player minimized title text font-size (default `1.0rem`). |
 | `playerProgressLabelColor` | `spc-player-progress-label-color` | Color of the player progress text labels (default `#ffffff`). |
 | `playerProgressSliderColor` | `spc-player-progress-slider-color` | Color of the player progress slider bar (default `#2196F3`). |
 | `playerVolumeLabelColor` | `spc-player-volume-label-color` | Color of the player volume text labels (default `#ffffff`). |
