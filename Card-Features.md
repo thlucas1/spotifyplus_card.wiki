@@ -154,6 +154,13 @@ Custom images can be specified for the player background image when the player i
 - [`customImageUrls - playerOffBackground`](./Configuration-Options#customimageurls---playeroffbackground) configuration option specifies the Player section background image to use when the player is powered off.  
   <img src="images/ui/masonry/player_customimages_state_off.png?v01_20241116">   
 
+#### Player Section Minimized On Idle (Masonry Format)
+The player can automatically minimize itself when it is turned off (e.g. `state=off`) or when it is not playing anything (e.g. `state=idle`).  
+
+The [`playerMinimizeOnIdle`](./Configuration-Options#playerminimizeonidle) configuration option controls this behavior.  Custom images can be specified for the player background image when the player is minimized as well.  Please refer to the [`customImageUrls`](./Configuration-Options#customimageurls) configuration options for more details.
+
+  <img src="images/ui/masonry/player_minimized_off_idle.png?v01_20250326">   
+
 
 ## Devices Section
 
