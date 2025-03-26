@@ -100,6 +100,7 @@ Use the following index to locate the specific card section you would like to th
 | `playerBackgroundImageSize` | `spc-player-background-size` | Size of the player background image; default value is `100% 100%`.  Other possible values: `contain`, `cover`. |
 | `playerControlsColor` | `spc-player-controls-color` | Color of the player media control labels (default `#ffffff`). |
 | `playerControlsIconColor` | `spc-player-controls-icon-color` | Color of the player media control icons (default `#ffffff`). |
+| `playerControlsIconSize` | `spc-player-controls-icon-size` | Size of the player media control icons (default `2.0rem`). |
 | `playerControlsIconToggleColor` | `spc-player-controls-icon-toggle-color` | Color of the player media control icons when they are toggled (default `#2196F3`). |
 | `playerHeaderTitle1Color` | `spc-player-header-title1-color` | Player header title 1 text color (default `#ffffff`). |
 | `playerHeaderTitle1FontSize` | `spc-player-header-title1-font-size` | Player header title 1 text font-size (default `1.0rem`). |

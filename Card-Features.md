@@ -240,9 +240,11 @@ Track Actions available:
   - Search Playlists for Track
   - Search for Track Radio
   - Add Track to Play Queue
-  - Copy Track URI to Clipboard
+  - Play All Track Favorites
+  - Add Track to User Presets
   - Copy Track Preset Info to Clipboard
   - Copy Track Preset JSON to Clipboard
+  - Copy Track URI to Clipboard
 
 Album Actions available:
 - click icon that preceeds Album name to view Spotify details web-page.
@@ -250,9 +252,10 @@ Album Actions available:
 - click actions icon (e.g. `...`) to display more action items.
   - Show Album Tracks
   - Search for Album Radio
-  - Copy Album URI to Clipboard
+  - Add Album to User Presets
   - Copy Album Preset Info to Clipboard
   - Copy Album Preset JSON to Clipboard
+  - Copy Album URI to Clipboard
 
 Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
@@ -267,9 +270,10 @@ Artist Actions available:
   - Show Artist Albums Singles
   - Show Artist Albums AppearsOn
   - Show Artist Related Artists
-  - Copy Artist URI to Clipboard
+  - Add Artist to User Presets
   - Copy Artist Preset Info to Clipboard
   - Copy Artist Preset JSON to Clipboard
+  - Copy Artist URI to Clipboard
 
 Information details displayed include the following:
 
@@ -312,7 +316,9 @@ Check out the [userPresets Track Recommendation](./Configuration-Options#userpre
 #### Actions / Information Details - User Preset (Masonry Format)
 <img src="images/ui/masonry/userpresets_actions.png?v01_20241116">   
 
-There are currently no actions available for this section.
+Playlist Actions available:
+- click actions icon (e.g. `...`) to display more action items.
+  - Remove User Preset Item
 
 Information details displayed include the following:
 
@@ -358,9 +364,10 @@ Playlist Actions available:
 - click actions icon (e.g. `...`) to display more action items.
   - Recover Playlist via Spotify Web UI
   - Delete (unfollow) Playlist
-  - Copy Playlist URI to Clipboard
+  - Add Playlist to User Presets
   - Copy Playlist Preset Info to Clipboard
   - Copy Playlist Preset JSON to Clipboard
+  - Copy Playlist URI to Clipboard
 
 Information details displayed include the following:
 
@@ -405,9 +412,10 @@ Album Actions available:
 - click actions icon (e.g. `...`) to display more action items.
   - Show Album Tracks
   - Search for Album Radio
-  - Copy Album URI to Clipboard
+  - Add Album to User Presets
   - Copy Album Preset Info to Clipboard
   - Copy Album Preset JSON to Clipboard
+  - Copy Album URI to Clipboard
 
 Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
@@ -422,9 +430,10 @@ Artist Actions available:
   - Show Artist Albums Singles
   - Show Artist Albums AppearsOn
   - Show Artist Related Artists
-  - Copy Artist URI to Clipboard
+  - Add Artist to User Presets
   - Copy Artist Preset Info to Clipboard
   - Copy Artist Preset JSON to Clipboard
+  - Copy Artist URI to Clipboard
 
 Information details displayed include the following:
 
@@ -471,9 +480,10 @@ Artist Actions available:
   - Show Artist Albums Singles
   - Show Artist Albums AppearsOn
   - Show Artist Related Artists
-  - Copy Artist URI to Clipboard
+  - Add Artist to User Presets
   - Copy Artist Preset Info to Clipboard
   - Copy Artist Preset JSON to Clipboard
+  - Copy Artist URI to Clipboard
 
 Information details displayed include the following:
 
@@ -515,9 +525,10 @@ Track Actions available:
   - Search Playlists for Track
   - Search for Track Radio
   - Add Track to Play Queue
-  - Copy Track URI to Clipboard
+  - Add Track to User Presets
   - Copy Track Preset Info to Clipboard
   - Copy Track Preset JSON to Clipboard
+  - Copy Track URI to Clipboard
 
 Album Actions available:
 - click icon that preceeds Album name to view Spotify details web-page.
@@ -525,8 +536,9 @@ Album Actions available:
 - click actions icon (e.g. `...`) to display more action items.
   - Show Album Tracks
   - Search for Album Radio
-  - Copy Album URI to Clipboard
+  - Add Album to User Presets
   - Copy Album Preset JSON to Clipboard
+  - Copy Album URI to Clipboard
 
 Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
@@ -541,9 +553,10 @@ Artist Actions available:
   - Show Artist Albums Singles
   - Show Artist Albums AppearsOn
   - Show Artist Related Artists
-  - Copy Artist URI to Clipboard
+  - Add Artist to User Presets
   - Copy Artist Preset Info to Clipboard
   - Copy Artist Preset JSON to Clipboard
+  - Copy Artist URI to Clipboard
 
 Information details displayed include the following:
 
@@ -584,8 +597,10 @@ Audiobook Actions available:
 - click actions icon (e.g. `...`) to display more action items.
   - Other Audiobooks by the same Author
   - Other Audiobooks by the same Narrator
-  - Copy Audiobook URI to Clipboard
+  - Add Audiobook to User Presets
+  - Copy Audiobook Preset Info to Clipboard
   - Copy Audiobook Preset JSON to Clipboard
+  - Copy Audiobook URI to Clipboard
 
 Information details displayed include the following:
 
@@ -629,9 +644,10 @@ Show Actions available:
 - click heart icon following Show name to add / remove Spotify Show Favorite.
 - click actions icon (e.g. `...`) to display more action items.
   - Search for Show Episodes
-  - Copy Show URI to Clipboard
+  - Add Show to User Presets
   - Copy Show Preset Info to Clipboard
   - Copy Show Preset JSON to Clipboard
+  - Copy Show URI to Clipboard
 
 Information details displayed include the following:
 
@@ -672,18 +688,20 @@ Episode Actions available:
 - click icon that preceeds Episode name to view Spotify details web-page.
 - click heart icon following Episode name to add / remove Spotify Episode Favorite.
 - click actions icon (e.g. `...`) to display more action items.
-  - Copy Episode URI to Clipboard
+  - Add Episode to User Presets
   - Copy Episode Preset Info to Clipboard
   - Copy Episode Preset JSON to Clipboard
+  - Copy Episode URI to Clipboard
 
 Show Actions available:
 - click icon that preceeds Show name to view Spotify details web-page.
 - click heart icon following Show name to add / remove Spotify Episode Favorite.
 - click actions icon (e.g. `...`) to display more action items.
   - Search for Show Episodes
-  - Copy Show URI to Clipboard
+  - Add Show to User Presets
   - Copy Show Preset Info to Clipboard
   - Copy Show Preset JSON to Clipboard
+  - Copy Show URI to Clipboard
 
 Information details displayed include the following:
 
