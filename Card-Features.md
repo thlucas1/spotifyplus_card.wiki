@@ -159,6 +159,8 @@ The player can automatically minimize itself when it is turned off (e.g. `state=
 
 The [`playerMinimizeOnIdle`](./Configuration-Options#playerminimizeonidle) configuration option controls this behavior.  Custom images can be specified for the player background image when the player is minimized as well.  Please refer to the [`customImageUrls`](./Configuration-Options#customimageurls) configuration options for more details.
 
+[Theming options](./Themes#theme-file-variables) can also be used to control the font-size and color of the title text, as well as the size of the control icons.
+
   <img src="images/ui/masonry/player_minimized_off_idle.png?v01_20250326">   
 
 
