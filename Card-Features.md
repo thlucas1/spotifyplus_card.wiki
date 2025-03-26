@@ -148,18 +148,18 @@ Queue information details include the queue position, title, and show name.  You
 #### Player Section Custom Images (Masonry Format)
 Custom images can be specified for the player background image when the player is in various states.  Please refer to the [`customImageUrls`](./Configuration-Options#customimageurls) configuration options for more details.
 
-- [`customImageUrls - playerBackground`](./Configuration-Options#customimageurls---playerbackground) configuration option specifies the Player section background image to use when the player is powered on.  This will override the entity_picture attribute of the media player; the background image will remain constant, and will not change as track / episodes change.
+- [`customImageUrls - playerBackground`](./Configuration-Options#customimageurls---playerbackground) configuration option specifies the Player section background image to use when the player is powered on.  This will override the entity_picture attribute of the media player; the background image will remain constant, and will not change as track / episodes change.  
   <img src="images/ui/masonry/player_customimages_background_static.png?v01_20241116">   
 
 - [`customImageUrls - playerOffBackground`](./Configuration-Options#customimageurls---playeroffbackground) configuration option specifies the Player section background image to use when the player is powered off.  
-  <img src="images/ui/masonry/player_customimages_state_off.png?v01_20241116">   
+<img src="images/ui/masonry/player_customimages_state_off.png?v01_20241116">   
 
 #### Player Section Minimized On Idle (Masonry Format)
 The player can automatically minimize itself when it is turned off (e.g. `state=off`) or when it is not playing anything (e.g. `state=idle`).  
 
 The [`playerMinimizeOnIdle`](./Configuration-Options#playerminimizeonidle) configuration option controls this behavior.  Custom images can be specified for the player background image when the player is minimized as well.  Please refer to the [`customImageUrls`](./Configuration-Options#customimageurls) configuration options for more details.
 
-[Theming options](./Themes#theme-file-variables) can also be used to control the font-size and color of the title text, as well as the size of the control icons.
+[Theming options](./Themes#theme-variables---player-section) can also be used to control the font-size and color of the title text, as well as the size of the control icons.  
 
   <img src="images/ui/masonry/player_minimized_off_idle.png?v01_20250326">   
 
