@@ -162,6 +162,8 @@ The [`playerMinimizeOnIdle`](./Configuration-Options#playerminimizeonidle) confi
 [Theming options](./Themes#theme-variables---player-section) can also be used to control the font-size and color of the title text, as well as the size of the control icons.  
   <img src="images/ui/masonry/player_minimized_off_idle.png?v01_20250326">   
 
+All of the above backgrounds were downloaded from [pixabay.com](https://pixabay.com).
+- [rustic sign](https://pixabay.com/illustrations/ai-generated-rustic-sign-metal-sign-9150499/)
 
 ## Devices Section
 
