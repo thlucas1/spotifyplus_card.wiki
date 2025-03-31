@@ -163,7 +163,17 @@ The [`playerMinimizeOnIdle`](./Configuration-Options#playerminimizeonidle) confi
   <img src="images/ui/masonry/player_minimized_off_idle.png?v01_20250326">   
 
 All of the above backgrounds were downloaded from [pixabay.com](https://pixabay.com).
-- [rustic sign](https://pixabay.com/illustrations/ai-generated-rustic-sign-metal-sign-9150499/)
+- [clef-grades-love-heart-music](https://pixabay.com/illustrations/clef-grades-love-heart-music-593912/)
+- [background-scrapbooking-paper-music](https://pixabay.com/illustrations/background-scrapbooking-paper-music-1986035/)
+- [wave-metallic-abstract-blue](https://pixabay.com/illustrations/wave-metallic-abstract-blue-7875632/)
+- [ai-generated-texture-rust-pattern](https://pixabay.com/illustrations/ai-generated-texture-rust-pattern-9124388/)
+- [purple-metallic-apple-fruit-smoke](https://pixabay.com/illustrations/purple-metallic-apple-fruit-smoke-9458066/)
+- [metal-black-design-background](https://pixabay.com/illustrations/metal-black-design-background-1100746/)
+- [scratched-metal-brushed-texture](https://pixabay.com/illustrations/scratched-metal-brushed-texture-934483/)
+- [texture-metal-grey-blue-background](https://pixabay.com/illustrations/texture-metal-grey-blue-background-990115/)
+- [texture-background-gray](https://pixabay.com/illustrations/texture-background-gray-1306790/)
+
+- [ai-generated-rustic-sign-metal-sign](https://pixabay.com/illustrations/ai-generated-rustic-sign-metal-sign-9150499/)
 
 ## Devices Section
 
