@@ -172,7 +172,6 @@ All of the above backgrounds were downloaded from [pixabay.com](https://pixabay.
 - [scratched-metal-brushed-texture](https://pixabay.com/illustrations/scratched-metal-brushed-texture-934483/)
 - [texture-metal-grey-blue-background](https://pixabay.com/illustrations/texture-metal-grey-blue-background-990115/)
 - [texture-background-gray](https://pixabay.com/illustrations/texture-background-gray-1306790/)
-
 - [ai-generated-rustic-sign-metal-sign](https://pixabay.com/illustrations/ai-generated-rustic-sign-metal-sign-9150499/)
 
 ## Devices Section
