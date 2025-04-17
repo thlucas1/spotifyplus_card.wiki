@@ -77,9 +77,11 @@ Use the following index to locate the specific card section you would like to th
 
 | Config Option | Theme File Variable | Description  
 | :------------ | :------------------ | :----------  
-| n/a | `spc-card-footer-background-color` | Card footer area background color; default value is vibrant color, which is set based upon cover art colors. |
-| n/a | `spc-card-footer-background-image` | Card footer area background image; default value is a gradient, which provides good contrast. |
-| n/a | `spc-card-footer-color` | Card footer icon foreground color; default value is `inherit`, which is card foreground color value. |
+| `footerBackgroundColor` | `spc-footer-background-color` | Card footer area background color; default value is vibrant color, which is set based upon cover art colors. |
+| `footerBackgroundImage` | `spc-footer-background-image` | Card footer area background image; default value is a gradient, which provides good contrast. |
+| `footerIconSize` | `spc-footer-icon-size` | Size of the card footer area icons (default `1.75rem`) |
+| `footerIconColor` | `spc-footer-icon-color` | Card footer area icons color (default `inherit`) |
+| `footerIconColorSelected` | `spc-footer-icon-color-selected` | Card footer area selected icon color (default `--dark-primary-color`) |
 
 ### Theme Variables - Media Browser Sections
 
@@ -87,9 +89,9 @@ Use the following index to locate the specific card section you would like to th
 | :------------ | :------------------ | :---------- |
 | `mediaBrowserSectionTitleFontSize` | `spc-media-browser-section-title-font-size`| Media browser section title text font-size (default `1.0rem`).|
 | `mediaBrowserSectionSubTitleFontSize` | `spc-media-browser-section-subtitle-font-size` | Media browser section sub-title text font-size (default `0.85rem`).|
-|  `mediaBrowserItemsSvgIconColor` |`spc-media-browser-items-svgicon-color`| Media browser svg icon items color (default `#ffffff`).|
-|  `mediaBrowserItemsColor` |`spc-media-browser-items-color`| Media browser items title and sub-title text colors (default `#ffffff`).|
-|  `mediaBrowserItemsListColor` |`spc-media-browser-items-list-color`| Media browser items title and sub-title text colors when list is configured for non-icon format (default `#2196F3`).|
+| `mediaBrowserItemsSvgIconColor` |`spc-media-browser-items-svgicon-color`| Media browser svg icon items color (default `#ffffff`).|
+| `mediaBrowserItemsColor` |`spc-media-browser-items-color`| Media browser items title and sub-title text colors (default `#ffffff`).|
+| `mediaBrowserItemsListColor` |`spc-media-browser-items-list-color`| Media browser items title and sub-title text colors when list is configured for non-icon format (default `#2196F3`).|
 | `mediaBrowserItemsTitleFontSize` | `spc-media-browser-items-title-font-size` | Media browser items title text font-size (default `0.8rem`).|
 | `mediaBrowserItemsSubTitleFontSize` | `spc-media-browser-items-subtitle-font-size`| Media browser items sub-title text font-size (default `0.8rem`).|
 
