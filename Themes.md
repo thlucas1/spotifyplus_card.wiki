@@ -24,9 +24,6 @@ or change it to an [RGB color code](https://htmlcolorcodes.com/) value:
 ```
 mediaBrowserItemsColor: rgb(255, 87, 51)
 ```
-
-
-
 _How it Looks_
   <img src="images/config/editor_theme_options.png?v01_20250125">   
 
