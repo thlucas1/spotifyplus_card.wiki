@@ -14,9 +14,9 @@ Use the following index to get to where you want to be.
   * [`sections`](#sections)
   * [`entity_id`](#entity_id)
   * [`title`](#title)
-  * [`footerIconSize`](#footericonsize)
   * [`width`](#width)
   * [`height`](#height)
+  * [`sectionDefault`](#sectiondefault)
   * [`touchSupportDisabled`](#touchsupportdisabled)
 
 * [Player Section Options](#player-section-options)
@@ -294,18 +294,6 @@ Renders the following:  `SpotifyPlus Card "Your Name"`
 title: SpotifyPlus Card - "{player.sp_user_display_name}"
 ```  
 
-### `footerIconSize`
-Size of the icons in the Footer area.
-
-- type: string
-- required: false
-- default: '1.75rem'
-
-_YAML Example_  
-```
-footerIconSize: '3.0rem'
-```  
-
 ### `width`
 Width of the card, as expressed in 'rem' units.  
 
@@ -348,6 +336,25 @@ height: 40.5
 Renders the card with a height of 100%.
 ```
 height: fill
+```  
+
+### `sectionDefault`
+Section of the card to display by default; the specified section value must be a valid section identifier name, and the section must be enabled via the `sections` list.
+
+Value is case-sensitive.
+
+- type: string
+- required: false
+- default: `player`
+
+Refer to the [`sections`](#sections) option for available section values.
+
+The `player` section will be used if no section value is specified.
+
+_YAML Example - User Presets Sections_  
+This will display the User Presets section by default.
+```
+sectionDefault: userpresets
 ```  
 
 ### `touchSupportDisabled`
