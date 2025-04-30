@@ -193,7 +193,7 @@ These options control the overall look and feel of the card.
 
 ### How it Looks
 
-<img src="images/config/editor_general.png?v01_20250313">
+<img src="images/config/editor_general.png?v01_20250430">
 
 ### `cardUniqueId`
 Contains the unique ID of the card; this value is used to find the specific card entry in a lovelace storage file, so that it can be updated programatically (no editor) if need be.  
