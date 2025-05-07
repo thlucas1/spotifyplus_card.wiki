@@ -61,6 +61,7 @@ Use the following index to get to where you want to be.
   * [`deviceBrowserItemsHideTitle`](#devicebrowseritemshidetitle)
   * [`deviceBrowserItemsHideSubTitle`](#devicebrowseritemshidesubtitle)
   * [`deviceBrowserItemsShowHiddenDevices`](#devicebrowseritemsshowhiddendevices)
+  * [`deviceControlByName`](#devicecontrolbyname)
 
 * [UserPreset Section Options](#userpreset-section-options)
   * [`userPresetBrowserTitle`](#userpresetbrowsertitle)
@@ -851,6 +852,23 @@ If true, the SpotifyPlus configuration option to hide specified device names and
 _YAML Example_  
 ```
 deviceBrowserItemsShowHiddenDevices: true
+```  
+
+### `deviceControlByName`
+Determines how devices will be resolved by the underlying SpotifyPlus service.
+
+If False (default), the device ID (e.g. `30fbc80e35598f3c242f2120413c943dfd9715fe`) will be passed to the service;
+If True, the device name (e.g. `Office Speaker`) will be passed to the service.
+
+Set this option to true if one or more of your devices register a different device id when awakening from sleep / idle state.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+deviceControlByName: true
 ```  
 
 
