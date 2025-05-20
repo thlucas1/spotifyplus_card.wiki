@@ -96,7 +96,7 @@ Use the following index to locate the specific card section you would like to th
 
 | Config Option | Theme File Variable | Description |
 | :------------ | :------------------ | :---------- |
-| [Custom Image Url `playerOffBackground`](/Configuration-Options/#customimageurls---playeroffbackground) | `spc-player-background-image-off` | Background image to use for the player section background when the player state is off; default value is none.|
+| [Custom Image Url `playerOffBackground`](Configuration-Options/#customimageurls---playeroffbackground) | `spc-player-background-image-off` | Background image to use for the player section background when the player state is off; default value is none.|
 | `playerBackgroundImageSize` | `spc-player-background-size` | Size of the player background image; default value is `100% 100%`.  Other possible values: `contain`, `cover`. |
 | `playerControlsColor` | `spc-player-controls-color` | Color of the player media control labels (default `#ffffff`). |
 | `playerControlsIconColor` | `spc-player-controls-icon-color` | Color of the player media control icons (default `#ffffff`). |
