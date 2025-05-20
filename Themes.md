@@ -31,7 +31,7 @@ _How it Looks_
 ## Theme File Variables
 Theming can be applied using Home Assistant theme file variables.  Any theme changes applied using this method apply to ALL card instances.  You can also use [Card Configuration Options](#card-configuration-options) to apply themes to individual card instances if you wish.
 
-Use the [Theme Variables Index](./Themes#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name.  
+Use the [Theme Variables Index](#theme-variables-index) below to find the section that you want to style.  The index documents both the theme file variable name and the card configuration option name.  
 
 Use the [Theme Files Index](#theme-files-index) below to find popular Home Assistant theme files that can be updated.
 
@@ -96,6 +96,7 @@ Use the following index to locate the specific card section you would like to th
 
 | Config Option | Theme File Variable | Description |
 | :------------ | :------------------ | :---------- |
+| [Custom Image Url `playerOffBackground`](./Configuration-Options/#customimageurls---playeroffbackground) | `spc-player-background-image-off` | Background image to use for the player section background when the player state is off; default value is none.|
 | `playerBackgroundImageSize` | `spc-player-background-size` | Size of the player background image; default value is `100% 100%`.  Other possible values: `contain`, `cover`. |
 | `playerControlsColor` | `spc-player-controls-color` | Color of the player media control labels (default `#ffffff`). |
 | `playerControlsIconColor` | `spc-player-controls-icon-color` | Color of the player media control icons (default `#ffffff`). |
@@ -156,6 +157,9 @@ The following are provided for popular user-defined themes.  Just add the conten
       spc-player-controls-color: white
       spc-player-controls-icon-color: white
       spc-player-controls-icon-toggle-color: rgb(33, 150, 243)
+      spc-player-background-image-off: url(/local/spotifyplus/customimages/playerOffIdleBackground04.png)
+      spc-player-background-image-idle: url(/local/spotifyplus/customimages/playerOffIdleBackground05.png)
+      spc-player-background-image: url(/local/spotifyplus/customimages/playerOffIdleBackground06.png)
 #
     dark:
       # -------------------------------------------------------------------------------
@@ -185,4 +189,7 @@ The following are provided for popular user-defined themes.  Just add the conten
       spc-player-controls-color: white
       spc-player-controls-icon-color: white
       spc-player-controls-icon-toggle-color: rgb(33, 150, 243)
+      spc-player-background-image-off: url(/local/spotifyplus/customimages/playerOffIdleBackground07.png)
+      spc-player-background-image-idle: url(/local/spotifyplus/customimages/playerOffIdleBackground08.png)
+      spc-player-background-image: url(/local/spotifyplus/customimages/playerOffIdleBackground09.png)
 ```
