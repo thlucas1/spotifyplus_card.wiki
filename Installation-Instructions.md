@@ -8,7 +8,7 @@ Both installation types are covered below.
 ## Requirements
 The following requirements must be met prior to installing the SpotifyPlus Card.
 
-* A Spotify Premium account is recommended, but not required; Free accounts will work, but are limited just as they are in the Spotify official apps (see [limitations](./Home/#limitations) for more details).
+* A Spotify Premium account is recommended, but not required; Free accounts will work, but are limited just as they are in the Spotify official apps (see [limitations](./Home#limitations) for more details).
 * [SpotifyPlus integration >= v1.0.64](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki) must be installed and configured.
 * Home Assistant 2024.10+ release. 
 
