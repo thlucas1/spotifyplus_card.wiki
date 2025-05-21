@@ -150,6 +150,10 @@ The following are provided for popular user-defined themes.  Just add the conten
       spc-media-browser-items-title-font-size: 1.0rem
       spc-media-browser-items-subtitle-font-size: 0.8rem
       # Player Section:
+      #spc-player-background-image-off: url(/local/spotifyplus/customimages/playerOffIdleBackground04.png)
+      #spc-player-background-image-idle: url(/local/spotifyplus/customimages/playerOffIdleBackground05.png)
+      #spc-player-background-image: url(/local/spotifyplus/customimages/playerOffIdleBackground06.png)
+      #spc-player-background-size: contain
       spc-player-header-title1-color: white
       spc-player-header-title1-font-size: 1.0rem
       spc-player-header-title2-color: white
@@ -159,9 +163,6 @@ The following are provided for popular user-defined themes.  Just add the conten
       spc-player-controls-color: white
       spc-player-controls-icon-color: white
       spc-player-controls-icon-toggle-color: rgb(33, 150, 243)
-      spc-player-background-image-off: url(/local/spotifyplus/customimages/playerOffIdleBackground04.png)
-      spc-player-background-image-idle: url(/local/spotifyplus/customimages/playerOffIdleBackground05.png)
-      spc-player-background-image: url(/local/spotifyplus/customimages/playerOffIdleBackground06.png)
 #
     dark:
       # -------------------------------------------------------------------------------
@@ -182,6 +183,10 @@ The following are provided for popular user-defined themes.  Just add the conten
       spc-media-browser-items-title-font-size: 1.0rem
       spc-media-browser-items-subtitle-font-size: 0.8rem
       # Player Section:
+      #spc-player-background-image-off: url(/local/spotifyplus/customimages/playerOffIdleBackground07.png)
+      #spc-player-background-image-idle: url(/local/spotifyplus/customimages/playerOffIdleBackground08.png)
+      #spc-player-background-image: url(/local/spotifyplus/customimages/playerOffIdleBackground09.png)
+      #spc-player-background-size: contain
       spc-player-header-title1-color: white
       spc-player-header-title1-font-size: 1.0rem
       spc-player-header-title2-color: white
@@ -191,7 +196,4 @@ The following are provided for popular user-defined themes.  Just add the conten
       spc-player-controls-color: white
       spc-player-controls-icon-color: white
       spc-player-controls-icon-toggle-color: rgb(33, 150, 243)
-      spc-player-background-image-off: url(/local/spotifyplus/customimages/playerOffIdleBackground07.png)
-      spc-player-background-image-idle: url(/local/spotifyplus/customimages/playerOffIdleBackground08.png)
-      spc-player-background-image: url(/local/spotifyplus/customimages/playerOffIdleBackground09.png)
 ```
