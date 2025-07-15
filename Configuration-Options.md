@@ -48,9 +48,11 @@ Use the following index to get to where you want to be.
   * [Player Section Volume Control Options](#player-section-volume-control-options)
     * [`playerControlsBackgroundColor`](#playercontrolsbackgroundcolor)
     * [`playerVolumeMaxValue`](#playervolumemaxvalue)
+    * [`playerVolumeStepValue`](#playerVolumeStepValue)
     * [`playerVolumeControlsHideMute`](#playervolumecontrolshidemute)
     * [`playerVolumeControlsHidePower`](#playervolumecontrolshidepower)
     * [`playerVolumeControlsHideSlider`](#playervolumecontrolshideslider)
+    * [`playerVolumeControlsShowPlusMinus`](#playerVolumeControlsShowPlusMinus)
     * [`playerVolumeControlsHideLevels`](#playervolumecontrolshidelevels)
 
 * [Devices Section Options](#devices-section-options)
