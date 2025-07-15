@@ -658,7 +658,7 @@ The following document the options for the Volume Controls area of the Player se
 
 ### How it Looks
 
-<img src="images/config/editor_player_volume.png?v01_20250313">
+<img src="images/config/editor_player_volume.jpg?v01_20250715">
 
 ### `playerControlsBackgroundColor`
 Color value for the Player controls area background gradient, in #HHRRGGBB format.  
@@ -685,6 +685,20 @@ Limit max volume to 75 percent.
 _YAML Example_  
 ```
 playerVolumeMaxValue: 75
+```  
+
+### `playerVolumeStepValue`
+Amount used to adjust volume when step buttons are used.  This value does not apply if adjusting the volume via the slider.
+
+- type: integer
+- required: false
+- default: 10
+- range: 1 - 30
+
+Set volume step level to 55 percent.
+_YAML Example_  
+```
+playerVolumeStepValue: 5
 ```  
 
 ### `playerVolumeControlsHideMute`
@@ -721,6 +735,19 @@ Hide volume slider control in the volume controls area of the Player section for
 _YAML Example_  
 ```
 playerVolumeControlsHideSlider: false
+```  
+
+### `playerVolumeControlsShowPlusMinus`
+Show volume plus / minus buttons in the volume controls area of the Player section form.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playerVolumeControlsShowPlusMinus: true
+playerVolumeControlsHideSlider: true
 ```  
 
 ### `playerVolumeControlsHideLevels`
