@@ -1122,6 +1122,34 @@ UserPresetItem entries that represent the content to play.
 
 Omit this parameter to not define any user presets in the card configuration.
 
+Specify the following parameters for basic user Preset types:
+
+* `name` (string)  
+  Title that will be displayed in the media browser tile (e.g. "Preset Name").
+
+* `subtitle` (string)  
+  Subtitle that will be displayed in the media browser tile (e.g. "Preset Sub-Title").
+
+* `image_url` (string)  
+  The url of the image to display for the media browser tile.  
+
+* `uri` (string)  
+  The uri of the context to play (e.g. `spotify:playlist:37i9dQZF1E39vTG3GurFPW`).  This should align with the specified `type` parameter; if type is `playlist`, then the uri should point to a playlist context (e.g. `spotify:playlist:x`).
+
+* `type` (string)  
+  The type of the preset item; must be one of the following:
+  - `artist` - Spotify Artist preset.
+  - `album` - Spotify Album preset.
+  - `episode` - Spotify Episode preset.
+  - `playlist` - Spotify Playlist preset.
+  - `show` - Spotify Show (e.g. podcast) or Audiobook preset.
+  - `track` - Spotify Track preset.  
+  The following are special type values for user presets that execute advanced functions:
+  - `category` [Category Shortcut](#userpresets-category-shortcut)
+  - `filtersection` [Filter Section Media](#userpresets-filter-section-media)
+  - `trackfavorites` [Track Favorites](#userpresets-track-favorites)
+  - `userPresets` [Track Recommendations](#userpresets-track-recommendations)
+
 _YAML Example_  
 The following tries to document the various Spotify media types that are available to play content from: playlist, artist, album, track, show (podcast), show episode, audiobook, and audiobook episode (chapter).  
 ```
