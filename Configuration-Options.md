@@ -1122,7 +1122,7 @@ UserPresetItem entries that represent the content to play.
 
 Omit this parameter to not define any user presets in the card configuration.
 
-Specify the following parameters for basic user Preset types:
+Specify the following parameters for basic User Preset Items:
 
 * `name` (string)  
   Title that will be displayed in the media browser tile (e.g. "Preset Name").
