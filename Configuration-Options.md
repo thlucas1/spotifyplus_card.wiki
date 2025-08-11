@@ -1213,8 +1213,8 @@ Example:
 ```
 
 #### `userPresets` Category Shortcut
-> [!NOTE]
-> The [Spotify Web Player Cookie Credentials](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Device-Configuration-Options#spotify-web-player-cookie-credentials-sp_dc-sp_key) must be configured in the SpotifyPlus Integration configuration in order to support this functionality; otherwise, a `SAM1010E` exception will be raised if this functionality is used.  More information about the exception and the deprecated functionality can be found on the [TroubleShooting Guide wiki page](Troubleshooting-Guide#issue---sam1010e-deprecated-error-messages).
+> [!WARNING]
+> This functionality has been deprecated by Spotify; a `SAM1010E` exception will be raised if this functionality is used.  More information about the exception and the deprecated functionality can be found on the [TroubleShooting Guide wiki page](Troubleshooting-Guide#issue---sam1010e-deprecated-error-messages).
 
 To invoke the category shortcut functionality for a preset, specify the following parameters:
 
@@ -1340,8 +1340,8 @@ userPresets:
 ```
 
 #### `userPresets` Track Recommendations
-> [!NOTE]
-> The [Spotify Web Player Cookie Credentials](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Device-Configuration-Options#spotify-web-player-cookie-credentials-sp_dc-sp_key) must be configured in the SpotifyPlus Integration configuration in order to support this functionality; otherwise, a `SAM1010E` exception will be raised if this functionality is used.  More information about the exception and the deprecated functionality can be found on the [TroubleShooting Guide wiki page](Troubleshooting-Guide#issue---sam1010e-deprecated-error-messages).
+> [!WARNING]
+> This functionality has been deprecated by Spotify; a `SAM1010E` exception will be raised if this functionality is used.  More information about the exception and the deprecated functionality can be found on the [TroubleShooting Guide wiki page](Troubleshooting-Guide#issue---sam1010e-deprecated-error-messages).
 
 To invoke the track recommendations functionality for a preset, the `type` parameter must be set to `recommendations` with sub-parameters defined that contain the criteria to search for.
 
