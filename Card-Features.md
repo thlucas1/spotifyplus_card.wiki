@@ -185,7 +185,7 @@ Use the [Devices Card Configuration Editor](./Configuration-Options#devices-sect
 The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Looks (Masonry Format)
-<img src="images/ui/masonry/devices.png?v01_20250912">   
+<img src="images/ui/masonry/devices.png?v01_20250912a">   
 
 #### How It Works
 The SpotifyPlus integration [`get_spotify_connect_devices`](https://github.com/thlucas1/homeassistantcomponent_spotifyplus/wiki/Services-Provided#get-spotify-connect-devices) service is called to retrieve the list of available Spotify Connect Zeroconf devices found on the local network.  It gathers detailed information about each device, including Zeroconf details (IP Address, port, cpath, etc) and device details (manufacturer, model, firmware version, etc).
