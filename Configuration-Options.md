@@ -771,7 +771,7 @@ These options control the look and feel of the Devices section of the card.
 
 ### How it Looks
 
-<img src="images/config/editor_devices.png?v01_20250313">
+<img src="images/config/editor_devices.png?v01_20250912">
 
 ### `deviceBrowserTitle`
 Title displayed at the top of the section.
