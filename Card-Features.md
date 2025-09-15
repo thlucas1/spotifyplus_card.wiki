@@ -182,7 +182,7 @@ Note that Spotify Web API "Available Devices" list items will intermittently dro
 
 Use the [Devices Card Configuration Editor](./Configuration-Options#devices-section-options) to change the look and feel of the section.
 
-The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
+The results are displayed in a media list that supports both icon and list formats based on card configuration settings.  The size of the icons is also responsive, in that they will expand / shrink in size to fill the available space.  The list of results also supports [custom image url's](./Configuration-Options#customimageurls-for-devices) based on the item title, so that you can manually override the image that is displayed for a list item if you like.
 
 #### How It Looks (Masonry Format)
 <img src="images/ui/masonry/devices.png?v01_20250912a">   
