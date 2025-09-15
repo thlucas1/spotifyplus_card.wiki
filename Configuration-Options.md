@@ -169,6 +169,7 @@ Use the following index to get to where you want to be.
     * [`playerBackground`](#customimageurls---playerbackground)
     * [`playerIdleBackground`](#customimageurls---playeridlebackground)
     * [`playerOffBackground`](#customimageurls---playeroffbackground)
+    * [`customImageUrls` for Devices](#customimageurls-for-devices)
 
 * [Theming Card Configuration Options](#theming-card-configuration-options)
 
@@ -2642,6 +2643,31 @@ The following special `customImageUrls` titles are also available:
   ```  
   _How it Looks_  
   <img src="images/ui/masonry/player_customimages_state_off.png?v01_20241024">   
+
+- #### `customImageUrls` for Devices
+  You can also customize the images used for devices; just specify the device name in the list
+
+  _YAML Example_  
+  ```
+  customImageUrls:
+    Bose-ST10-1: /local/spotifyplus/customimages/device_bose_soundtouch_10.png
+    Bose-ST10-2: /local/spotifyplus/customimages/device_bose_soundtouch_10.png
+    Bose-ST10-3: /local/spotifyplus/customimages/device_bose_soundtouch_10.png
+    Bose-ST10-4: /local/spotifyplus/customimages/device_bose_soundtouch_10.png
+    Bose-ST300: /local/spotifyplus/customimages/device_bose_soundtouch_300.png
+    Echo Dot 01: /local/spotifyplus/customimages/device_amazon_echo_dot.png
+    GoLibrespot: /local/spotifyplus/customimages/device_librespot.png
+    HAVM-SpotifyConnect: /local/spotifyplus/customimages/device_raspberrypi_04.png
+    Nest Audio 01: /local/spotifyplus/customimages/device_google_nest.png
+    Nest Group 01: /local/spotifyplus/customimages/device_google_nest_group.png
+    Google Home 01: /local/spotifyplus/customimages/device_google_home_mini_gen1.png
+    Google Group 01: /local/spotifyplus/customimages/device_google_home_mini_gen1_group.png
+    Sonos 01: /local/spotifyplus/customimages/device_sonos_symfonisk.png?v1
+    THLUCASI9: /local/spotifyplus/customimages/device_windows_logo.png
+    iPhone: /local/spotifyplus/customimages/device_apple_iphone_16promax.png
+  ```  
+  _How it Looks_  
+  <img src="images/ui/masonry/devices.png">   
 
 
 ## Theming Card Configuration Options
