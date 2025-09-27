@@ -269,6 +269,8 @@ Album Actions available:
 - click icon that preceeds Album name to view Spotify details web-page.
 - click heart icon following Album name to add / remove Spotify Album Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Play Album
+  - Play Favorite Tracks from this Album
   - Show Album Tracks
   - Search for Album Radio
   - Add Album to User Presets
@@ -280,6 +282,7 @@ Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
 - click heart icon following Artist name to add / remove Spotify Artist Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Play Favorite Tracks from this Artist
   - Search Playlists for Artist
   - Search Tracks for Artist
   - Search for Artist Radio
@@ -425,6 +428,8 @@ Album Actions available:
 - click icon that preceeds Album name to view Spotify details web-page.
 - click heart icon following Album name to add / remove Spotify Album Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Play Album
+  - Play Favorite Tracks from this Album
   - Show Album Tracks
   - Search for Album Radio
   - Add Album to User Presets
@@ -436,6 +441,7 @@ Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
 - click heart icon following Artist name to add / remove Spotify Artist Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Play Favorite Tracks from this Artist
   - Search Playlists for Artist
   - Search Tracks for Artist
   - Search for Artist Radio
@@ -487,6 +493,7 @@ Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
 - click heart icon following Artist name to add / remove Spotify Artist Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Play Favorite Tracks from this Artist
   - Search Playlists for Artist
   - Search Tracks for Artist
   - Show Artist Top Tracks
@@ -549,6 +556,8 @@ Album Actions available:
 - click icon that preceeds Album name to view Spotify details web-page.
 - click heart icon following Album name to add / remove Spotify Album Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Play Album
+  - Play Favorite Tracks from this Album
   - Show Album Tracks
   - Search for Album Radio
   - Add Album to User Presets
@@ -559,6 +568,7 @@ Artist Actions available:
 - click icon that preceeds Artist name to view Spotify details web-page.
 - click heart icon following Artist name to add / remove Spotify Artist Favorite.
 - click actions icon (e.g. `...`) to display more action items.
+  - Play Favorite Tracks from this Artist
   - Search Playlists for Artist
   - Search Tracks for Artist
   - Search for Artist Radio
