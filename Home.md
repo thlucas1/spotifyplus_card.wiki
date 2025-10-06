@@ -7,6 +7,7 @@ Here are a few helpful links to get you started:
 * [Theme Support](./Themes)
 * [UI Dashboards](./UI-Dashboards)
 * [Troubleshooting Guide](./Troubleshooting-Guide)
+* [Card Debug Logging](./Card-Debug-Logging)
 * [Donate to the Project](#donate-to-the-project)
 
 Thanks for checking out the wiki - make it a great day!
