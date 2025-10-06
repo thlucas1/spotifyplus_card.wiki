@@ -83,4 +83,6 @@ Use the following steps to disable debug logging for the card:
     ```
 2) Paste the command in the developer tools area prompt (to the right of the `>` symbol) and press enter.  Note that debug logging will not stop until you refresh the browser page.  Press F5 to reload the page; you should now stop seeing debug log messages for the card.  
 
+  <img src="images/config/debug_chrome_console_command_debug_disable.png?v01_20251006">   
+
 Debug logging is now disabled.
