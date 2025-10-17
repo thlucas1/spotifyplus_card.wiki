@@ -32,8 +32,7 @@ Both installation types are covered below.
 - Click on `Add` to add the custom repository.
 - You can then click on the `SpotifyPlus Card` repository entry (you may need to filter your list first to find the new entry).
 - Click on `download` to start the download. It will install the card to your `/config/www/community/spotifyplus_card` directory.
-- Go back on your dashboard and click on the icon at the right top corner then on Edit dashboard.
-- You can now click on Add card in the bottom right corner and search for "Custom: SpotifyPlus Card".
+- Refer to the [Card Picker](./Configuration-Options#card-picker) wiki topic for how to add the card to an HA dashboard.
 
 
 ## Manual Installation
@@ -47,5 +46,5 @@ Both installation types are covered below.
 - copy and paste this: `/local/spotifyplus_card.js?v=1.0.12` (change version number to match what was downloaded).
 - click on `JavaScript Module` then Create.
 - go back and refresh your page.
-- you can now click on Add card in the bottom right corner and search for "Custom: SpotifyPlus Card".
 - after any update of the file you will have to edit `/local/spotifyplus_card.js?v=1` and change the version (e.g. `v=1`) to any higher number (e.g. `v=1.2`).
+- Refer to the [Card Picker](./Configuration-Options#card-picker) wiki topic for how to add the card to an HA dashboard.
