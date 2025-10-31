@@ -100,10 +100,12 @@ Use the following index to locate the specific card section you would like to th
 | [`customImageUrls: playerIdleBackground`](./Configuration-Options#customimageurls---playeridlebackground) | `spc-player-background-image-idle` | Background image to use for the player section when the player state is idle; default value is none.|
 | [`customImageUrls: playerBackground`](./Configuration-Options#customimageurls---playerbackground) | `spc-player-background-image` | Background image to use for the player section when the player state is playing; default value is to use currently playing content cover art.|
 | `playerBackgroundImageSize` | `spc-player-background-size` | Size of the player background image; default value is `100% 100%`.  Other possible values: `contain`, `cover`. |
+| `playerControlsBackgroundColor` | `spc-player-controls-bg-color` | Gradient color of the player media controls background (default `#0000bb`). |
 | `playerControlsColor` | `spc-player-controls-color` | Color of the player media control labels (default `#ffffff`). |
 | `playerControlsIconColor` | `spc-player-controls-icon-color` | Color of the player media control icons (default `#ffffff`). |
 | `playerControlsIconSize` | `spc-player-controls-icon-size` | Size of the player media control icons (default `2.0rem`). |
 | `playerControlsIconToggleColor` | `spc-player-controls-icon-toggle-color` | Color of the player media control icons when they are toggled (default `#2196F3`). |
+| `playerHeaderBackgroundColor` | `spc-player-header-bg-color` | Gradient color of the player header background (default `#0000bb`). |
 | `playerHeaderTitle1Color` | `spc-player-header-title1-color` | Player header title 1 text color (default `#ffffff`). |
 | `playerHeaderTitle1FontSize` | `spc-player-header-title1-font-size` | Player header title 1 text font-size (default `1.0rem`). |
 | `playerHeaderTitle2Color` | `spc-player-header-title2-color` | Player header title 2 text color (default `#ffffff`). |
