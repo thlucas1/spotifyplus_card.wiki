@@ -361,6 +361,9 @@ The results are displayed in a media list that supports both icon and list forma
 
 Spotify Playlist folders cannot be listed, as they are not part of the Spotify Web API specification.
 
+> [!NOTE]
+> Spotify Algorithmic playlists will no longer be returned (e.g. “Daily Mix 1-5”, “Discover Weekly”, and other “Made For You” playlists) due to deprecated Spotify functionality.  More information about the deprecated functionality can be found on the [TroubleShooting Guide wiki page](Troubleshooting-Guide#issue---sam1010e-deprecated-error-messages).
+
 #### How It Looks (Masonry Format)
 <img src="images/ui/masonry/playlist_favorites.png?v01_20241116">   
 
