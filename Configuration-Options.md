@@ -2045,6 +2045,20 @@ _YAML Example_
 trackFavBrowserItemsSortTitle: true
 ```  
 
+### `trackFavBrowserShuffleOnPlay`
+True to enable shuffle prior to starting play of track favorites; otherwise, False to start the context with the current shuffle mode.  
+
+Note that if False, this will NOT disable shuffle mode prior to start of play - it will simply use the current shuffle mode setting.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+trackFavBrowserShuffleOnPlay: true
+```  
+
 
 ## Audiobook Favorites Section Options
 
