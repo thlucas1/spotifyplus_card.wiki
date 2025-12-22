@@ -69,6 +69,7 @@ Use the following index to locate the specific card section you would like to th
 | Config Option | Theme File Variable | Description  
 | :------------ | :------------------ | :----------  
 | `cardWaitProgressSliderColor` | `spc-card-wait-progress-slider-color` | Color of the card area wait progress indicator (default `#2196F3`). |
+| `cardContentSectionMargin` | `spc-card-content-margin` | Card content section margin value (default `0.0rem`). |
 
 ### Theme Variables - Card Footer Area
 
