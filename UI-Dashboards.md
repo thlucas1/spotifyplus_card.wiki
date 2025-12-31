@@ -259,8 +259,6 @@ userPresets:
 ## iPhone16 Pro Max Sample
 This example will configure the card to be used on an Apple iPhone 16 Pro Max device.
 
-Don't care how it looks?  Jump to the [YAML definition](#masonry-dashboard-configuration-yaml).
-
 ### How it Looks
 TODO
 
