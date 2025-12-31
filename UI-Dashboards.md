@@ -3,6 +3,8 @@ The following dashboards are useful to me in my environment, so I thought I woul
 # Index
 * [Masonry Dashboard Configuration](#masonry-dashboard-configuration)
 * [Panel Dashboard Configuration](#panel-dashboard-configuration)
+* Sample Configuration YAML
+  * [iPhone16 Pro Max](#iphone16-pro-max-sample)
 
 
 ## Masonry Dashboard Configuration
@@ -251,4 +253,167 @@ userPresets:
       https://dailymix-images.scdn.co/v2/img/ab6761610000e5ebcd3f796bd7ea49ed7615a550/1/en/default
     uri: spotify:playlist:37i9dQZF1E39vTG3GurFPW
     type: playlist
+```
+
+
+## iPhone16 Pro Max Sample
+This example will configure the card to be used on an Apple iPhone 16 Pro Max device.
+
+Don't care how it looks?  Jump to the [YAML definition](#masonry-dashboard-configuration-yaml).
+
+### How it Looks
+TODO
+
+### iPhone16 Pro Max Sample YAML
+Add the following YAML to a panel dashboard of your choice.  Make the following changes to the yaml:
+- change `media_player.spotifyplus_todd_l` to your SpotifyPlus player entity_id (e.g. `media_player.spotifyplus_username`)
+```
+type: custom:spotifyplus-card
+cardUniqueId: iphone17pro-unique-id
+entity: media_player.spotifyplus_todd_l
+sections:
+  - albumfavorites
+  - artistfavorites
+  - audiobookfavorites
+  - devices
+  - episodefavorites
+  - player
+  - playlistfavorites
+  - recents
+  - searchmedia
+  - showfavorites
+  - trackfavorites
+  - userpresets
+sectionDefault: player
+width: fill
+height: fill
+footerIconSize: 3rem
+touchSupportDisabled: false
+mediaBrowserItemsTitleFontSize: 1.8rem
+mediaBrowserItemsSubTitleFontSize: 1.4rem
+mediaBrowserSectionTitleFontSize: 2rem
+mediaBrowserSectionSubTitleFontSize: 1.4rem
+playerBackgroundImageSize: cover
+playerControlsIconSize: 3rem
+playerControlsIconMargin: 0 4px 0 4px
+playerHeaderTitle1FontSize: 1.8rem
+playerHeaderTitle2FontSize: 2rem
+playerHeaderTitle3FontSize: 2rem
+playerMinimizeOnIdle: false
+playerHeaderTitle: "{player.source}"
+playerHeaderArtistTrack: "{player.media_artist} - {player.media_title}"
+playerHeaderAlbum: "{player.media_album_name} {player.sp_playlist_name_title}"
+playerHeaderNoMediaPlayingText: "\"{player.name}\" - No Media playing ({player.state})"
+playerVolumeControlsShowPlusMinus: false
+playerVolumeControlsHideSlider: false
+playerVolumeStepValue: 10
+albumFavBrowserTitle: Album Favorites ({medialist.filteritemcount} items)
+albumFavBrowserSubTitle: click tile to play; click-hold for actions
+albumFavBrowserItemsPerRow: 2
+albumFavBrowserItemsHideTitle: false
+albumFavBrowserItemsHideSubTitle: false
+albumFavBrowserItemsSortTitle: true
+albumFavBrowserShuffleOnPlay: false
+artistFavBrowserTitle: Artist Favorites ({medialist.filteritemcount} items)
+artistFavBrowserSubTitle: click tile to play; click-hold for actions
+artistFavBrowserItemsPerRow: 2
+artistFavBrowserItemsHideTitle: false
+artistFavBrowserItemsHideSubTitle: true
+artistFavBrowserItemsSortTitle: true
+artistFavBrowserShuffleOnPlay: false
+audiobookFavBrowserTitle: Audiobook Favorites ({medialist.filteritemcount} items)
+audiobookFavBrowserSubTitle: click tile to play; click-hold for actions
+audiobookFavBrowserItemsHideTitle: false
+audiobookFavBrowserItemsHideSubTitle: false
+audiobookFavBrowserItemsSortTitle: true
+audiobookFavBrowserItemsPerRow: 2
+categoryBrowserTitle: Categorys ({medialist.filteritemcount} items)
+categoryBrowserSubTitle: click tile to display playlists for category; click-hold for actions
+categoryBrowserItemsPerRow: 2
+categoryBrowserItemsHideTitle: false
+categoryBrowserItemsHideSubTitle: true
+deviceBrowserTitle: Spotify Connect Devices ({medialist.filteritemcount})
+deviceBrowserSubTitle: click item to select device; click-hold for info
+deviceBrowserItemsPerRow: 1
+deviceBrowserItemsHideTitle: false
+deviceBrowserItemsHideSubTitle: true
+deviceBrowserItemsShowHiddenDevices: true
+deviceControlByName: true
+episodeFavBrowserTitle: Episode Favorites ({medialist.filteritemcount} items)
+episodeFavBrowserSubTitle: click tile to play; click-hold for actions
+episodeFavBrowserItemsPerRow: 2
+episodeFavBrowserItemsHideTitle: false
+episodeFavBrowserItemsSortTitle: true
+episodeFavBrowserItemsHideSubTitle: false
+playlistFavBrowserTitle: Playlist Favorites ({medialist.filteritemcount} items)
+playlistFavBrowserSubTitle: click tile to play; click-hold for actions
+playlistFavBrowserItemsPerRow: 2
+playlistFavBrowserItemsHideTitle: false
+playlistFavBrowserItemsHideSubTitle: false
+playlistFavBrowserItemsSortTitle: true
+playlistFavBrowserShuffleOnPlay: false
+recentBrowserTitle: Recently Played ({medialist.filteritemcount} items)
+recentBrowserSubTitle: click tile to play; click-hold for actions
+recentBrowserItemsPerRow: 2
+recentBrowserItemsHideTitle: false
+recentBrowserItemsHideSubTitle: false
+searchMediaBrowserTitle: Search Spotify ({medialist.filteritemcount} items)
+searchMediaBrowserSubTitle: click tile to play; click-hold for actions
+searchMediaBrowserItemsPerRow: 2
+searchMediaBrowserItemsHideTitle: false
+searchMediaBrowserItemsHideSubTitle: false
+searchMediaBrowserQueueSelection: false
+searchMediaBrowserSearchLimit: 150
+searchMediaBrowserSearchTypes:
+  - Albums
+  - Artists
+  - Tracks
+  - AudioBooks
+  - Episodes
+  - Shows
+  - Playlists
+showFavBrowserTitle: Show Favorites ({medialist.filteritemcount} items)
+showFavBrowserSubTitle: click tile to play; click-hold for actions
+showFavBrowserItemsPerRow: 2
+showFavBrowserItemsHideSubTitle: false
+showFavBrowserItemsHideTitle: false
+showFavBrowserItemsSortTitle: true
+trackFavBrowserTitle: Track Favorites ({medialist.filteritemcount} items)
+trackFavBrowserSubTitle: click tile to play; click-hold for actions
+trackFavBrowserItemsPerRow: 2
+trackFavBrowserItemsHideTitle: false
+trackFavBrowserItemsHideSubTitle: false
+trackFavBrowserItemsSortTitle: false
+trackFavBrowserShuffleOnPlay: false
+userPresetBrowserTitle: User Presets ({medialist.filteritemcount} items)
+userPresetBrowserSubTitle: click tile to play; click-hold for actions
+userPresetBrowserItemsPerRow: 2
+userPresetBrowserItemsHideTitle: false
+userPresetBrowserItemsHideSubTitle: false
+userPresets:
+  - name: Daily Mix 1
+    image_url: >-
+      https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/daily/1/ab6761610000e5eb9b76ad1c4303ee8eb665a5ee/en
+    subtitle: playlist
+    type: playlist
+    uri: spotify:playlist:37i9dQZF1E39vTG3GurFPW
+customImageUrls:
+  playerOffBackground: /local/spotifyplus/customimages/playerOffIdleBackground09.png
+  playerIdleBackground: /local/spotifyplus/customimages/playerOffIdleBackground09.png
+  Bose-ST10-1: /local/spotifyplus/customimages/device_bose_soundtouch_10.png
+  Bose-ST10-2: /local/spotifyplus/customimages/device_bose_soundtouch_10.png
+  Bose-ST10-3: /local/spotifyplus/customimages/device_bose_soundtouch_10.png
+  Bose-ST10-4: /local/spotifyplus/customimages/device_bose_soundtouch_10.png
+  Bose-ST300: /local/spotifyplus/customimages/device_bose_soundtouch_300.png
+  Echo Dot 01: /local/spotifyplus/customimages/device_amazon_echo_dot.png
+  Go-Librespot: /local/spotifyplus/customimages/device_librespot.png?v20250912
+  HAVM-SpotifyConnect: /local/spotifyplus/customimages/device_raspberrypi_04.png?v20250912
+  Nest Audio 01: /local/spotifyplus/customimages/device_google_nest.png
+  Nest Group 01: /local/spotifyplus/customimages/device_google_nest_group.png
+  Google Home 01: /local/spotifyplus/customimages/device_google_home_mini_gen1.png
+  Google Group 01: /local/spotifyplus/customimages/device_google_home_mini_gen1_group.png
+  Google Group 02: /local/spotifyplus/customimages/device_google_home_mini_gen1_group.png
+  Sonos 01: /local/spotifyplus/customimages/device_sonos_symfonisk.png?v1
+  THLUCASI9: /local/spotifyplus/customimages/device_windows_logo.png
+  iPhone: /local/spotifyplus/customimages/device_apple_iphone_16promax.png
 ```
