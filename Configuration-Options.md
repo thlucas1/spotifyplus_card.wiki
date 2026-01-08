@@ -180,7 +180,7 @@ Use the following index to get to where you want to be.
 
 ## Card Picker
 
-Use the standard Home Assistant card picker to add the card to the dashboard.  If you are new to HA dashboards, then you will want to check out the HA docs on [How to Create a New Dashboard](https://www.home-assistant.io/dashboards/dashboards/#creating-a-new-dashboard), as well as [How to Edit a New Dashboard](https://www.home-assistant.io/dashboards/dashboards/#editing-a-new-dashboard).
+Use the standard Home Assistant card picker to add the card to the dashboard.  If you are new to HA dashboards, then you will want to check out the HA docs on [How to Create a New Dashboard](https://www.home-assistant.io/dashboards/dashboards#creating-a-new-dashboard), as well as [How to Edit a New Dashboard](https://www.home-assistant.io/dashboards/dashboards#editing-a-new-dashboard).
 
 Once the card picker is displayed, click on the "By Card" search option to narrow the list of cards; you can use  `SpotifyPlus` in the search cards entry field to quickly narrow the choices.
 
