@@ -28,7 +28,7 @@ Both installation types are covered below.
 
 Use the following link to open (and add) the custom repository in HACS:  
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=thlucas1&repository=spotifyplus_card&category=Dashboard)
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=thlucas1&repository=spotifyplus_card&category=Plugin)
 
 If the above does not work for you, then use the following steps to add the custom repository manually.
 - On your Home Assistant sidebar menu, go to HACS > Frontend
