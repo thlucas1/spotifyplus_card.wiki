@@ -85,6 +85,7 @@ Use the following index to get to where you want to be.
   * [`recentBrowserItemsPerRow`](#recentbrowseritemsperrow)
   * [`recentBrowserItemsHideTitle`](#recentbrowseritemshidetitle)
   * [`recentBrowserItemsHideSubTitle`](#recentbrowseritemshidesubtitle)
+  * [`recentBrowserItemsRefreshOnEntry`](#recentbrowseritemsrefreshonentry)
 
 * [Playlist Favorites Section Options](#playlist-favorites-section-options)
   * [`playlistFavBrowserTitle`](#playlistfavbrowsertitle)
@@ -93,6 +94,7 @@ Use the following index to get to where you want to be.
   * [`playlistFavBrowserItemsPerRow`](#playlistfavbrowseritemsperrow)
   * [`playlistFavBrowserItemsHideTitle`](#playlistfavbrowseritemshidetitle)
   * [`playlistFavBrowserItemsHideSubTitle`](#playlistfavbrowseritemshidesubtitle)
+  * [`playlistFavBrowserItemsRefreshOnEntry`](#playlistfavbrowseritemsrefreshonentry)
   * [`playlistFavBrowserItemsSortTitle`](#playlistfavbrowseritemssorttitle)
   * [`playlistFavBrowserShuffleOnPlay`](#playlistfavbrowsershuffleonplay)
 
@@ -103,6 +105,7 @@ Use the following index to get to where you want to be.
   * [`albumFavBrowserItemsPerRow`](#albumfavbrowseritemsperrow)
   * [`albumFavBrowserItemsHideTitle`](#albumfavbrowseritemshidetitle)
   * [`albumFavBrowserItemsHideSubTitle`](#albumfavbrowseritemshidesubtitle)
+  * [`albumFavBrowserItemsRefreshOnEntry`](#albumfavbrowseritemsrefreshonentry)
   * [`albumFavBrowserItemsSortTitle`](#albumfavbrowseritemssorttitle)
   * [`albumFavBrowserShuffleOnPlay`](#albumfavbrowsershuffleonplay)
 
@@ -113,6 +116,7 @@ Use the following index to get to where you want to be.
   * [`artistFavBrowserItemsPerRow`](#artistfavbrowseritemsperrow)
   * [`artistFavBrowserItemsHideTitle`](#artistfavbrowseritemshidetitle)
   * [`artistFavBrowserItemsHideSubTitle`](#artistfavbrowseritemshidesubtitle)
+  * [`artistFavBrowserItemsRefreshOnEntry`](#artistfavbrowseritemsrefreshonentry)
   * [`artistFavBrowserItemsSortTitle`](#artistfavbrowseritemssorttitle)
   * [`artistFavBrowserShuffleOnPlay`](#artistfavbrowsershuffleonplay)
 
@@ -123,6 +127,7 @@ Use the following index to get to where you want to be.
   * [`trackFavBrowserItemsPerRow`](#trackfavbrowseritemsperrow)
   * [`trackFavBrowserItemsHideTitle`](#trackfavbrowseritemshidetitle)
   * [`trackFavBrowserItemsHideSubTitle`](#trackfavbrowseritemshidesubtitle)
+  * [`trackFavBrowserItemsRefreshOnEntry`](#trackfavbrowseritemsrefreshonentry)
   * [`trackFavBrowserItemsSortTitle`](#trackfavbrowseritemssorttitle)
 
 * [Audiobook Favorites Section Options](#audiobook-favorites-section-options)
@@ -132,6 +137,7 @@ Use the following index to get to where you want to be.
   * [`audiobookFavBrowserItemsPerRow`](#audiobookfavbrowseritemsperrow)
   * [`audiobookFavBrowserItemsHideTitle`](#audiobookfavbrowseritemshidetitle)
   * [`audiobookFavBrowserItemsHideSubTitle`](#audiobookfavbrowseritemshidesubtitle)
+  * [`audiobookFavBrowserItemsRefreshOnEntry`](#audiobookfavbrowseritemsrefreshonentry)
   * [`audiobookFavBrowserItemsSortTitle`](#audiobookfavbrowseritemssorttitle)
 
 * [Episode Favorites Section Options](#episode-favorites-section-options)
@@ -141,6 +147,7 @@ Use the following index to get to where you want to be.
   * [`episodeFavBrowserItemsPerRow`](#episodefavbrowseritemsperrow)
   * [`episodeFavBrowserItemsHideTitle`](#episodefavbrowseritemshidetitle)
   * [`episodeFavBrowserItemsHideSubTitle`](#episodefavbrowseritemshidesubtitle)
+  * [`episodeFavBrowserItemsRefreshOnEntry`](#episodefavbrowseritemsrefreshonentry)
   * [`episodeFavBrowserItemsSortTitle`](#episodefavbrowseritemssorttitle)
 
 * [Show Favorites Section Options](#show-favorites-section-options)
@@ -150,6 +157,7 @@ Use the following index to get to where you want to be.
   * [`showFavBrowserItemsPerRow`](#showfavbrowseritemsperrow)
   * [`showFavBrowserItemsHideTitle`](#showfavbrowseritemshidetitle)
   * [`showFavBrowserItemsHideSubTitle`](#showfavbrowseritemshidesubtitle)
+  * [`showFavBrowserItemsRefreshOnEntry`](#showfavbrowseritemsrefreshonentry)
   * [`showFavBrowserItemsSortTitle`](#showfavbrowseritemssorttitle)
 
 * [Search Media Section Options](#search-media-section-options)
@@ -1551,6 +1559,18 @@ _YAML Example_
 recentBrowserItemsHideSubTitle: true
 ```  
 
+### `recentBrowserItemsRefreshOnEntry`
+Enables / disables automatic refresh for the section browser media list items.  If disabled, the previously queried media list information is retrieved from the browser cache.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+recentBrowserItemsRefreshOnEntry: true
+```  
+
 
 ## Playlist Favorites Section Options
 
@@ -1650,6 +1670,18 @@ Hide sub-title displayed for the section browser media list items.
 _YAML Example_  
 ```
 playlistFavBrowserItemsHideSubTitle: true
+```  
+
+### `playlistFavBrowserItemsRefreshOnEntry`
+Enables / disables automatic refresh for the section browser media list items.  If disabled, the previously queried media list information is retrieved from the browser cache.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+playlistFavBrowserItemsRefreshOnEntry: true
 ```  
 
 ### `playlistFavBrowserItemsSortTitle`
@@ -1779,6 +1811,18 @@ _YAML Example_
 albumFavBrowserItemsHideSubTitle: true
 ```  
 
+### `albumFavBrowserItemsRefreshOnEntry`
+Enables / disables automatic refresh for the section browser media list items.  If disabled, the previously queried media list information is retrieved from the browser cache.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+albumFavBrowserItemsRefreshOnEntry: true
+```  
+
 ### `albumFavBrowserItemsSortTitle`
 True to sort displayed media browser item titles by name; otherwise, False to display them in the order returned from the Spotify Web API. 
 
@@ -1904,6 +1948,18 @@ Hide sub-title displayed for the section browser media list items.
 _YAML Example_  
 ```
 artistFavBrowserItemsHideSubTitle: true
+```  
+
+### `artistFavBrowserItemsRefreshOnEntry`
+Enables / disables automatic refresh for the section browser media list items.  If disabled, the previously queried media list information is retrieved from the browser cache.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+artistFavBrowserItemsRefreshOnEntry: true
 ```  
 
 ### `artistFavBrowserItemsSortTitle`
@@ -2033,6 +2089,18 @@ _YAML Example_
 trackFavBrowserItemsHideSubTitle: true
 ```  
 
+### `trackFavBrowserItemsRefreshOnEntry`
+Enables / disables automatic refresh for the section browser media list items.  If disabled, the previously queried media list information is retrieved from the browser cache.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+trackFavBrowserItemsRefreshOnEntry: true
+```  
+
 ### `trackFavBrowserItemsSortTitle`
 True to sort displayed media browser item titles by name; otherwise, False to display them in the order returned from the Spotify Web API. 
 
@@ -2160,6 +2228,18 @@ _YAML Example_
 audiobookFavBrowserItemsHideSubTitle: true
 ```  
 
+### `audiobookFavBrowserItemsRefreshOnEntry`
+Enables / disables automatic refresh for the section browser media list items.  If disabled, the previously queried media list information is retrieved from the browser cache.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+audiobookFavBrowserItemsRefreshOnEntry: true
+```  
+
 ### `audiobookFavBrowserItemsSortTitle`
 True to sort displayed media browser item titles by name; otherwise, False to display them in the order returned from the Spotify Web API. 
 
@@ -2273,6 +2353,18 @@ _YAML Example_
 episodeFavBrowserItemsHideSubTitle: true
 ```  
 
+### `episodeFavBrowserItemsRefreshOnEntry`
+Enables / disables automatic refresh for the section browser media list items.  If disabled, the previously queried media list information is retrieved from the browser cache.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+episodeFavBrowserItemsRefreshOnEntry: true
+```  
+
 ### `episodeFavBrowserItemsSortTitle`
 True to sort displayed media browser item titles by name; otherwise, False to display them in the order returned from the Spotify Web API. 
 
@@ -2384,6 +2476,18 @@ Hide sub-title displayed for the section browser media list items.
 _YAML Example_  
 ```
 showFavBrowserItemsHideSubTitle: true
+```  
+
+### `showFavBrowserItemsRefreshOnEntry`
+Enables / disables automatic refresh for the section browser media list items.  If disabled, the previously queried media list information is retrieved from the browser cache.
+
+- type: boolean
+- required: false
+- default: false
+
+_YAML Example_  
+```
+showFavBrowserItemsRefreshOnEntry: true
 ```  
 
 ### `showFavBrowserItemsSortTitle`
