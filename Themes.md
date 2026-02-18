@@ -105,7 +105,9 @@ Use the following index to locate the specific card section you would like to th
 | `playerControlsColor` | `spc-player-controls-color` | Color of the player media control labels (default `#ffffff`). |
 | `playerControlsIconColor` | `spc-player-controls-icon-color` | Color of the player media control icons (default `#ffffff`). |
 | `playerControlsIconSize` | `spc-player-controls-icon-size` | Size of the player media control icons (default `2.0rem`). |
+| `playerControlsIconJustifyContent` | `spc-player-controls-icon-justify-content` | Justify content value of the player media control icons (default is 'center').  Examples: left, center, right, space-around, space-between, space-evenly, etc. |
 | `playerControlsIconToggleColor` | `spc-player-controls-icon-toggle-color` | Color of the player media control icons when they are toggled (default `#2196F3`). |
+| `playerControlsMaxWidth` | `spc-player-controls-max-width` | Max width value of player control areas (progress, transport deck, and volume details) (default `40rem`). |
 | `playerHeaderBackgroundColor` | `spc-player-header-bg-color` | Gradient color of the player header background (default `#0000bb`). |
 | `playerHeaderTitle1Color` | `spc-player-header-title1-color` | Player header title 1 text color (default `#ffffff`). |
 | `playerHeaderTitle1FontSize` | `spc-player-header-title1-font-size` | Player header title 1 text font-size (default `1.0rem`). |
@@ -116,9 +118,11 @@ Use the following index to locate the specific card section you would like to th
 | `playerMinimizedTitleColor` | `spc-player-minimized-title-color` | Player minimized title text color (default `#ffffff`). |
 | `playerMinimizedTitleFontSize` | `spc-player-minimized-title-font-size` | Player minimized title text font-size (default `1.0rem`). |
 | `playerProgressLabelColor` | `spc-player-progress-label-color` | Color of the player progress text labels (default `#ffffff`). |
+| `playerProgressLabelFontSize` | `spc-player-progress-label-font-size` | Font size of the player progress text labels (default `x-small`). |
 | `playerProgressLabelPaddingLR` | `spc-player-progress-label-padding-lr` | Horizontal padding value of the player progress text labels (default is `0rem`). |
 | `playerProgressSliderColor` | `spc-player-progress-slider-color` | Color of the player progress slider bar (default `#2196F3`). |
 | `playerVolumeLabelColor` | `spc-player-volume-label-color` | Color of the player volume text labels (default `#ffffff`). |
+| `playerVolumeLabelFontSize` | `spc-player-volume-label-font-size` | Font size of the player volume text labels (default `x-small`). |
 | `playerVolumeSliderColor` | `spc-player-volume-slider-color` | Color of the player volume slider bar (default `#2196F3`). |
 
 
