@@ -340,7 +340,7 @@ Check out the [userPresets Track Recommendation](./Configuration-Options#userpre
 #### Actions / Information Details - User Preset (Masonry Format)
 <img src="images/ui/masonry/userpresets_actions.png?v01_20241116">   
 
-Playlist Actions available:
+User Preset Actions available:
 - click actions icon (e.g. `...`) to display more action items.
   - Remove User Preset Item
 
@@ -386,6 +386,8 @@ Playlist Actions available:
 - click heart icon following Playlist name to add / remove Spotify Playlist Favorite.
 - click actions icon (e.g. `...`) to display more action items.
   - Recover Playlist via Spotify Web UI
+  - Add Now Playing Item to Playlist
+  - Remove Now Playing Item to Playlist
   - Delete (unfollow) Playlist
   - Add Playlist to User Presets
   - Copy Playlist Preset Info to Clipboard
