@@ -1383,7 +1383,7 @@ This can be used to play tracks contained in your Track Favorites library, if th
 For large Track Favorites libraries, the [standard `userPreset` entry](#userpresets) with the special (undocumented by Spotify) "Collection" uri values (e.g. `spotify:collection:tracks` or `spotify:user:<your_login_id>:collection`) can be used to play the context.  This gets around the Spotify Web API request limit of 750 entries when playing contexts with a large number of items.  While there is no limitation documented in the Spotify Web API for the `PlayerMediaPlayTracks` method, it has been found that requests fail if more than 750 entries are specified.  I believe this is due to a limitation on the web request size itself, rather than a limitation on the underlying Spotify Web API. 
 
 > [!WARNING]
-> The `spotify:collection:tracks` and `spotify:user:<your_login_id>:collection` syntax is not part of Spotify's official Web API documentation. It works today, but since it's undocumented, Spotify could change or remove it at any time.
+> The `spotify:collection:tracks` and `spotify:user:<your_login_id>:collection` syntax is not part of Spotify's official Web API documentation. It works today, but since it's undocumented, Spotify could change or remove it at any time.  This syntax is NOT supported by Sonos devices.
 
 _YAML Example_  
 The following documents some examples of user presets that utilize the track favorites functionality for larger libraries.  
