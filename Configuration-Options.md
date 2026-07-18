@@ -1155,10 +1155,9 @@ Specify the following parameters for basic User Preset Items:
 * `uri` (string)  
   The uri of the context to play (e.g. `spotify:playlist:37i9dQZF1E39vTG3GurFPW`).  This should align with the specified `type` parameter; if type is `playlist`, then the uri should point to a playlist context (e.g. `spotify:playlist:x`).  
   
-  You can also utilize the undocumented `:collection` uri values for playing your entire Track Favorites library (e.g. `spotify:collection:tracks`, or `spotify:user:<your_login_id>:collection`).
-
-> [!WARNING]
-> The `spotify:collection:tracks` and `spotify:user:<your_login_id>:collection` syntax is not part of Spotify's official Web API documentation. It works today, but since it's undocumented, Spotify could change or remove it at any time
+  You can also utilize the undocumented `:collection` uri values for playing your entire Track Favorites library (e.g. `spotify:collection:tracks`, or `spotify:user:<your_login_id>:collection`).  
+  > [!WARNING]
+  > The `spotify:collection:tracks` and `spotify:user:<your_login_id>:collection` syntax is not part of Spotify's official Web API documentation. It works today, but since it's undocumented, Spotify could change or remove it at any time
 
 * `type` (string)  
   The type of the preset item; must be one of the following:
