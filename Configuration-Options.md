@@ -76,6 +76,7 @@ Use the following index to get to where you want to be.
   * [`userPresets` Image URL Caching](#userpresets-image-url-caching)
   * [`userPresets` (Filter Section Media)](#userpresets-filter-section-media)
   * [`userPresets` (Track Favorites)](#userpresets-track-favorites)
+  * [`userPresets` Track Favorites (Large Library)](#userpresets-track-favorites-large-library)
   * [`userPresets` (Track Recommendations)](#userpresets-track-recommendations)
   * [`userPresets` (Category Shortcut)](#userpresets-category-shortcut)
 
@@ -1155,11 +1156,6 @@ Specify the following parameters for basic User Preset Items:
 * `uri` (string)  
   The uri of the context to play (e.g. `spotify:playlist:37i9dQZF1E39vTG3GurFPW`).  This should align with the specified `type` parameter; if type is `playlist`, then the uri should point to a playlist context (e.g. `spotify:playlist:x`).  
   
-  You can also utilize the undocumented "Collection" uri values for playing your entire Track Favorites library (e.g. `spotify:collection:tracks`, or `spotify:user:<your_login_id>:collection`).  
-
-> [!WARNING]
-> The `spotify:collection:tracks` and `spotify:user:<your_login_id>:collection` syntax is not part of Spotify's official Web API documentation. It works today, but since it's undocumented, Spotify could change or remove it at any time
-
 * `type` (string)  
   The type of the preset item; must be one of the following:
   - `artist` - Spotify Artist preset.
@@ -1340,9 +1336,7 @@ userPresets:
 ```
 
 #### `userPresets` Track Favorites
-This can be used to play tracks (up to 750 max) contained in your Track Favorites library.  
-
-For libraries that contain more than 750 tracks, use the [standard `userPreset` entry](#userpresets) with the special (undocumented by Spotify) `:collection` uri values (e.g. `spotify:user:<your_login_id>:collection` or `spotify:collection:tracks`).  This gets around the Spotify Web API request limit of 750 entries when playing contexts with a large number of items.  While there is no limitation documented in the Spotify Web API for the `PlayerMediaPlayTracks` method, it has been found that requests fail if more than 750 entries are specified.  I believe this is due to a limitation on the web request size itself, rather than a limitation on the underlying Spotify Web API. 
+This can be used to play tracks contained in your Track Favorites library if it contains less than 750 tracks.  Please refer to the [`userPresets` Track Favorites (Large Library)](#userpresets-track-favorites-large-library) if your Track Favorites library contains more than 750 items.
 
 To invoke the track favorites functionality for a preset, specify the following parameters:
 
@@ -1370,13 +1364,44 @@ userPresets:
   - name: My Track Favorites
     subtitle: Not Shuffled
     image_url: https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg
-    shuffle: false
     type: trackfavorites
+    shuffle: false
   - name: My Track Favorites
     subtitle: Shuffled
     image_url: https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg
-    shuffle: true
     type: trackfavorites
+    shuffle: true
+```
+
+#### `userPresets` Track Favorites (Large Library)
+This can be used to play tracks contained in your Track Favorites library, if the library contains more than 750 items.
+
+For large Track Favorites libraries, the [standard `userPreset` entry](#userpresets) with the special (undocumented by Spotify) "Collection" uri values (e.g. `spotify:collection:tracks` or `spotify:user:<your_login_id>:collection`) can be used to play the context.  This gets around the Spotify Web API request limit of 750 entries when playing contexts with a large number of items.  While there is no limitation documented in the Spotify Web API for the `PlayerMediaPlayTracks` method, it has been found that requests fail if more than 750 entries are specified.  I believe this is due to a limitation on the web request size itself, rather than a limitation on the underlying Spotify Web API. 
+
+> [!WARNING]
+> The `spotify:collection:tracks` and `spotify:user:<your_login_id>:collection` syntax is not part of Spotify's official Web API documentation. It works today, but since it's undocumented, Spotify could change or remove it at any time.
+
+_YAML Example_  
+The following documents some examples of user presets that utilize the track favorites functionality.  
+```
+userPresets:
+  - name: "My Large Track Favorites"
+    subtitle: "Not Shuffled"
+    image_url: "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg"
+    uri: "spotify:collection:tracks"
+    type: "playlist"
+    shuffle: false
+  - name: "My Large Track Favorites"
+    subtitle: "Shuffled"
+    image_url: "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg"
+    uri: "spotify:collection:tracks"
+    type: "playlist"
+    shuffle: true
+  - name: "My Large Track Favorites"
+    subtitle: "Shuffle Not Changed"
+    image_url: "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg"
+    uri: "spotify:collection:tracks"
+    type: "playlist"
 ```
 
 #### `userPresets` Track Recommendations
