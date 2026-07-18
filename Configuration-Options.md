@@ -1091,6 +1091,14 @@ The following tries to document the various Spotify media types that are availab
     "shuffle": false
   },
   {
+    "name": "My Track Favorites",
+    "subtitle": "Shuffled",
+    "image_url": "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg",
+    "uri": "spotify:collection:tracks",
+    "type": "playlist",
+    "shuffle": true
+  },
+  {
     "name": "Section Filter",
     "subtitle": "Playlist Favorites",
     "image_url": "https://t.scdn.co/media/original/genre-images-square-274x274_5e50d72b846a198fcd2ca9b3aef5f0c8_274x274.jpg",
@@ -1145,7 +1153,12 @@ Specify the following parameters for basic User Preset Items:
   The url of the image to display for the media browser tile.  
 
 * `uri` (string)  
-  The uri of the context to play (e.g. `spotify:playlist:37i9dQZF1E39vTG3GurFPW`).  This should align with the specified `type` parameter; if type is `playlist`, then the uri should point to a playlist context (e.g. `spotify:playlist:x`).
+  The uri of the context to play (e.g. `spotify:playlist:37i9dQZF1E39vTG3GurFPW`).  This should align with the specified `type` parameter; if type is `playlist`, then the uri should point to a playlist context (e.g. `spotify:playlist:x`).  
+  
+  You can also utilize the undocumented `:collection` uri values for playing your entire Track Favorites library (e.g. `spotify:collection:tracks`, or `spotify:user:<your_login_id>:collection`).
+
+  > [!WARNING]
+  > The `spotify:collection:tracks` and `spotify:user:<your_login_id>:collection` syntax is not part of Spotify's official Web API documentation. It works today, but since it's undocumented, Spotify could change or remove it at any time
 
 * `type` (string)  
   The type of the preset item; must be one of the following:
@@ -1160,6 +1173,12 @@ Specify the following parameters for basic User Preset Items:
   - `filtersection` [Filter Section Media](#userpresets-filter-section-media)
   - `trackfavorites` [Track Favorites](#userpresets-track-favorites)
   - `userPresets` [Track Recommendations](#userpresets-track-recommendations)
+  
+* `shuffle` (boolean)  
+  The shuffle mode to be set prior to playing the context (True, False, or undefined).  
+  If `true`, tracks will be played in random order.  
+  If `false`, tracks will be played in the order that they were added to the context.  
+  If not specified, then existing shuffle setting is maintained.
 
 _YAML Example_  
 The following tries to document the various Spotify media types that are available to play content from: playlist, artist, album, track, show (podcast), show episode, audiobook, and audiobook episode (chapter).  
@@ -1205,6 +1224,12 @@ userPresets:
     image_url: "https://i.scdn.co/image/ab676663000022a8d0264ae7ad91341a2859b281"
     uri: "spotify:episode:7sVra5uQv7ce9KFXY7lCzJ"
     type: "episode"
+  - name: "My Track Favorites"
+    subtitle: "Shuffled"
+    image_url: "https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg"
+    uri: "spotify:collection:tracks"
+    type: "playlist"
+    shuffle: true
 ```  
 
 #### `userPresets` Image URL Caching
@@ -1315,6 +1340,10 @@ userPresets:
 ```
 
 #### `userPresets` Track Favorites
+This can be used to play tracks (up to 750 max) contained in your Track Favorites library.  
+
+For libraries that contain more than 750 tracks, use the [standard `userPreset` entry](#userpresets) with the special (undocumented by Spotify) `:collection` uri values (e.g. `spotify:user:<your_login_id>:collection` or `spotify:collection:tracks`).  This gets around the Spotify Web API request limit of 750 entries when playing contexts with a large number of items.  While there is no limitation documented in the Spotify Web API for the `PlayerMediaPlayTracks` method, it has been found that requests fail if more than 750 entries are specified.  I believe this is due to a limitation on the web request size itself, rather than a limitation on the underlying Spotify Web API. 
+
 To invoke the track favorites functionality for a preset, specify the following parameters:
 
 * `name` (string)  
