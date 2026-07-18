@@ -1371,6 +1371,10 @@ userPresets:
     image_url: https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg
     type: trackfavorites
     shuffle: true
+  - name: My Track Favorites
+    subtitle: Shuffle Not Changed
+    image_url: https://t.scdn.co/images/728ed47fc1674feb95f7ac20236eb6d7.jpeg
+    type: trackfavorites
 ```
 
 #### `userPresets` Track Favorites (Large Library)
@@ -1382,7 +1386,7 @@ For large Track Favorites libraries, the [standard `userPreset` entry](#userpres
 > The `spotify:collection:tracks` and `spotify:user:<your_login_id>:collection` syntax is not part of Spotify's official Web API documentation. It works today, but since it's undocumented, Spotify could change or remove it at any time.
 
 _YAML Example_  
-The following documents some examples of user presets that utilize the track favorites functionality.  
+The following documents some examples of user presets that utilize the track favorites functionality for larger libraries.  
 ```
 userPresets:
   - name: "My Large Track Favorites"
