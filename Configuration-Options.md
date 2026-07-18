@@ -76,7 +76,7 @@ Use the following index to get to where you want to be.
   * [`userPresets` Image URL Caching](#userpresets-image-url-caching)
   * [`userPresets` (Filter Section Media)](#userpresets-filter-section-media)
   * [`userPresets` (Track Favorites)](#userpresets-track-favorites)
-  * [`userPresets` Track Favorites (Large Library)](#userpresets-track-favorites-large-library)
+  * [`userPresets` (Track Favorites, Large Library)](#userpresets-track-favorites-large-library)
   * [`userPresets` (Track Recommendations)](#userpresets-track-recommendations)
   * [`userPresets` (Category Shortcut)](#userpresets-category-shortcut)
 
@@ -1336,7 +1336,7 @@ userPresets:
 ```
 
 #### `userPresets` Track Favorites
-This can be used to play tracks contained in your Track Favorites library if it contains less than 750 tracks.  Please refer to the [`userPresets` Track Favorites (Large Library)](#userpresets-track-favorites-large-library) if your Track Favorites library contains more than 750 items.
+This can be used to play tracks contained in your Track Favorites library if it contains less than 750 tracks.  Please refer to the [`userPresets` (Track Favorites, Large Library)](#userpresets-track-favorites-large-library) if your library contains more than 750 items.
 
 To invoke the track favorites functionality for a preset, specify the following parameters:
 
